@@ -1,7 +1,11 @@
 {"versions": [{"versiontype": "proofreading",
 		"title": "Tracing the history of pronunciation in nineteenth-century English",
-		"authors": [{"name": "Marco Wiemann %use this field for editors as well"}],
+		"authors": [{"name": "Marco Wiemann"}],
 	"license": "CC-BY-4.0",
-	"publishedAt": "2026-03-09T08:45:45.000Z"}
+	"publishedAt": "2026-03-09T08:45:45.000Z"},{"versiontype": "first_edition",
+		"title": "Tracing the history of pronunciation in nineteenth-century English",
+		"authors": [{"name": "Marco Wiemann"}],
+	"license": "CC-BY-4.0",
+	"publishedAt": "2026-06-23T08:45:45.000Z"}
 	]
 }
