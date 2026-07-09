@@ -1,0 +1,226 @@
+\chapter{Analysing the CNG: Pronunciation and grammars}
+\label{chap:3}
+
+The main source used for the analysis in this book is the CNG, which is a collection of 258 grammars originally published between 1800 and 1900. It was compiled by \citet{Anderwald2016a} between 2007 and 2011 by searching Google Books for various terms such as “English grammar”. In the process of creating the CNG, \citet{Anderwald2016a} tried to ensure a balanced collection and thus included 125 North American and 133 British-Irish grammars. The former category further contains one Canadian grammar, whereas four Irish and ten Scottish grammars are included as part of the latter category. Distinguishing between North American and British-Irish grammars has been mainly done on the basis of places of publication. Reasons for this were the sheer number of grammars, which still only constitutes a fraction of publications in the nineteenth century (see \citealt{Görlach1998}), and the scarcity of biographical information available for many grammarians.\footnote{In addition to consulting \citegen{Görlach1998} annotated bibliography, Anderwald checked \textit{The Concise Dictionary of National Biography} for author details, albeit with little success. Thus, the place of publication, together with the limited biographical information available, had to serve as a basis for the categorisation of grammars into different regions.}  When there was more than one place of publication, the first place mentioned, or (where available) the country in which the edition was originally published was counted. \citegen{Mulligan1868} grammar for instance was initially published in Britain; hence it was categorised with the British-Irish grammars. The other two exceptions are William \citegen{Cobbett1818} and Edwin A. \citegen{Abbott1885} grammars. While Cobbett was living in the US when he wrote and published his grammar, he was an Englishman \citep{Dyck2004}. Similarly, Abbot’s grammar was published in the US but he himself was English. In line with \citet{Anderwald2016a}, both are thus classified with the British-Irish grammars.
+
+To the best of my knowledge, all grammars in the CNG were written by native speakers of English and were designed mostly for teaching in schools, private students and self-study. This is based on the biographical details available, the authors' names, information given in the grammars (especially the prefaces), and Anderwald's previous work on the collection. They have, with the exception of 15 works, exclusively male authors. These 15 grammars are either solely written by women (6 grammars), co-written with women (3 grammars) or have anonymous authors (6 grammars). Any grammars intended for foreign language teaching were excluded, and a distinction between scholarly and school grammars was not made due to practical difficulties in implementing such a distinction. Moreover, where available, first editions were used (173 of 258 grammars) \citep[10--15]{Anderwald2016a}.
+
+\begin{figure}[t]
+\begin{tikzpicture}
+\begin{axis}[
+    ybar,
+    bar width=11pt,
+    width=12cm,
+    height=8cm,
+    ymin=0,
+    ymax=30,
+    ylabel={Number of grammars},
+    xlabel={Year},
+    symbolic x coords={1800,1810,1820,1830,1840,1850,1860,1870,1880,1890},
+    xtick=data,
+    xticklabel style={rotate=45, anchor=east},
+    ytick={0,10,20,...,180},
+    legend style={at={(0.5,-0.15)}, anchor=north, legend columns=2},
+    nodes near coords,
+    enlarge x limits=0.05
+]
+\addplot[draw=black, fill=gray!100] coordinates {
+(1800,3) (1810,4) (1820,5) (1830,18) (1840,24)
+(1850,25) (1860,19) (1870,24) (1880,7) (1890,4)
+};
+\addplot[draw=black, fill=gray!50] coordinates {
+(1800,2) (1810,4) (1820,14) (1830,14) (1840,19)
+(1850,17) (1860,10) (1870,6) (1880,14) (1890,25)
+};
+\legend{British-Irish Isles, North America}
+\end{axis}
+\end{tikzpicture}
+\caption{Number of grammars (first editions) in the CNG per decade, based on \citet[12]{Anderwald2016a}}
+\label{fig:3}
+\end{figure}
+
+
+In terms of publication date, \figref{fig:3} illustrates their distribution throughout the nineteenth century. This figure is based on the year of publication of the grammars' first edition. As previously mentioned, the first edition was not always available and sometimes later editions have been used in the analysis of the present book. \figref{fig:2} in \sectref{sec:2.2} above, in comparison, shows the publication dates of all grammars published in the nineteenth century, ordered per decade based on \citet{Görlach1998}. Both figures show a stark increase of grammar books after the 1810s, which marks a continuation of a trend that started in the eighteenth century. Some grammarians in the CNG are aware of the massive numbers at which grammars on English were being published in the nineteenth century. One example of this is \citet[3--5]{Bingham1867}, who claims in the preface to his grammar that “[m]ore than five hundred works on English Grammar have been published in this country, the great majority of which have never found their way beyond the publishers’ shelves”. Despite this awareness, he provides a 207-pages long work on English grammar. He ends his preface with the following statement and shows what we could perhaps describe as a blending of “academic” humility and implicitly expecting praise for his work: “[w]ith much distrust of his own ability to achieve success in an undertaking in which so many have failed, the author sends forth the following pages, in the hope that he has accomplished \textit{some good}, both for teachers and learners”.\footnote{Whenever I quote grammars from the CNG, I keep the capitalisation and italicisation as in the original text. This in turn means, for example, that example words in quotes are not always italicised as is customary in modern linguistic works. I do this to be as faithful as possible to the original and show readers that linguistic conventions were far from standardised in the nineteenth century. Changes I have made to the format of the citation are always indicated after the quote in brackets.}
+
+
+\begin{table}[t]
+\begin{tabularx}{\textwidth}{lQ}
+\lsptoprule
+{  sections} & {  typical contents of the section}\\
+\midrule
+introduction/preface & goals, motivation, sources, comments on other grammarians, anecdotes\\
+\tablevspace
+orthography (and orthoëpy) & letters, spelling, sounds, syllable structure\\
+\tablevspace
+etymology & {\textasciitilde} morphology\\
+\tablevspace
+syntax (including at times “false syntax”) & {\textasciitilde} syntax, typical mistakes\\
+\tablevspace
+prosody & {\textasciitilde} suprasegmental phonology, instructions for poetry\\
+\tablevspace
+(common errors) & lists of common mistakes or “vulgarisms”\\
+\tablevspace
+(appendix) & various, sounds of the letters\\
+\lspbottomrule
+\end{tabularx}
+\caption{Overview of the traditional structure of grammars in the CNG, including typical contents of its sections}
+\label{tab:2}
+\end{table}
+
+In terms of how the grammars in the CNG are structured, many display the order of sections illustrated in \tabref{tab:2}. This means that they essentially follow the traditional distinctions of grammar books (see \sectref{sec:2.2} \& \citealt{Yáñez-Bouza2018}: 36). Important sections for the analysis of phonological variation are the introduction and preface, orthography and orthoëpy, appendices, or separate sections on phonology or the sounds of letters, which are not present in all grammars. \figref{fig:4} shows an example taken from \citet{Swett1844}. This illustrates well which sections are crucial for investigating pronunciation in traditional grammars, as he writes: “[o]rthography treats of the form and sound of letters, the combination of letters into syllables, and of syllables into words” \citep[11]{Swett1844}.
+
+\begin{figure}
+\begin{subfigure}[b]{0.45\textwidth}
+\includegraphics[height=.4\textheight]{figures/WiemanninLSPtemplateFinalDecember2025-img004.png}
+\caption{Sample page from \citet[11]{Swett1844},\\ digitised by Google Books}\label{fig:4a}
+\end{subfigure}%
+\begin{subfigure}[b]{0.45\textwidth}
+\includegraphics[height=.4\textheight]{figures/WiemanninLSPtemplateFinalDecember2025-img005.png}
+\caption{Sample page from \citet[171]{Swett1844},\\ digitised by Google Books}
+\end{subfigure}
+\label{fig:4b}
+\caption{Sample pages from \citet{Swett1844}}
+\label{fig:4}
+\end{figure}
+
+While \citet{Swett1844} is admittedly based on \citet{Murray1795}, the treatment of sounds under \textit{orthography} pervades the grammars in the CNG. This is perhaps contrary to a present-day interpretation of the term as we would expect only spelling variation to be part of such a section. In addition to orthography, in some works there are sections titled \textit{orthoëpy}, which comes from ancient Greek \textit{ὀρθοέπεια} ‘correctness of diction’ (\citeauthor[s.v. \textit{orthoepy} n. ii.]{OED}), which frequently treat sounds.
+
+Nonetheless, a clear-cut distinction between sound and spelling is still absent in the majority of sources in the CNG as evidenced by \citegen{Swett1844} appendix. He treats every possible combination of letters in alphabetical order. For instance, \figref{fig:4} provides evidence that for him the words \textit{far}, \textit{ask}, and \textit{father}, have the same vowel, which is relevant for the analysis in \chapref{chap:6}: “A has five sounds: […] the middle, as in \textit{far}, \textit{ask}, \textit{father}” \citep[171]{Swett1844}. This way of elaborating on the sounds of English was customary already in authors like \citet{Sheridan1780}, \citet{Walker1791}, \citet{Murray1795} and to a certain degree also \citet{Webster1790}, who all proceeded in a similar fashion. While there seems very little awareness of this in the grammars of the CNG, a few note that spelling and pronunciation are frequently confounded. \citet[5-6]{Murray1847} for instance comments on other grammarians’ confusion of orthography and pronunciation: “[w]e do not wonder that grammarians, who overlook this difference […] should differ in opinion and draw absurd conclusions” (see also \citealt{Lennie1863} below on the distinction between orthoëpy and orthography). The prefaces less frequently give information on the realisation or stigmatisation of specific variants. There are, however, instances in which this is the case and sometimes it indeed already foreshadows the tone which we can expect the rest of the grammar to have. For instance, in \citegen{Leigh1840} grammar, which is supposed to be comical as indicated by its name \textit{Comic English Grammar}, we can find the following passage in the preface:
+
+\begin{quote}
+Few persons there are, whose ears are so extremely obtuse, as not to be frequently annoyed at the violations of Grammar by which they are so often assailed. It is really painful to be forced, in walking along the streets, to hear such phrases as, “That ’\textit{ere} \textit{h}omnibus”. “Where’ve you \textit{bin}”. “\textit{Vot’s} the \textit{h}odds?” and the like. Very dreadful expressions are also used by draymen and others in addressing their horses. \citep[xi]{Leigh1840}
+\end{quote}
+
+This reveals several non-standard features as /h/-dropping (\textit{’ere}), /h/-insertion (\textit{homnibus} \& \textit{hodds}), /v/-/w/-interchange (\textit{Vot’s}), and a potentially shorter or lax realisation of the vowel in \textit{been}. The passage clearly shows a negative evaluation and an association with working-class occupations who the readers are invited to laugh at.
+
+The first step before analysing these grammars for comments on phonological variation was, naturally, to determine which of them offer sections that treat pronunciation in the first place. This was done by manually searching the grammars for the respective sections several times. The first time served the purpose of checking in which grammars there are sections such as orthography, orthoëpy, or prosody. This was done by means of a combination of manual and OCR (optical character recognition) searches. In contrast to \citet{Anderwald2016a}, I decided to use OCR software to some extent, which was helpful for a few key terms such as “orthography” and “orthoëpy” and in the later analyses also for example words employed by the grammarians for certain phonological variants (e.g. for /r/, see \chapref{chap:7}). OCR was also helpful when it came to identifying those grammars that actually acknowledge their sources as it enabled key word searches for prominent authors of the time such as Murray, Walker, or Webster. Other search terms I used were “pronounce”, “pronunciation”, “sound(s)”, and words like “vulgar”, “improper”, “barbarous”\footnote{In the present work I use quotation marks to refer to terminology and evaluative terms used by grammarians to highlight that these are not my own words and because they are not in accordance with present-day linguistic terminology. Yet, as is customary in present-day linguistics, example words grammarians provide are italicised in the running text.}, the latter of which were typical evaluative terms in LModE times (see for instance \citealt[95--134]{Mugglestone2007}; \citealt{Trapateau2016}; \citealt{Beal2023}). Nonetheless, manual searches still constituted my main method as this was inevitable to gather reliable data from the grammars. It is especially the bad quality of some scans that made it necessary to manually read through the grammars several times.
+
+After this, I started with manual searches in which I noted down if these sections treated pronunciation, to what extent there were other sections that could be described as discussing pronunciation, what the respective sections were titled, and which phonological features were discussed. I thus categorised grammars into treating pronunciation and not treating pronunciation. My criteria for including grammars in the former, which is the important category for the present study, were the following:
+
+\begin{enumerate}
+\item the grammar has a section on orthography, orthoëpy, phonology or a comparable topic, or features dedicated pronunciation exercises
+\item the sections or exercises yield more than simple definitions of vowels and consonants
+\item the sections or exercises provide some evidence on the realisation or lexical distribution of at least one phonological variable
+\end{enumerate}
+
+Based on these criteria, I have found that 166 of 258 grammars (64\%) treat pronunciation to a degree that makes them suitable for tackling the research questions outlined in \sectref{sec:2.4}. Grammars in which comments on phonological variation is only added as a note to syntactic or morphological processes, e.g. the presence or absence of /h/ under the section on indefinite articles, were not included. Yet, I show in \sectref{sec:8.3} that even those works may be fruitfully used to some extent. Furthermore, grammars that only provide a definition of terms like syllable, vowel {or} consonant but do not elaborate on this any further were categorised as not treating pronunciation (see the example of Lowth’s \citeyear{Lowth1762} grammar mentioned in \sectref{sec:2.2}). However, if they give a definition of monophthongs and diphthongs\footnote{They use a variety of terms to refer to what in modern terminology would be monophthongs and diphthongs, e.g. “pure sound”, “simple vowel”, and “improper diphthong” for the former and words like “compound sound” for the latter. Those that use the term “monophthong” and “diphthong” do not always do so in a similar way to our modern use and often argue based on spelling (see \chapref{chap:5} for a more detailed analysis).} with example words so that information about the diphthong system of English as a whole may be derived, I classed them as treating pronunciation. Example words of diphthongs are helpful for the analysis in \chapref{chap:5}, even though grammarians often do not provide detailed articulatory information. Grammars like \citet{Smith1872}, to give one example of a grammar that was not included, mainly provide definitions. In his case, while the grammar does give an example of what he regards as a diphthong, he does not include enough information to derive anything about the distribution, quality, or the diphthong system as a whole: “When two vowels are joined together in one sound—as \textit{oi} in \textit{voice}, \textit{oo} in \textit{book}, \textit{ow} in \textit{cow} —the two vowels so taken together are called a Diphthong—that is, double-sound” \citep[8]{Smith1872}.
+
+As I show in \chapref{chap:5}, LModE sources often use “diphthong” synonymously with what we would refer to as digraph. This convention and the lack of additional information in Smith’s example make it impossible to determine whether the words he describes as containing diphthongs were indeed diphthongs or simply digraphs. Many grammars distinguish between “improper diphthongs” ‘monophthongs represented by digraphs’, and “proper diphthongs” ‘diphthongs in our modern sense’. Even in those grammars that mainly provide simple definitions, their example word for “improper diphthongs” was often \textit{boat}. Therefore, they provided information on the realisation of \textsc{goat} words (see \sectref{sec:5.4} for a more detailed discussion) and were thus included under grammars treating pronunciation.
+
+Of the 166 grammars, 100 were published in the British-Irish Isles and 66 in North America. Therefore, in the CNG generally more British-Irish grammars treat pronunciation (100 of 133 grammars, i.e. 75\%) than North American grammars 66 of 125, i.e. 53\%). The category of British-Irish grammars include two grammars solely from Dublin (\citealt{Edwardes1877}; \citealt{McArthur1836}), two published in Dublin and other regions (\citealt{Speers1880}; \citealt{Sullivan1855}), and eight grammars that were either published only in a Scottish city or in Scotland and London (\citealt{Burnet1838}; \citealt{Coghlan1868}; \citealt{Collier1866}; \citealt{Connell1843}; \citealt{Connon1845}; \citealt{Macintosh1852}; \citealt{McCulloch1834}; \citealt{Wood1857}). The category North American grammars includes one Canadian grammar \citep{Davies1869}. Of the 166 grammars I used for analysing phonological variation, only one grammar was written by a woman, namely \citet{Hyde1895}. Her grammar does not feature a dedicated pronunciation section but pronunciation exercises that are scattered through the grammar. Five of the grammars I analysed were written by anonymous authors, namely (\citealt{Anonymous1848}, \citeyear{Anonymous1853}, \citeyear{Anonymous1877}, \citeyear{Anonymous1885}, \citeyear{Anonymous1888}). The distribution of these grammars is illustrated in \figref{fig:5}. It shows that until the 1870s between 62\% and 75\% of grammars contain information on pronunciation. Throughout the nineteenth century, grammars including pronunciation show a significant decrease (tau = -0.52, p < 0.05), with the first drop below 60\% in the 1880s. Except one statistical outliner the same trend can be seen in North American and British-Irish grammars if regarded separately.
+
+\begin{figure}
+\begin{tikzpicture}
+\begin{axis}[
+    ybar stacked,
+    bar width=11pt,
+    width=12cm,
+    height=8cm,
+    ymin=0,
+    ymax=100,
+    ylabel={Percent (\%)},
+    xlabel={Year},
+    symbolic x coords={1800,1810,1820,1830,1840,1850,1860,1870,1880,1890,1900},
+    xtick=data,
+    xticklabel style={rotate=45, anchor=east},
+    ytick={0,10,20,...,100},
+    nodes near coords,
+    nodes near coords align={center},
+    enlarge x limits=0.05,
+    legend style={at={(0.5,-0.15)}, anchor=north, legend columns=2}
+]
+% Reihe 1 (Originalwerte werden prozentual umgerechnet)
+\addplot[draw=black, fill=gray!100]
+coordinates {
+(1800,75)      % 3 / 4
+(1810,75)      % 3 / 4
+(1820,62)    % 10 / 16
+(1830,66)   % 19 / 29
+(1840,76)   % 32 / 42
+(1850,72)   % 28 / 39
+(1860,78)   % 32 / 41
+(1870,62)   % 16 / 26
+(1880,54)   % 13 / 24
+(1890,38)   % 8 / 21
+(1900,17)   % 2 / 12
+};
+% Reihe 2
+\addplot[draw=black, fill=gray!50]
+coordinates {
+(1800,25)
+(1810,25)
+(1820,38)
+(1830,34)
+(1840,24)
+(1850,28)
+(1860,22)
+(1870,38)
+(1880,46)
+(1890,62)
+(1900,83)
+};
+\legend{pronunciation included,no pronunciation}
+\end{axis}
+\end{tikzpicture}
+\caption{\label{fig:5} Grammars in the CNG that include pronunciation in relation to those that do not}
+\end{figure}
+
+In \chapref{chap:8}, I sometimes make reference to grammars in the CNG not included in the 166 grammars that treat pronunciation. This is due to the fact that some information on /h/-full words or variation of /h/ in \textsc{whale} words can be gathered from the sections dealing with indefinite article allomorphy and relative pronouns respectively even though these grammars do not otherwise treat pronunciation. An example of this is \citet[163]{Tidmarsh1882}, who states the following under relative pronouns “in modern English the wh of the relatives is sounded hw”. Whenever I discuss cases like this in my analysis, I indicate this in the respective section.
+
+Scans were unfortunately missing the relevant pages in two grammars, namely \citet{Greene1830} and \citet{Jenkins1836}. From the pages that were present in the scans, these, however, looked like the standard make-up of those grammars that only provide definitions on orthography and orthoëpy but do not give examples or elaborate on them any further. They were therefore counted as not treating pronunciation. In the final step, I went back to passages in the grammars I had previously marked as containing comments on the features outlined in \tabref{tab:1} in \sectref{sec:2.4} above. I categorised these grammars according to the different variants they suggest, how prescriptive they are and how much information they reveal about the variants.
+
+Grammars that do not treat pronunciation at times comment on why they deliberately kept sections on sounds, orthography or orthoëpy very brief or excluded them altogether (25 grammars, see \tabref{tab:37} in the \nameref{chap:appendix} for a list of grammars with abridged titles that do so). With the exception of two grammars, namely, \citet{Weedon1848} and \citet{Tidmarsh1882}, all the grammars that contain such comments were published in North America. Thus, at least in the grammars of the CNG, British-Irish grammars are not only more likely to include information on pronunciation but those that do not treat pronunciation are also less likely to provide reasons for its exclusion. As regards \tabref{tab:37}, North American grammars are marked with an asterisk to more easily differentiate between places of publication. This is a convention I adopt in all tables throughout this book. Whenever a table includes references to grammars, an asterisk was added to North American grammars, whereas British-Irish grammars remain unmarked.
+
+Reasons given for the absence of sections that treat orthography or orthoëpy are various. They indicate an emerging division of labour between dictionaries, phonetic works and grammars. Some give negative evaluations of grammars that discuss pronunciation, some criticise the inclusion of pronunciation but include it themselves, and some direct their readers to other works, general as well as specific. Yet, as we shall see later, there are some late nineteenth-century grammars that very thoroughly discuss pronunciation.
+
+An interesting example can be found in \citet[14--15]{Cobbett1818}:
+
+\begin{quote}
+\textit{Orthography} means neither more nor less than the very humble business of putting \textit{Letters} together properly, so that they shall form \textit{Words}. This is so very childish a concern, that I will not appear to suppose it necessary for me to dwell upon it. […] I will here for form’s sake, just observe, that the letters A, E, I, O, and U, are \textit{Vowels}. Y, in certain cases, is also a \textit{Vowel}. All the rest of the letters of the alphabet are \textit{Consonants}.
+\end{quote}
+
+It is curious that he dismisses orthography as “humble business” and “very childish a concern”. This is especially the case since spelling and sound-spelling correspondence in LModE, similar to PDE, was indeed not very straightforward. Many other grammars clearly also provide evidence for this when they talk their readers through pages-long lists of different combinations of letters. However, Cobbet’s statement certainly shows a shift in the text type of grammar writing very well.
+
+Others like \citet[7]{Felton1843} show the emerging division of tasks between grammars and other works like dictionaries and spelling books. He refers his readers to spelling books and generally other works for rules on sounds, spelling and letters:
+
+\begin{quote}
+\textsc{English} \textsc{Grammar} […] is divided into four parts; viz. \textsc{Orthography}, \textsc{Etymology}, \textsc{Syntax} and \textsc{Prosody}. […] \textsc{Orthography} treats of the different sounds of the letters, and the proper method of spelling words. \textsc{Note}. As this part of grammar is usually learned from Spellingbooks, it will not be repeated here. \citep[7]{Felton1843}
+\end{quote}
+
+Felton follows the structure of traditional grammars in which orthography occupies the first position. In addition to spelling, orthography also concerns sounds in his definition. However, he does not regard it as belonging into a grammar book but in spelling books. The quote also illustrates a traditional conception of grammar (in the sense of system of rules of a language not a grammar book), which in fact includes also sounds and spellings. In contrast, \citet[xxxi]{Harvey1851} argues against orthography occupying the first rank of grammar as grammar exists independently of orthography and thus he excludes the section: “But were it otherwise, I should scruple to teach any pupil, that the first division of Grammar was Orthography, when it is obvious that it could not be the first […] that Grammar must exist though Orthography never existed”. \citet[159]{Pinneo1854} uses the absence of orthography and prosody sections in his grammar to advertise some of his other works as he suggests “[f]or further explanation of Orthography, see the author’s \textsc{Analytical} \textsc{Grammar”.} Grammars like \citet{McChesney1822} and \citet{Lynde1821} in contrast, do not provide a reason for the exclusion of Ortho\-graphy and simply state that “\textsc{Etymology} and \textsc{Syntax} being the two principal parts of Grammar, will be made the particular objects of attention in this work” \citep[3]{McChesney1822} and “the only parts treated, are a part of etymology and syntax” \citep[9]{Lynde1821}. \citet[13]{Webster1807} similarly does not provide a reason but excludes orthography from the subjects that are treated in his grammars. Others again tell their students that Orthography, “the first part of grammar, teaches the nature and powers of letters, and the just method of spelling words”, can be omitted “because we believe you are already acquainted with it” \citep[5]{Hull1828}. Arguments like this could have a didactic motivation as teaching time might have been better used for grammar in the sense of syntax and morphology. Yet another grammar, namely \citet[3]{Morris1858}, makes explicit reference to the term \textit{orthoëpy} and argues that “pronunciation” would be a much better word instead and claims that “[p]ronunciation can be better learned from professed works on this subject, or from dictionaries, than from any or all the English Grammars that have ever been written”. He continues with the rhetorical questions “[w]ho would think of turning to a grammar to learn the pronunciation of a word?” and “[w]hy, then, should grammars promise to impart this information, if their pretensions are untrue?”. This statement hints at a more present-day understanding of grammar books.
+
+\citet[19]{Pue1841} puts forward some less coherent argument for the omission of orthography and prosody: “[y]ou will need to be told nothing more about Orthography and Prosody; the first meaning spelling, and the last pronunciation. If you never had to write, you would have no use for Orthography; and if you never had to speak, you would have no use for Prosody”.
+\citet[2]{Tidmarsh1882} is the only grammar that states that orthography is discussed only briefly, which in reality means that his grammar has five sentences on orthography. These are essentially a list of the English vowels, semi-vowels, and consonants. \citet[3]{Weedon1848} in contrast does have a section on orthography but leaves out sounds on purpose as “to commence with a long dissertation on the nice variations of sound, as some Grammars begin, is not only useless to an Englishman, it confuses him”. His use of “nice” and his reference to the “uselessness” of this approach shows his critical and perhaps even condescending attitude to grammars that discuss pronunciation. However, not all grammars that omit sections on orthography or orthoëpy draw attention to their omission or provide reasons. These examples also show that grammars may include sections on orthography but at the same time do not treat pronunciation.
+
+Moreover, grammars that have been counted as treating pronunciation because they provide sufficient information may refer to other works for more extensive discussions on pronunciation. One example is \citet[42]{Cardell1827}, who writes that “[a]n extended illustration of Orthography, with the meaning of syllables found in modern words, is to be given in an other [sic!] work”. Another grammar may even suggest that teachers can skip the section on orthography if they regard it sensible to do so. \citet[2]{Bullions1851} for example writes: “[y]et as the whole subject [i.e. orthography] is treated more fully in the spelling-book or dictionary, a brief synopsis of its principles only is here given […]. The teacher may, therefore, if he thinks proper, pass over this part for the present, and begin with \textsc{Part} II”. \textbf{ } There are several similar examples which suggest that at least for some grammarians the traditional structure of grammars and with that the relevance of orthography and orthoëpy was decreasing. \citet[iii]{Lennie1863} admits in his preface that “[o]rthography is mentioned rather for the sake of order, than from a conviction of its utility; for, in my opinion, to occupy thirty or forty pages of a grammar in defining the sounds of the alphabet is quite preposterous”. In contrast, \citet[50]{Lowres1863} appears to make a case for the inclusion of orthoëpy and highlights its difference to orthography:
+
+\begin{quote}
+In many English grammars orthoepy is entirely omitted, in others it is supposed to form a part of orthography, but this supposition is a manifest mistake; for if the real nature of each be attentively considered, it will appear evident that orthoepy and orthography are totally different subjects, and equally entitled to a separate classification.
+\end{quote}
+
+There are grammarians in the CNG who explicitly refer to the works of other scholars they regard as authority in terms of pronunciation and spelling. \citet[83]{Fleay1884}, for instance, claims the following after introducing orthography and orthoëpy: “[t]hose students who desire accurate statements on this matter must not have recourse to the current English Grammars, but to the writings of Mr. A. J. Ellis and Mr. Guest […]”. While he does not specify whom he means with “Mr. Guest”, he likely refers to nineteenth-century philologist Edwin Guest, who was a leading founder of the Philological Society and author of \textit{A History of English Rhythms} (\citeyear{Guest1838a, Guest1838b}). We can find similar comments even in grammars that are comparatively thorough in their discussion of sounds, e.g. in \citet{Fowler1855} or \citet{Ramsey1892}. \citet[152]{Fowler1855} states that his own statements regarding the sounds of English “are sufficiently exact for the purpose in hand” but adds that “[t]hose who wish to pursue it further can consult \textsc{Dr.} \textsc{Rush}’s admirable work, ‘The Philosophy of the Human Voice’”. His statement refers to Dr James Rush, who was an American physician but also published on various other topics including language (e.g. \citealt{Rush1827}). \citet[145]{Ramsey1892} notes, after introducing his transcription system, that “[t]his is but a rough scale of sounds easily distinguished. Those who have made a life-study of orthoepy discover a great number of intermediate shades that elude the common sense and sometimes perplex the professional ear”. As an example he quotes Ellis, whom he calls “[t]he most laborious investigator”. However, \citet[131]{Ramsey1892} also accuses Ellis’ paleotype and \name{Karl Richard}{Lepsius}’ (a German Egytologist and linguist) Standard Alphabet of being inaccessible: “Both [sc. systems of writing] are chargeable with excessive refinement and hair-splitting, and neither of them has been made at all intelligible to the general reader”. Ramsey informs his readers: “I shall not try to introduce either [sc. Ellis’ or Lepsius’ writing systems] in this place, although aware that it is very annoying for a reader to find his page filled with marks to which he has no key” \citep[131]{Ramsey1892}.
+
+\citet[40]{West1898} is of the opinion that a detailed description of articulation does not belong into grammars: “[a]ll this is interesting, no doubt, to us as physiologists, but it is no concern of ours as grammarians”. He continues to delineate which part of describing sounds in fact belongs into grammar books and which does not: “[…] whether we stop our breath or only squeeze it, whether we vibrate our vocal chords or do something with our larynx or pharynx. This is physiology, not grammar. Our business is to distinguish the sounds when produced, not to determine the mode of their production”. West’s statements somewhat reflect the present-day difference we make between phonetics and phonology. Furthermore, \citet[2]{Carpenter1902} also notes that orthoëpy is treated in dictionaries but adds in a footnote that “[t]o one branch of Orthoepy, however, the pupil’s attention should be particularly called, i.e., Phonology, which deals with the classification of spoken sounds”. A section titled ``Phonology'' is indeed discussed in the appendix to his grammar.
+
+As noted in \sectref{sec:2.1}, LModE terminology and transcription systems were vastly different to those used in the present day and extremely heterogeneous; nineteenth-century grammars were no different in that respect. While the nineteenth century saw a move more towards current conventions, which is also partially reflected in the CNG, a note on different LModE transcription practices is sensible at this point.
+
+Discussions about spellings based on what sounds they reflect, mostly in alphabetical order, are very common in the grammars of the CNG and very much follow previous traditions. As the IPA was introduced only in 1888, we find a variety of different ways to refer to sounds in dictionaries and grammars from the LModE period. Diacritics such as “ˇ, ˉ, \^{}, ˊ, ˋ”, or italicisation were used on the regular orthography of words to indicate length, tenseness, stress, and simply to distinguish between different phonetic realisations of the same grapheme. In \citegen{Perry1775} system, for instance, italics are used for silent or indistinct sounds, “ˉ” to indicate a long/tense vowel, “ˇ” for short/lax vowels and “\^{}” (as well as “´” and “{\textasciigrave}”) to distinguish different short vowels of the same spelling. To give an example, \textit{duke} has a long vowel “ū”, \textit{duck} a short one “ŭ” and \textit{bush} a short vowel of a different quality “û”. To differentiate between sounds of <o>, Perry makes use of all options outlined above: \textit{note} has “ō”, \textit{not} “ŏ” or “o”, \textit{prove} “ô”, \textit{wolf} “ò”, and \textit{done} “ó”. In contrast “ˊ”, and “ˋ” inserted between letters indicate “sharp and quickly accented syllables” and “flat and slowly accented syllables” respectively (\citealt{Perry1775}: Iiii). Note, however, that the use of a macron does not refer solely to length but may indicate a diphthongal character. In \citet[viii, 39]{Perry1775}, the word \textit{bite} is transcribed with “ī” and said to be realised with a diphthong.
+
+Different ligatures can also be found, for example in \citet{Spence1775}, for vowels as well as consonants such as ligatures joining <A> and <U>, and <N> and <G> to refer to the vowel in \textit{wall} and a velar nasal respectively (\citealt{Beal1999}: 82; \citealt{Yáñez-BouzaNieves-Fernández2023}: 56). In \citegen[4]{Sheridan1780} dictionary, we can find the use of superscript numbers to refer to different realisations of sounds, e.g. “a\textsuperscript{1}” for the vowel in \textit{hat}, “a\textsuperscript{2}” in \textit{hate}, and “a\textsuperscript{3}” in \textit{hall}, which was another widespread type of indicating different pronunciations (see \citealt{Beal2009} for a detailed discussion of dictionaries from the eighteenth and early nineteenth centuries). There were also several established terms in LModE dictionaries and grammars such as “Italian \textit{a}” (likely [aː]), “rough r” (likely a form of trill), “improper diphthong” (a digraph with monophthongal pronunciation), “ringing sound” (a velar nasal), and others that are discussed in more detail in the relevant chapters of my analysis.
+
+As regards late nineteenth-century sources, Ellis’ works feature several different types of notation such as his Palaeotype and Glossic systems. His notations are comprised of symbols and ligatures such as “ɐ” or “æ” (referring to [ɤ] and [æ̞] respectively), consonant combinations to indicate different single consonant sounds (e.g. “kh” to refer to [x]), the doubling of symbols to indicate a quantitative difference (“\textit{e}” translates into [e] while “\textit{ee}” stands for [eː]), diacritics (“„” indicating lowering) as well as italics to distinguish phonetic quality (“\textit{e}” is [e] whereas “e” refers to [e̞]) \citep[835--837]{MacMahon1996}.
+
+In sum, some common ways of transcribing and indicating the distribution of sounds in LModE sources are:
+
+\begin{itemize}
+\item diacritics for length, quality or stress
+\item italics for silent letters or quality
+\item ligatures or separate letter combinations to refer to a single sound
+\item superscript numbers for quality or length
+\item fixed terms for a specific vowel or consonant, e.g. “Italian \textit{a}”
+\item IPA in late nineteenth-century sources
+\end{itemize}
+
+Of course, these are not the only types of phonetic notation that can be found in LModE sources but these are the main ways of describing pronunciation that are relevant to the analysis of the CNG. Giving a comprehensive overview of all LModE transcription systems would exceed the scope of the present work (see \citealt{MacMahon1996,MacMahon1998}; \citealt{Jones2006}; \citealt{Beal2009} for more detail on LModE transcription systems).
+
+The general use of the terms \textit{phonetics} and \textit{phonology} is also worth considering in this context. The first mention of \textit{phonology} in the \citeauthor{OED} comes from 1798, whereas the first attestation of \textit{phonetics} is from 1841 (\citeauthor[s.v. \textit{phonology} n.; \textit{phonetics} n.]{OED}). The adjective \textit{phonetic} is documented from 1802 (\citeauthor[s.v. \textit{phonetic} adj.]{OED}). In the CNG, the earliest example of \textit{phonetic(s)} is from \citet{Balch1841} but he uses it only with reference to Egyptian and Indian scripts, and \citet{Brown1851} only uses it as part of two quotes. \citet{BullenHeycock1853} employ it in the context of a spelling reformation, but the earliest uses to actually describe the pronunciation of English come from \citet{Barnes1854} and \citet{Fowler1855} in the CNG. For the term \textit{phonology} the earliest examples can be found in \citet{Kenyon1849} and \citet{Brown1849}. Yet, they still often use it alongside traditional terminology and also still focus very much on the spelling. For example, for \citet{Barnes1854} and \citet{Brown1849} the phonetic alphabet and phonology respectively are still part of orthography. For a full list of grammars from the CNG that contain the terms \textit{phonetic(s)} and \textit{phonology/phonological}, see \tabref{tab:38} in the \nameref{chap:appendix}. The excerpts discussed in this chapter show that grammarians were to a certain extent aware that the genre of grammar books was changing, in terms of terminology and structure, and who was to be consulted in matters of pronunciation. This is something we shall see more specifically with respect to certain phonological features in Part \ref{part:2} of this book.

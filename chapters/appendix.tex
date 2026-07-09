@@ -1,0 +1,393 @@
+\begingroup
+\makeatletter
+\def\@makechapterhead#1{%
+  \vspace*{50\p@}%
+  {\parindent \z@ \raggedright \normalfont
+    \interlinepenalty\@M
+    \Huge \bfseries #1\par\nobreak
+    \vskip 40\p@
+  }}
+\makeatother
+
+\cleardoublepage
+\refstepcounter{chapter} 
+
+\chapter*{Appendix} 
+% This line fixes the nameref issue:
+\makeatletter \NR@gettitle{Appendix} \makeatother
+
+\addcontentsline{toc}{chapter}{Appendix}
+
+\label{chap:appendix}
+\markboth{Appendix}{Appendix}
+
+
+
+
+%\begingroup
+%\renewcommand{\chaptername}{Appendix} % Ensure the name is correct
+%\makeatletter
+%This removes the "Appendix A" part and just prints the title
+%\def\@makechapterhead#1{%
+% \vspace*{50\p@}%
+%{\parindent \z@ \raggedright \normalfont
+%\interlinepenalty\@M
+%\Huge \bfseries #1\par\nobreak
+%\vskip 40\p@
+%}}
+%\makeatother
+
+%\chapter{Appendix} 
+%\addcontentsline{toc}{chapter}{Appendix}
+%\label{chap:appendix}
+%\markboth{Appendix}{Appendix}
+
+
+%\chapter{} 
+%\label{chap:appendix}
+
+%\chapter*{Appendix}
+%\label{chap:appendix}
+
+
+
+
+\begin{table}
+\caption{Grammars that deliberately excluded/briefly treated sounds, orthography or orthoëpy, ordered by year of publication}
+\label{tab:37}
+\begin{tabularx}{\textwidth}{l@{~~}Q}
+\lsptoprule
+{\bfseries author and year}& {\bfseries abridged title}\\
+\midrule
+\citet{Webster1807}* & \textit{A Philosophical and Practical Grammar}\\
+\citet{Cobbett1818}* & \textit{A Grammar of the English Language, in a Series of Letters}\\
+\citet{Lynde1821}* & \textit{A Key to English Grammar}\\
+\citet{McChesney1822}*  & \textit{An English Grammar, Compendiously Compiled for the Use of Schools}\\
+\citet{Nutting1823}*  & \textit{A Practical Grammar of the English Language}\\
+\citet{Hull1828}* & \textit{English Grammar by Lectures}\\
+\citet{Putnam1828}*  & \textit{English Grammar, with an Improved Syntax} \\
+\citet{Emmons1832}* & \textit{The Grammatical Instructer}\\
+\citet{Parker1835}* & \textit{Progressive Exercises in English Grammar.}\\
+\citet{Pue1841}* & \textit{A Grammar of the English Language}\\
+\citet{Goldsbury1842}* & \textit{A Sequel to the Common School Grammar}\\
+\citet{Felton1843}* & \textit{The Analytic and Practical Grammar}\\
+\citet{Fowle1847}*  & \textit{The Common School Grammar}\\
+\citet{BarrettJr.1848}* & \textit{The Principles of Grammar}\\
+\citet{Weedon1848} & \textit{A Practical English Grammar of the English Language}\\
+\citet{Goldthwait1850}* & \textit{A Treatise upon some Topics of English Grammar}\\
+\citet{Spencer1851}* & \textit{An English Grammar}\\
+\citet{Pinneo1854}* & \textit{Pinneo’s Primary Grammar of the English Language, for Beginners}\\
+\citet{Morris1858}* & \textit{A Philosophical and Practical Grammar of the English Language}\\
+\citet{Sill1863}* & \textit{Synthesis of the English Sentence, or an Elementary Grammar on the Synthetic Method} \\
+\citet{Burns1864}* & \textit{Principles of English Grammar, Defined and Illustrated}\\
+\citet{Tower1867}* & \textit{First Lessons in Language; or, Elements of English Grammar}\\
+\citet{Tidmarsh1882} & \textit{A Practical English Grammar for Schools and Colleges and for Students Preparing for Examinations}\\
+\citet{Swinton1884}* & \textit{A Grammar Containing the Etymology and Syntax of the English Language} \\
+\citet{Rigdon1903}* & \textit{English Grammar for the Common School}\\
+\lspbottomrule
+\end{tabularx}
+\end{table}
+
+
+\begin{table}
+\caption{Grammars that contain the terms \textit{phonetic(s)} and \textit{phonology/phonological} ordered by year of publication}
+\label{tab:38}
+\begin{tabularx}{\textwidth}{p{45mm}@{}Q}
+\lsptoprule
+\multicolumn{2}{c}{{\bfseries \textit{Phonetic(s)}}}\\
+{\bfseries grammar} & {\bfseries additional comment}\\
+\midrule
+\citet{Balch1841}* & only with reference to Egyptian and Indian signs\\
+\citet{Brown1851}* & only in two direct quotes\\
+\citet{BullenHeycock1853} & only in the context of a potential reformation of spelling\\
+\citet{Clarke1853} & only with reference to Egyptian writing\\
+\citet{Barnes1854} & \textbf{—}\\
+\citet{Fowler1855}* & \textbf{—}\\
+\citet{Mason1858} & only in a list of words derived from Greek in the appendix\\
+\citet{Covell1861}* & \textbf{—}\\
+\citet{Latham1861} & \textbf{—}\\
+\citet{York1862}* & \textbf{—}\\
+\citet{Bain1863} & only once but to refer to his alphabet\\
+\citet{Lowres1863} & only under \textit{derivation}/\textit{etymology} \\
+\citet{Nicholson1864} & only under \textit{derivation}\\
+\citet{Mulligan1868}* & only in a quote with reference to the Manchu language\\
+\citet{Harvey1868} & only in an example sentence in a syntax exercise\\
+\citet{Kerl1868}* & \textbf{—}\\
+\citet{Lewis1869} & only once to describe allomorphy of plural \textit{{}-(e)s}\\
+\citet{Burtt1869}* & \textbf{—}\\
+\citet{Cruttenden1870}* & only twice to explain the phonetic alphabet in use\\
+\citet{Yates1884} & only once to define orthography\\
+\citet{Davidson1876} & only in a list of Greek derivatives\\
+\citet{Gostwick1878} & only once and with respect to changes in/differences between High German and English\\
+\citet{Burton1878} & only once and with reference to spelling\\
+\citet{Colegrove1879}* & \textbf{—}\\
+\citet{White1882} & \textbf{—}\\
+\citet{Swinton1884}* & only in an example sentence\\
+\citet{Kelke1885} & \textbf{—}\\
+\midrule
+\end{tabularx}
+\end{table}
+\begin{table}
+\begin{tabularx}{\textwidth}{l@{}Q}
+\midrule
+\multicolumn{2}{c}{{\bfseries \textit{Phonetic(s)}}}\\
+{\bfseries grammar} & {\bfseries additional comment}\\
+\midrule
+\citet{Welsh1889}* & \textbf{—}\\
+\citet{Gow1892} & \textbf{—}\\
+\citet{Steel1894} & only in a list of Greek derivatives\\
+\citet{BaskervillSewell1895}* & only in the context of the phonetic spelling of past tense forms\\
+\citet{West1898} & \textbf{—}\\
+\citet{Powell1899}* & only in a list of foreign stems in English\\
+\citet{Nesfield1900} & \textbf{—}\\
+\citet{Milne1900}* & only in a list of Greek roots\\
+\citet{Whitney1901}* & only in a list of stems given in the appendix\\
+\citet{Carpenter1902}* & \textbf{—}\\
+\citet{Rigdon1903}* & only in a quote by Whitney, in his argument to exclude it from the grammar\\
+\tablevspace
+\multicolumn{2}{c}{{\bfseries \textit{Phonology/phonological}}}\\
+\midrule
+\citet{Kenyon1849}* & \textbf{—}\\
+\citet{Brown1849}* & \textbf{—}\\
+\citet{Brown1851}* & only in the title of Comstock that he lists under a catalogue of grammars and grammarians\\
+\citet{Fowler1855}* & \textbf{—}\\
+\citet{Nicholson1864} & only under \textit{derivation}\\
+\citet{Colegrove1879}* & \textbf{—}\\
+\citet{West1898} & \textbf{—}\\
+\citet{Carpenter1902}* & \textbf{—}\\
+\citet{Rigdon1903}* & \textbf{—}\\
+\lspbottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}
+\caption{Frequencies pmw of \textsc{bath} example words, retrieved from \citeauthor{ARCHER1990–1993/2002/2007/2010/2013/2016}}
+\label{tab:39}
+\begin{tabular}{llr}
+\lsptoprule
+{\bfseries no.} & {\bfseries example} & {\bfseries occurrence pmw}\\
+\midrule
+1 & \textit{after} & 1082\\
+2 & \textit{last} & 739\\
+3 & \textit{pass} & 549\\
+4 & \textit{father} & 522\\
+5 & \textit{ask} & 378\\
+6 & \textit{rather} & 278\\
+7 & \textit{answer} & 262\\
+8 & \textit{master} & 189\\
+9 & \textit{afternoon} & 168\\
+10 & \textit{ah} & 167\\
+11 & \textit{can't} & 159\\
+12 & \textit{glass} & 151\\
+13 & \textit{past} & 150\\
+14 & \textit{laugh} & 146\\
+15 & \textit{advance} & 138\\
+16 & \textit{grant} & 136\\
+17 & \textit{class} & 123\\
+18 & \textit{demand} & 105\\
+19 & \textit{command} & 101\\
+20 & \textit{chance} & 99\\
+21 & \textit{mass} & 97\\
+22 & \textit{branch} & 86\\
+23 & \textit{fast} & 77\\
+24 & \textit{dance} & 74\\
+25 & \textit{glance} & 67\\
+26 & \textit{plant} & 64\\
+27 & \textit{grass} & 57\\
+28 & \textit{path} & 55\\
+29 & \textit{aunt} & 50\\
+30 & \textit{gather} & 46\\
+31 & \textit{bath} & 41\\
+32 & \textit{calm} & 38\\
+33 & \textit{staff} & 30\\
+\lspbottomrule
+\end{tabular}\hfill
+\begin{tabular}{llr}
+\lsptoprule
+{\bfseries no.} & {\bfseries example} & {\bfseries occurrence pmw}\\
+\midrule
+34 & \textit{basket} & 24\\
+35 & \textit{laughter} & 18\\
+36 & \textit{haunt} & 16\\
+37 & \textit{plaster} & 16\\
+38 & \textit{pastor} & 15\\
+39 & \textit{lass} & 14\\
+40 & \textit{shan't} & 12\\
+41 & \textit{draught} & 11\\
+42 & \textit{palm} & 10\\
+43 & \textit{calf} & 8\\
+44 & \textit{mast} & 7\\
+45 & \textit{psalmist} & 7\\
+46 & \textit{launch} & 6\\
+47 & \textit{psalm} & 6\\
+48 & \textit{calmness} & 5\\
+49 & \textit{laundry} & 4\\
+50 & \textit{balm} & 2\\
+51 & \textit{casket} & 2\\
+52 & \textit{gaunt} & 2\\
+53 & \textit{lather} & 2\\
+54 & \textit{prance} & 2\\
+55 & \textit{rafter} & 2\\
+56 & \textit{ant} & 2\\
+57 & \textit{clat} & 2\\
+58 & \textit{flaunt} & 1\\
+59 & \textit{gauntlet} & 1\\
+60 & \textit{haft} & 1\\
+61 & \textit{jaunt} & 1\\
+62 & \textit{lath} & 1\\
+63 & \textit{balmy} & 0\\
+64 & \textit{calve} & 0\\
+65 & \textit{halve} & 0\\
+66 & \textit{plaister} & 0\\
+\lspbottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}
+\caption{Frequencies pmw of \textsc{bath} example words, retrieved from the \citealt{Davies2010}}
+\label{tab:40}
+\begin{tabular}{llr}
+\lsptoprule
+{\bfseries no.} & {\bfseries example} & {\bfseries occurrence pmw}\\
+\midrule
+1 & \textit{after} & 1260\\
+2 & \textit{last} & 823\\
+3 & \textit{father} & 663\\
+4 & \textit{pass} & 660\\
+5 & \textit{ask} & 653\\
+6 & \textit{answer} & 462\\
+7 & \textit{rather} & 368\\
+8 & \textit{master} & 256\\
+9 & \textit{laugh} & 247\\
+10 & \textit{class} & 233\\
+11 & \textit{past} & 203\\
+12 & \textit{demand} & 192\\
+13 & \textit{command} & 183\\
+14 & \textit{advance} & 178\\
+15 & \textit{can't} & 174\\
+16 & \textit{glance} & 168\\
+17 & \textit{ah} & 163\\
+18 & \textit{chance} & 155\\
+19 & \textit{grant} & 149\\
+20 & \textit{gather} & 137\\
+21 & \textit{aunt} & 133\\
+22 & \textit{plant} & 129\\
+23 & \textit{mass} & 128\\
+24 & \textit{branch} & 127\\
+25 & \textit{path} & 114\\
+26 & \textit{fast} & 110\\
+27 & \textit{calm} & 101\\
+28 & \textit{afternoon} & 100\\
+29 & \textit{glass} & 94\\
+30 & \textit{dance} & 82\\
+31 & \textit{grass} & 69\\
+32 & \textit{haunt} & 42\\
+33 & \textit{laughter} & 37\\
+\lspbottomrule
+\end{tabular}\hfill
+\begin{tabular}{llr}
+\lsptoprule
+{\bfseries no.} & {\bfseries example} & {\bfseries occurrence pmw}\\
+\midrule
+34 & \textit{basket} & 37\\
+35 & \textit{palm} & 25\\
+36 & \textit{staff} & 25\\
+37 & \textit{bath} & 23\\
+38 & \textit{pastor} & 22\\
+39 & \textit{draught} & 17\\
+40 & \textit{launch} & 15\\
+41 & \textit{mast} & 14\\
+42 & \textit{calf} & 12\\
+43 & \textit{calmness} & 12\\
+44 & \textit{psalm} & 11\\
+45 & \textit{ant} & 11\\
+46 & \textit{shan't} & 10\\
+47 & \textit{plaster} & 9\\
+48 & \textit{balm} & 8\\
+49 & \textit{gaunt} & 7\\
+50 & \textit{lass} & 7\\
+51 & \textit{balmy} & 7\\
+52 & \textit{casket} & 5\\
+53 & \textit{rafter} & 5\\
+54 & \textit{flaunt} & 4\\
+55 & \textit{gauntlet} & 4\\
+56 & \textit{halve} & 3\\
+57 & \textit{prance} & 3\\
+58 & \textit{laundry} & 2\\
+59 & \textit{psalmist} & 2\\
+60 & \textit{lath} & 1\\
+61 & \textit{lather} & 1\\
+62 & \textit{jaunt} & 1\\
+63 & \textit{haft} & 0\\
+64 & \textit{clat} & 0\\
+65 & \textit{calve} & 0\\
+66 & \textit{plaister} & 0\\
+\lspbottomrule
+\end{tabular}
+\end{table}
+
+
+
+
+\begin{table}
+\caption{Frequency of example words of /h/-less realisations in the grammarians’ perceived standard}
+\label{tab:41}
+\hfill
+\begin{tabular}{llr}
+\lsptoprule
+{\bfseries no.} & {\bfseries word} & {\bfseries freq.}\\
+\midrule
+1 & \textit{hour} & 31\\
+2 & \textit{heir} & 30\\
+3 & \textit{honest} & 25\\
+3 & \textit{honour} & 25\\
+5 & \textit{herb} & 16\\
+6 & \textit{humour} & 14\\
+7 & \textit{hospital} & 11\\
+8 & \textit{hostler} & 10\\
+9 & \textit{humble} & 8\\
+10 & \textit{honesty} & 5\\
+11 & \textit{honourable} & 4\\
+11 & \textit{humorous} & 4\\
+13 & \textit{heiress} & 3\\
+13 & \textit{herbage} & 3\\
+13 & \textit{hourly} & 3\\
+13 & \textit{humoursome} & 3\\
+17 & \textit{historical} & 2\\
+17 & \textit{honourably} & 2\\
+17 & \textit{humourist} & 2\\
+17 & \textit{humorously} & 2\\
+21 & \textit{Birmingham} & 1\\
+\lspbottomrule
+\end{tabular}\hfill
+\begin{tabular}{llr}
+\lsptoprule
+{\bfseries no.} & {\bfseries word} & {\bfseries freq.}\\
+\midrule
+21 & \textit{Clapham} & 1\\
+21 & \textit{Hibernian} & 1\\
+21 & \textit{Hungarian} & 1\\
+21 & \textit{Nottingham} & 1\\
+21 & \textit{Petersham} & 1\\
+21 & \textit{Shoreham} & 1\\
+21 & \textit{exhaust} & 1\\
+21 & \textit{exhibitor} & 1\\
+21 & \textit{exhort} & 1\\
+21 & \textit{forehead} & 1\\
+21 & \textit{hair (?)} & 1\\
+21 & \textit{harangue} & 1\\
+21 & \textit{her} & 1\\
+21 & \textit{hibernal} & 1\\
+21 & \textit{hidalgo} & 1\\
+21 & \textit{him} & 1\\
+21 & \textit{his} & 1\\
+21 & \textit{honestly} & 1\\
+21 & \textit{hornito} & 1\\
+21 & \textit{hotel} & 1\\
+21 & \textit{humbles} & 1\\
+\lspbottomrule
+\end{tabular}
+\hfill\,
+\end{table}
+
+\endgroup

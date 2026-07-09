@@ -1,0 +1,4399 @@
+﻿@book{RN150,
+   author = {Abbott, Edwin A.},
+   title = {How to parse. An attempt to apply the principles of scholarship to English grammar. With appendixes on analysis, spelling, and punctuation},
+   publisher = {Roberts Brothers},
+   address = {Boston},
+   year = {1885},
+   type = {Book}
+}
+
+@book{RN87,
+   author = {Adams, Charles },
+   title = {A system of English grammar; constructed upon the basis of Murray’s grammar, and adapted to the use of schools, academies, and private learners},
+   publisher = {D. S. King},
+   address = {Boston},
+   year = {1838},
+   type = {Book}
+}
+
+@book{RN151,
+   author = {Adams, Ernest},
+   title = {The rudiments of English grammar and analysis},
+   publisher = {Bell and Daldy},
+   address = {London},
+   year = {1868},
+   type = {Book}
+}
+
+@article{RN711,
+   author = {Agha, Asif},
+   title = {The social life of cultural value},
+   journal = {Language & Communication},
+   volume = {23},
+   pages = {231–273},
+   year = {2003},
+   type = {Journal Article}
+}
+
+@book{RN809,
+   author = {Agha, Asif},
+   title = {Language and social relations},
+   publisher = {Cambridge University Press},
+   address = {New York},
+   year = {2007},
+   type = {Book}
+}
+
+@book{RN137,
+   author = {Alexander, Levy},
+   title = {The young lady and gentleman’s guide to the grammar of the English language, in verse; adapted to the use of the seminaries and private families},
+   publisher = {printed for the author},
+   address = {London},
+   year = {1835},
+   type = {Book}
+}
+
+@inbook{RN372,
+   author = {Altendorf, Ulrike and Watt, Dominic},
+   title = {The dialects in the South of England: Phonology},
+   booktitle = {A handbook of varieties of English, volume I: Phonology},
+   editor = {Schneider, Edgar W. and Burridge, Kate and Kortmann, Bernd and Mesthrie, Rajend and Upton, Clive},
+   publisher = {De Gruyter},
+   address = {Berlin & New York},
+   pages = {178–203},
+   year = {2004},
+   type = {Book Section}
+}
+
+@article{RN617,
+   author = {Anderwald, Lieselotte},
+   title = {Clumsy, awkward or having a peculiar propriety? Prescriptive judgements and language change in the 19th century},
+   journal = {Language Scienes},
+   volume = {34},
+   number = {1},
+   pages = {28–53},
+   year = {2012},
+   type = {Journal Article}
+}
+
+@article{RN580,
+   author = {Anderwald, Lieselotte},
+   title = {Measuring the success of prescriptivism: Quantitative grammaticography, corpus linguistics and the progressive passive},
+   journal = {English Language & Linguistics},
+   volume = {18},
+   number = {1},
+   pages = {1–21},
+   year = {2014},
+   type = {Journal Article}
+}
+
+@inbook{RN449,
+   author = {Anderwald, Lieselotte},
+   title = {‘Pained the eye and stunned the ear’: Language ideology and the progressive passive in the nineteenth century},
+   booktitle = {Contact, variation, and change in the history of English},
+   editor = {Pfenninger, Simone E. and Timofeeva, Olga and Gardner, Anne-Christine and Honkapohja, Alpo and Hundt, Marianne and Schreier, Daniel},
+   publisher = {John Benjamins},
+   address = {Amsterdam & Philadelphia},
+   pages = {113–136},
+   year = {2014},
+   type = {Book Section}
+}
+
+@book{RN337,
+   author = {Anderwald, Lieselotte},
+   title = {Language between description and prescription: Verbs and verb categories in nineteenth-century grammars of English},
+   publisher = {Oxford University Press},
+   address = {Oxford},
+   year = {2016},
+   type = {Book}
+}
+
+@article{RN450,
+   author = {Anderwald, Lieselotte},
+   title = {The progressive as a symbol of national superiority in nineteenth-century British grammars},
+   journal = {Language & Communication},
+   volume = {48},
+   pages = {66–78},
+   year = {2016},
+   type = {Journal Article}
+}
+
+@inbook{RN338,
+   author = {Anderwald, Lieselotte},
+   title = {‘Vernacular universals’ in nineteenth-century grammar writing},
+   booktitle = {Exploring future paths for historical sociolinguistics},
+   editor = {Säily, Tanja and Nurmi, Arja and Palander-Collin, Minna and Auer, Anita},
+   publisher = {John Benjamins},
+   address = {Amsterdam & Philadelphia},
+   pages = {275–302},
+   year = {2017},
+   type = {Book Section}
+}
+
+@inbook{RN581,
+   author = {Anderwald, Lieselotte},
+   title = {Empirically charting the success of prescriptivism: Some case studies of nineteenth-century English},
+   booktitle = {From data to evidence in English language research},
+   editor = {Suhr, Carla and Nevalainen, Terttu and Taavitsainen, Irma},
+   publisher = {Brill},
+   address = {Leiden & Boston},
+   pages = {88–108},
+   year = {2019},
+   type = {Book Section}
+}
+
+@inbook{RN583,
+   author = {Anderwald, Lieselotte},
+   title = {American English gotten: Historical retention, change from below, or something else?},
+   booktitle = {Voices past and present – studies of involved, speech-related and spoken texts: In honor of Merja Kytö},
+   editor = {Jonsson, Ewa and Larsson, Tove},
+   publisher = {John Benjamins},
+   address = {Amsterdam & Philadelphia},
+   pages = {187–204},
+   year = {2020},
+   type = {Book Section}
+}
+
+@inbook{RN584,
+   author = {Anderwald, Lieselotte},
+   title = {The linguistic value of investigating historical prescriptivism},
+   booktitle = {Language prescription: Values, ideologies and identity},
+   editor = {Chapman, Don and Rawlins, Jacob D.},
+   publisher = {Multilingual Matters},
+   address = {Bristol & Blue Ridge Summit},
+   pages = {73–94},
+   year = {2020},
+   type = {Book Section}
+}
+
+@inbook{RN582,
+   author = {Anderwald, Lieselotte},
+   title = {Historical retention, progressive nation, or the eye of the beholder? The evolution of morphological Americanisms},
+   booktitle = {Earlier North American Englishes},
+   editor = {Kytö, Merja and Siebers, Lucia},
+   publisher = {John Benjamins},
+   address = {Amsterdam & Philadelphia},
+   pages = {89–122},
+   year = {2022},
+   type = {Book Section}
+}
+
+@book{RN99,
+   author = {Andrew, James},
+   title = {Institutes of grammar, as applicable to the English language, or as introductory to the study of other languages, systematically arranged, and briefly explained. To which are added some chronological tables},
+   publisher = {Black, Parbury, and Allen},
+   address = {London},
+   year = {1817},
+   type = {Book}
+}
+
+@book{RN694,
+   author = {Anonymous},
+   title = {The vulgarities of speech corrected},
+   publisher = {Bullcock},
+   address = {London},
+   year = {1826},
+   type = {Book}
+}
+
+@misc{RN708,
+   author = {Anonymous},
+   title = {Letter writing},
+   year = {1845},
+   type = {Newspaper Article}
+}
+
+@book{RN230,
+   author = {Anonymous},
+   title = {An abridgment of the pupil teacher’s English grammar and etymology, adapted to the higher classes of elementary schools},
+   publisher = {Simpkin, Marshall, and Co. and Cheltenham: Wight and Bailey},
+   address = {London},
+   year = {1848},
+   type = {Book}
+}
+
+@book{RN231,
+   author = {Anonymous},
+   title = {English grammar and composition},
+   publisher = {William and Robert Chambers},
+   address = {London & Edinburgh},
+   year = {1853},
+   type = {Book}
+}
+
+@misc{RN709,
+   author = {Anonymous},
+   title = {Sam Weller’s valentine},
+   year = {1860},
+   type = {Newspaper Article}
+}
+
+@book{RN152,
+   author = {Anonymous},
+   title = {English grammar for elementary schools},
+   publisher = {Daldy, Isbister & Co.},
+   address = {London},
+   year = {1877},
+   type = {Book}
+}
+
+@book{RN154,
+   author = {Anonymous},
+   title = {Summary of English grammar; compiled for the use of the Notting Hill high school},
+   publisher = {Rivingtons},
+   address = {London},
+   year = {1885},
+   type = {Book}
+}
+
+@book{RN153,
+   author = {Anonymous},
+   title = {English grammar},
+   publisher = {State Printing Office},
+   address = {Sacramento, California},
+   year = {1888},
+   type = {Book}
+}
+
+@book{RN720,
+   author = {ARCHER},
+   title = {A Representative Corpus of Historical English Registers version 2},
+   publisher = {Originally compiled under the supervision of Douglas Biber and Edward Finegan at Northern Arizona University and University of Southern California; modified and expanded by subsequent members of a consortium of universities. Current member universities are Bamberg, Freiburg, Heidelberg, Helsinki, Lancaster, Leicester, Manchester, Michigan, Northern Arizona, Santiago de Compostela, Southern California, Trier, Uppsala, Zurich. Examples of usage taken from ARCHER were obtained under the terms of the ARCHER User Agreement},
+   year = {1990–1993/2002/2007/2010/2013/2016},
+   type = {Book}
+}
+
+@inbook{RN793,
+   author = {Aronin, Larissa},
+   title = {What is multilingualism?},
+   booktitle = {Twelve lectures on multilingualism},
+   editor = {Singleton, David and Aronin, Larissa},
+   publisher = {Multilingual Matters},
+   address = {Bristol & Blue Ridge Summit},
+   pages = {3–34},
+   year = {2019},
+   type = {Book Section}
+}
+
+@inbook{RN443,
+   author = {Ashby, Michael and Przedlacka, Joanna},
+   title = {Technology and pronunciation teaching, 1890–1940},
+   booktitle = {The history of language learning and teaching. Volume II: 19th–20th century Europe},
+   editor = {McLelland, Nicola and Smith, Richard},
+   publisher = {Legenda},
+   address = {Cambridge},
+   pages = {161–178},
+   year = {2018},
+   type = {Book Section}
+}
+
+@book{RN233,
+   author = {Atkin, John},
+   title = {A practical and self-instructing English grammar, comprising the principles of that science with copiousness, perspicuity, and precision. Containing various specimens of etymological and syntactical parsing; numerous exercises for correction; and copious elliptical lessons},
+   publisher = {George Hunter},
+   address = {Hull},
+   year = {1845},
+   type = {Book}
+}
+
+@inbook{RN641,
+   author = {Auer, Anita},
+   title = {Precept and practice: The influence of prescriptivism on the English subjunctive},
+   booktitle = {Syntax, style and grammatical norms: English from 1500–2000},
+   editor = {Dalton-Puffer, Christiane and Kastovsky, Dieter and Ritt, Nikolaus and Schendl, Herbert},
+   publisher = {Peter Lang},
+   address = {Frankfurt},
+   pages = {33–53},
+   year = {2006},
+   type = {Book Section}
+}
+
+@inbook{RN630,
+   author = {Auer, Anita and Gardner, Anne-Christine and Iten, Mark},
+   title = {Patterns of linguistic variation in Late Modern English pauper petitions from berkshire and Dorset},
+   booktitle = {Intra-writer variation in historical sociolinguistics},
+   editor = {Schiegg, Markus and Huber, Judith},
+   publisher = {Peter Lang},
+   address = {Oxford & New York},
+   pages = {133–156},
+   year = {2023},
+   type = {Book Section}
+}
+
+@article{RN398,
+   author = {Bailey, George},
+   title = {Ki(ng) in the north: Effects of duration, boundary, and pause on post-nasal [ɡ]-presence},
+   journal = {Laboratory Phonology},
+   volume = {10(1): 3},
+   pages = {1–26},
+   year = {2019},
+   type = {Journal Article}
+}
+
+@book{RN598,
+   author = {Bailey, Richard W.},
+   title = {Images of English: A cultural history of the language},
+   publisher = {Cambridge University Press},
+   address = {Cambridge},
+   year = {1992},
+   type = {Book}
+}
+
+@book{RN16,
+   author = {Bain, Alexander},
+   title = {An English grammar},
+   publisher = {Longman, Green, Longman, Roberts, and Green},
+   address = {London},
+   year = {1863},
+   type = {Book}
+}
+
+@book{RN234,
+   author = {Balch, William S.},
+   title = {A grammar of the English language; explained according to the principles of truth and common sense, and adapted to the capacities of all who think. Designed for the use of schools, academies, and private learners},
+   publisher = {B.B. Mussey},
+   address = {Boston},
+   edition = {4th},
+   year = {1841},
+   type = {Book}
+}
+
+@article{RN444,
+   author = {Bandiera, Oriana and Mohnen, Myra and Rasul, Imran and Viarengo, Martina},
+   title = {Nation-building through compulsory schooling during the age of mass migration},
+   journal = {The Economic Journal},
+   volume = {129},
+   number = {617},
+   pages = {62–109},
+   year = {2019},
+   type = {Journal Article}
+}
+
+@book{RN544,
+   author = {Bann, Jennifer and Corbett, John},
+   title = {Spelling Scots: The orthography of literary Scots, 1700–2000},
+   publisher = {Edinburgh University Press},
+   address = {Edinburgh},
+   year = {2015},
+   type = {Book}
+}
+
+@book{RN259,
+   author = {Barnes, William},
+   title = {The elements of English grammar, with a set of questions and exercises},
+   publisher = {Longman and Co.; Whittaker and Co.; and Hamilton and Adams},
+   address = {London},
+   year = {1842},
+   type = {Book}
+}
+
+@book{RN120,
+   author = {Barnes, William},
+   title = {A philological grammar, grounded upon English, and formed from a comparison of more than sixty languages. Being an introduction to the science of grammar, and a help to grammars of all languages, especially English, Latin, and Greek},
+   publisher = {John Russell Smith},
+   address = {London},
+   year = {1854},
+   type = {Book}
+}
+
+@inbook{RN538,
+   author = {Barras, William},
+   title = {Residual rhoticity and emergent r-sandhi in the north west and south west of England: Different approaches to hiatus-resolution?},
+   booktitle = {Sociolinguistics in England},
+   editor = {Braber, Natalie and Jansen, Sandra},
+   publisher = {Palgrace Macmillan},
+   address = {London},
+   pages = {363–392},
+   year = {2018},
+   type = {Book Section}
+}
+
+@book{RN142,
+   author = {Barrett Jr., Solomon},
+   title = {The principles of grammar: Being a compendious treatise on the languages, English, Latin, and Greek; founded on the immutable principle of the relation which one word sustains to another},
+   publisher = {Joel Munsell},
+   address = {Albany},
+   year = {1848},
+   type = {Book}
+}
+
+@book{RN157,
+   author = {Baskervill, William M. and Sewell, J.W.},
+   title = {An English grammar for the use of high school, academy, and college classes},
+   publisher = {American Book Company},
+   address = {New York, Cincinnati, Chicago},
+   year = {1895},
+   type = {Book}
+}
+
+@book{RN435,
+   author = {Batchelor, Thomas},
+   title = {An orthoëpical analysis of the English language},
+   publisher = {Diddier & Tebbet},
+   address = {London},
+   year = {1809},
+   type = {Book}
+}
+
+@inbook{RN370,
+   author = {Beal, Joan C.},
+   title = {The Jocks and the Geordies: Modified standards in eighteenth-century pronouncing dictionaries},
+   booktitle = {English historical linguistics 1994: Papers from the 8th international conference on English historical linguistics (8 ICEHL, Edinburgh, 19–23 September 1994)},
+   editor = {Britton, Derek},
+   publisher = {John Benjamins},
+   address = {Amsterdam & Philadelphia},
+   pages = {363–382},
+   year = {1996},
+   type = {Book Section}
+}
+
+@book{RN371,
+   author = {Beal, Joan C.},
+   title = {English pronunciation in the eighteenth century: Thomas Spence’s grand repository of the English language (1775)},
+   publisher = {Clarendon Press},
+   address = {Oxford},
+   year = {1999},
+   type = {Book}
+}
+
+@inbook{RN373,
+   author = {Beal, Joan C.},
+   title = {English dialects in the North of England: Phonology},
+   booktitle = {A handbook of varieties of English, volume I: Phonology},
+   editor = {Schneider, Edgar W. and Burridge, Kate and Kortmann, Bernd and Mesthrie, Rajend and Upton, Clive},
+   publisher = {De Gruyter},
+   address = {Berlin & New York},
+   pages = {113–133},
+   year = {2004},
+   type = {Book Section}
+}
+
+@book{RN339,
+   author = {Beal, Joan C.},
+   title = {English in modern times, 1700–1945},
+   publisher = {Arnold},
+   address = {London},
+   year = {2004},
+   type = {Book}
+}
+
+@inbook{RN340,
+   author = {Beal, Joan C.},
+   title = {Pronouncing dictionaries—I: Eighteenth and early nineteenth centuries},
+   booktitle = {The Oxford history of English lexicography: Specialized dictionaries, volume II},
+   editor = {Cowie, A. P.},
+   publisher = {Clarendon Press},
+   address = {Oxford},
+   pages = {149–175},
+   year = {2009},
+   type = {Book Section}
+}
+
+@inbook{RN485,
+   author = {Beal, Joan C.},
+   title = {Prescriptivism and the suppression of variation},
+   booktitle = {Eighteenth-century English: Ideology and change},
+   editor = {Hickey, Raymond},
+   publisher = {Cambridge University Press},
+   address = {Cambridge},
+   pages = {21–37},
+   year = {2010},
+   type = {Book Section}
+}
+
+@inbook{RN572,
+   author = {Beal, Joan C.},
+   title = {Can’t see the wood for the trees? Corpora and the study of Late Modern English},
+   booktitle = {Middle and Modern English corpus linguistics: A multi-dimensional approach},
+   editor = {Markus, Manfred and Iyeiri, Yoko and Heuberger, Reinhard and Chamson, Emil},
+   publisher = {John Benjamins},
+   address = {Amsterdam & Philadelphia},
+   pages = {13–29},
+   year = {2012},
+   type = {Book Section}
+}
+
+@article{RN431,
+   author = {Beal, Joan C.},
+   title = {The place of pronunciation in eighteenth-century grammars of English},
+   journal = {Transactions of the Philological Society},
+   volume = {111},
+   number = {2},
+   pages = {165–178},
+   year = {2013},
+   type = {Journal Article}
+}
+
+@inbook{RN608,
+   author = {Beal, Joan C.},
+   title = {‘A received pronunciation’: Eighteenth-century pronouncing dictionaries and the precursors of RP},
+   booktitle = {Late Modern English: Novel encounters},
+   editor = {Kytö, Merja and Smitterberg, Erik},
+   publisher = {John Benjamins},
+   address = {Amsterdam & Philadelphia},
+   pages = {21–41},
+   year = {2020},
+   type = {Book Section}
+}
+
+@article{RN574,
+   author = {Beal, Joan C.},
+   title = {‘Practised among the common people’: ‘Vulgar’ pronunciations in eighteenth-century pronouncing dictionaries},
+   journal = {English Language & Linguistics},
+   volume = {27},
+   number = {3},
+   pages = {447–467},
+   year = {2023},
+   type = {Journal Article}
+}
+
+@inbook{RN618,
+   author = {Beal, Joan C. and Lukač, Morana and Straaijer, Robin},
+   title = {Linguistic prescriptivism: An evolving field},
+   booktitle = {The Routledge handbook of linguistic prescriptivism},
+   editor = {Beal, Joan C. and Lukač, Morana and Straaijer, Robin},
+   publisher = {Routledge},
+   address = {Abingdon & New York},
+   pages = {xix–xxxi},
+   year = {2023},
+   type = {Book Section}
+}
+
+@inbook{RN407,
+   author = {Beal, Joan C. and Sen, Ranjan},
+   title = {Towards a corpus of eighteenth-century English phonology},
+   booktitle = {Recent advances in corpus linguistics: Developing and exploiting corpora},
+   editor = {Vandelanotte, Lieven and Davidse, Kristin and Gentens, Caroline and Kimps, Ditte},
+   publisher = {Brill},
+   address = {Amsterdam & New York},
+   pages = {31–53},
+   year = {2014},
+   type = {Book Section}
+}
+
+@article{RN375,
+   author = {Beal, Joan C. and Sen, Ranjan and Yáñez-Bouza, Nuria and Wallis, Christine},
+   title = {En[dj]uring [ʧ]unes or ma[tj]ure [ʤ]ukes? Yod-coalescence and yod-dropping in the eighteenth-century English phonology},
+   journal = {English Language & Linguistics},
+   volume = {24},
+   number = {3},
+   pages = {493–526},
+   year = {2020},
+   type = {Journal Article}
+}
+
+@article{RN343,
+   author = {Beal, Joan C. and Sturiale, Massimo},
+   title = {Prescriptivism and pronouncing dictionaries: Past and present},
+   journal = {Language & History},
+   volume = {55},
+   number = {1},
+   pages = {1–4},
+   year = {2012},
+   type = {Journal Article}
+}
+
+@article{RN660,
+   author = {Belando, Delia},
+   title = {Tapped /r/ in RP: A corpus-based sociophonetic study across the twentieth century},
+   journal = {Linguistics Vanguard},
+   pages = {1–10},
+   year = {2023},
+   type = {Journal Article}
+}
+
+@book{RN426,
+   author = {Benezet, Anthony},
+   title = {The Pennsylvania spelling book, or youth’s friendly instructor and monitor: On an easy plan, for exciting the attention, and facilitating the instruction of children and others, in spelling and reading; and acquainting them with the essential parts of orthography, pointing, &c. As also, training their minds to early sentiments of piety and virtue. More particularly calculated for the use of parents, guardians and others, remote from achools; in the private tuition of their children, and illiterate domesticks, &c.},
+   publisher = {Joseph Crukshank},
+   address = {Philadelphia},
+   edition = {2nd},
+   year = {1779},
+   type = {Book}
+}
+
+@book{RN624,
+   author = {Biber, Douglas and Johansson, Stig and Leech, Geoffrey N. and Conrad, Susan and Finegan, Edward},
+   title = {Grammar of spoken and written English},
+   publisher = {John Benjamins},
+   address = {Amsterdam & Philadelphia},
+   year = {2021},
+   type = {Book}
+}
+
+@book{RN696,
+   author = {Bingham, Caleb},
+   title = {The Columbian orator: Containing a variety of original and selected pieces together with rules calculated to improve youth and others in the ornamental and useful art of eloquence},
+   publisher = {Printed for Caleb Bingham and Co.},
+   address = {Boston},
+   year = {1817},
+   type = {Book}
+}
+
+@book{RN252,
+   author = {Bingham, William},
+   title = {A grammar of the English language: For the use of schools and academies. With copious parsing exercises},
+   publisher = {E.H. Butler & Co.},
+   address = {Philadelphia},
+   year = {1867},
+   type = {Book}
+}
+
+@book{RN697,
+   author = {Bliss, Alan J.},
+   title = {Spoken English in Ireland: 1600–1740},
+   publisher = {Dolmen Press},
+   address = {Dublin},
+   year = {1979},
+   type = {Book}
+}
+
+@book{RN2,
+   author = {Booth, David},
+   title = {The principles of English grammar},
+   publisher = {Charles Knight and Co.},
+   address = {London},
+   year = {1837},
+   type = {Book}
+}
+
+@book{RN611,
+   author = {Bourdieu, Pierre},
+   title = {Language and symbolic power},
+   publisher = {Polity Press},
+   address = {Cambridge},
+   year = {1991},
+   type = {Book}
+}
+
+@book{RN603,
+   author = {Brown, Goold},
+   title = {The institutes of English grammar},
+   publisher = {Samuel Wood},
+   address = {New York},
+   year = {1823},
+   type = {Book}
+}
+
+@book{RN236,
+   author = {Brown, Goold},
+   title = {The grammar of English grammars, with an introduction historical and critical; the whole methodically arranged and amply illustrated; with forms of correcting and of parsing, improprieties for correction, examples for parsing, questions for examination, exercises for writing, observations for the advanced student, decisions and proofs for the settlement of disputed points, occasional strictures and defences, an exhibition of the several methods of analysis, and a key to the oral exercises: To which are added four appendixes, pertaining separately to the four parts of grammar},
+   publisher = {Samuel S. & William Wood},
+   address = {New York},
+   year = {1851},
+   type = {Book}
+}
+
+@book{RN45,
+   author = {Brown, Goold},
+   title = {The institutes of English grammar, methodically arranged; with forms of parsing and correcting, examples for parsing, questions for examination, false syntax for correction, exercises for writing, observations for the advanced student, five methods of analysis, and a key to the oral exercises: To which are added four appendixes. Designed for the use of schools, academies, and private learners},
+   publisher = {Samuel S. & William Wood},
+   address = {New York},
+   edition = {New stereotype},
+   year = {1857},
+   type = {Book}
+}
+
+@book{RN264,
+   author = {Brown, James},
+   title = {An English grammar, in three books. Developing the new science, made up of those constructive principles which form a sure guide in using the English language; but which are not found in the old theory of English grammar. Book II.},
+   publisher = {John T. Lange},
+   address = {Philadelphia},
+   year = {1849},
+   type = {Book}
+}
+
+@book{RN647,
+   author = {Buchanan, James},
+   title = {Linguæ Britannicæ vera pronunciatio: Or, a new English dictionary},
+   publisher = {Printed for A. Millar},
+   address = {London},
+   year = {1757},
+   type = {Book}
+}
+
+@book{RN136,
+   author = {Bullen, Henry St. John and Heycock, Charles},
+   title = {Linguæ Anglicanæ clavis; or rudiments of English grammar, so arranged for the use of schools, as to form a new and easy introduction to Latin and other classical grammars.},
+   publisher = {Arthur Hall, Virtue & Co., and Leicester: T. Chapman Browne, Bible & Crown},
+   address = {London},
+   year = {1853},
+   type = {Book}
+}
+
+@book{RN46,
+   author = {Bullions, Peter},
+   title = {The principles of English grammar; comprising the substance of the most approved English grammars extant, with copious exercises in parsing and syntax. For the use of schools},
+   publisher = {Pratt, Woodford & Co.},
+   address = {New York},
+   edition = {new},
+   year = {1851},
+   type = {Book}
+}
+
+@book{RN265,
+   author = {Burnet, A.},
+   title = {An English school grammar},
+   publisher = {Adam and Charles Black, and Bell and Bradfute},
+   address = {Edinburgh},
+   year = {1838},
+   type = {Book}
+}
+
+@book{RN266,
+   author = {Burns, Elijah A.},
+   title = {Principles of English grammar, defined and illustrated. To which are added pieces in prose and poetry, designed for analytical exercises; and false syntax for correction},
+   publisher = {Applegate & Co.},
+   address = {Cincinnati},
+   edition = {6th},
+   year = {1864},
+   type = {Book}
+}
+
+@book{RN162,
+   author = {Burton, James},
+   title = {The beginners' drill-book of English grammar, adapted for middle-class and elementary schools},
+   publisher = {Rivingtons},
+   address = {London, Oxford & Cambridge},
+   year = {1878},
+   type = {Book}
+}
+
+@book{RN267,
+   author = {Burtt, Andrew},
+   title = {A practical grammar of the English language, synthetic and analytic. Adapted to the wants of public schools, academies, and private learners},
+   publisher = {A.H. English & Co.},
+   address = {Pittsburgh},
+   year = {1869},
+   type = {Book}
+}
+
+@inbook{RN597,
+   author = {Busse, Beatrix and Gather, Kirsten and Kleiber, Ingo},
+   title = {Assessing the connections between English grammarians of the nineteenth century – a corpus-based network analysis},
+   booktitle = {Grammar and corpora 2016},
+   editor = {Fuß, Eric and Konopka, Marek and Trawiński, Beata and Waßner, Ulrich H.},
+   publisher = {Heidelberg University Publishing},
+   address = {Heidelberg},
+   pages = {435–442},
+   year = {2016},
+   type = {Book Section}
+}
+
+@inbook{RN344,
+   author = {Busse, Beatrix and Gather, Kirsten and Kleiber, Ingo},
+   title = {Paradigm shifts in 19th-century British grammar writing: A network of texts and authors},
+   booktitle = {Norms and conventions in the history of English},
+   editor = {Bös, Birte and Claridge, Claudia},
+   publisher = {John Benjamins},
+   address = {Amsterdam & Philadelphia},
+   year = {2019},
+   type = {Book Section}
+}
+
+@inbook{RN585,
+   author = {Busse, Beatrix and Gather, Kirsten and Kleiber, Ingo},
+   title = {A corpus-based analysis of grammarians’ references in 19th-century British grammars},
+   booktitle = {Variation in time and space: Observing the world through corpora},
+   editor = {Čermáková, Anna and Malá, Markéta},
+   publisher = {De Gruyter},
+   address = {Berlin & Boston},
+   pages = {133–172},
+   year = {2021},
+   type = {Book Section}
+}
+
+@book{RN652,
+   author = {Bybee, Joan},
+   title = {Language change},
+   publisher = {Cambridge University Press},
+   address = {Cambridge},
+   year = {2015},
+   type = {Book}
+}
+
+@book{RN269,
+   author = {Caldwell, Sidney S.},
+   title = {A new system of English grammar, by the study of which youths and adults may become accomplished grammarians in three or four months, without the aid of a teacher},
+   publisher = {Printed for the Author},
+   address = {Nashville, Tenn.},
+   edition = {2nd},
+   year = {1859},
+   type = {Book}
+}
+
+@article{RN944,
+   author = {Calle-Martín, Javier},
+   title = {Prescriptivism and language use in Late Modern English},
+   journal = {Studia Neophilologica},
+   volume = {96},
+   number = {3},
+   pages = {735–740},
+   year = {2024},
+   type = {Journal Article}
+}
+
+@article{RN530,
+   author = {Campbell-Kibler, Kathryn},
+   title = {Intersecting variables and perceived sexual orientation},
+   journal = {American Speech},
+   volume = {86},
+   number = {1},
+   pages = {52–68},
+   year = {2011},
+   type = {Journal Article}
+}
+
+@article{RN527,
+   author = {Campbell-Kibler, Kathryn},
+   title = {The sociolinguistic variant as a carrier of social meaning},
+   journal = {Language Variation and Change},
+   volume = {22},
+   number = {3},
+   pages = {423–441},
+   year = {2011},
+   type = {Journal Article}
+}
+
+@book{RN17,
+   author = {Cardell, William S.},
+   title = {Philosophic grammar of the English language, in connection with the laws of matter and of thought; and conformed to the best modern usage: With definitions and practical exemplifications of the words which, not being before explained, have caused much of the perplexity in attempted expositions of speech. Designed for private students, foreigners, and the higher classes in schools.},
+   publisher = {Uriah Hunt},
+   address = {Philadelphia},
+   year = {1827},
+   type = {Book}
+}
+
+@book{RN163,
+   author = {Carpenter, George Rice},
+   title = {Principles of English grammar. For the use of schools},
+   publisher = {Macmillan, and London: Macmillan & Co.},
+   address = {New York},
+   year = {1902},
+   type = {Book}
+}
+
+@inbook{RN472,
+   author = {Chapman, Don},
+   title = {The eighteenth-century grammarians as language experts},
+   booktitle = {Grammars, grammarians and grammar-writing in eighteenth-century England},
+   editor = {Tieken-Boon van Ostade, Ingrid},
+   publisher = {Mouton de Gruyter},
+   address = {Berlin & New York},
+   pages = {21–36},
+   year = {2008},
+   type = {Book Section}
+}
+
+@inbook{RN601,
+   author = {Chapman, Don},
+   title = {Are you a descriptivist or a prescriptivist? The meaning of the term descriptivism and the values of those who use it},
+   booktitle = {Language prescription: Values, ideologies and identity},
+   editor = {Chapman, Don},
+   publisher = {Multilingual Matters},
+   address = {Bristol & Blue Ridge Summit},
+   pages = {46–70},
+   year = {2020},
+   type = {Book Section}
+}
+
+@book{RN651,
+   author = {Chomsky, Noam and Halle, Morris},
+   title = {The sound pattern of English},
+   publisher = {Harper & Row},
+   address = {New York},
+   year = {1968},
+   type = {Book}
+}
+
+@inbook{RN680,
+   author = {Clark, Urszula},
+   title = {The English West Midlands: Phonology},
+   booktitle = {A handbook of varieties of English, volume I: Phonology},
+   editor = {Schneider, Edgar W. and Burridge, Kate and Kortmann, Bernd and Mesthrie, Rajend and Upton, Clive},
+   publisher = {De Gruyter},
+   address = {Berlin & New York},
+   pages = {134–162},
+   year = {2004},
+   type = {Book Section}
+}
+
+@book{RN47,
+   author = {Clark, William},
+   title = {English grammar, systematically arranged in a series of easy lessons appropriately designated; and characterized by many new and important features: Adapted to the capacities of youth at school, and adults desirous of becoming acquainted with the principles requisite to speak and write the English language correctly; compiled from the best authorities},
+   publisher = {Printed by N. Walker for the author},
+   address = {Wisbech},
+   year = {1835},
+   type = {Book}
+}
+
+@book{RN237,
+   author = {Clarke, Hyde},
+   title = {A grammar of the English tongue, spoken and written; for self-teaching and for schools},
+   publisher = {John Weale},
+   address = {London},
+   year = {1853},
+   type = {Book}
+}
+
+@book{RN273,
+   author = {Cobbett, William},
+   title = {A grammar of the English language, in a series of letters. Intended for the use of schools and of young persons in general; but, more especially for the use of soldiers, sailors, apprentices, and plough-boys},
+   publisher = {Printed for the author},
+   address = {New York},
+   year = {1818},
+   type = {Book}
+}
+
+@book{RN18,
+   author = {Cobbett, William},
+   title = {A grammar of the English language, in a series of letters. Intended for the use of schools and of young persons in general; but, more especially for the use of soldiers, sailors, apprentices, and plough-boys},
+   publisher = {Thomas Dolby},
+   address = {London},
+   year = {1819},
+   type = {Book}
+}
+
+@book{RN135,
+   author = {Cobbin, Ingram},
+   title = {Elements of English grammar: Expressly designed for the juvenile student, either at home or in preparatory schools. Illustrated},
+   publisher = {William Tegg},
+   address = {London},
+   edition = {33rd},
+   year = {1864},
+   type = {Book}
+}
+
+@book{RN3,
+   author = {Coghlan, John},
+   title = {A critique and textual outline of English grammar, being an attempt to exhibit the true grammatical basis on which to develop the structure, simplify the treatment, and facilitate the acquisition of the English language},
+   publisher = {William P. Nimmo},
+   address = {Edinburgh},
+   edition = {Revised impression},
+   year = {1868},
+   type = {Book}
+}
+
+@book{RN250,
+   author = {Colegrove, William},
+   title = {A complete scientific grammar of the English language, with an appendix containing a treatise on composition, specimens of English and American literature, a defense of phonetics, &c., &c., for the use of colleges, schools, and private learners},
+   publisher = {The Authors' Publishing Company},
+   address = {New York},
+   year = {1879},
+   type = {Book}
+}
+
+@book{RN132,
+   author = {Collier, William Francis },
+   title = {A grammar of the English language, with a sketch of its history: For schools},
+   publisher = {Thomas Laurie and London: Simpkin, Marshall and Co.},
+   address = {Edinburgh},
+   year = {1866},
+   type = {Book}
+}
+
+@inbook{RN345,
+   author = {Collins, Beverley and Mees, Inger},
+   title = {Pronouncing dictionaries—II: Mid-nineteenth century to the present day},
+   booktitle = {The Oxford history of English lexicography: Specialized dictionaries, volume II},
+   editor = {Cowie, A. P.},
+   publisher = {Clarendon Press},
+   address = {Oxford},
+   pages = {176–217},
+   year = {2009},
+   type = {Book Section}
+}
+
+@book{RN20,
+   author = {Comly, John},
+   title = {English grammar, made easy to the teacher and pupil. Originally compiled for the use of west-town boarding school, Pennsylvania},
+   publisher = {Kimber and Sharpless},
+   address = {Philadelphia},
+   edition = {15th},
+   year = {1834},
+   type = {Book}
+}
+
+@book{RN663,
+   author = {Comstock, Andrew},
+   title = {Practical elocution, or, the art of reading simplified},
+   publisher = {William Brown, Printer},
+   address = {Philadelphia},
+   year = {1830},
+   type = {Book}
+}
+
+@book{RN666,
+   author = {Comstock, Andrew},
+   title = {A system of eluction, with special reference to gesture, to the treatment of stammering, and defective articulation, comprising numerous diagrams, and engraved figures, illustrative of the subject},
+   publisher = {Published by the author},
+   address = {Philadelphia},
+   year = {1843},
+   type = {Book}
+}
+
+@book{RN405,
+   author = {Comstock, Andrew},
+   title = {Comstock’s elocution, enlarged. A system of vocal gymnastics},
+   publisher = {T. B. Peterson & Brothers},
+   address = {Philadelphia},
+   year = {1868},
+   type = {Book}
+}
+
+@book{RN275,
+   author = {Connell, Robert},
+   title = {Improved system of English grammar, with copious exercises and explanatory observations; adapted alike to the use of schools, and to the purpose of private tuition},
+   publisher = {Andrew Rutherglen, Griffin and Co., and Orr and Sons; Edinburgh: Oliver and Boyd, and A. and C. Black; Aberdeen: Lewis Smith; Perth: James Dewar; London: Longman and Co., Simpkin, Marshall, and Co., and Whittaker and Co.},
+   address = {Glasgow},
+   edition = {4th},
+   year = {1843},
+   type = {Book}
+}
+
+@book{RN145,
+   author = {Connon, Charles Walker},
+   title = {A system of English grammar; founded on the philosophy of language and the practice of the best authors. With copious exercises. For use in schools and in private study.},
+   publisher = {Oliver & Boyd; and London: Simpkin, Marshall, & Co.},
+   address = {Edinburgh},
+   year = {1845},
+   type = {Book}
+}
+
+@book{RN593,
+   author = {Cooley, Arnold J.},
+   title = {Dictionary of the English language exhibiting the orthography, pronunciation, and definition of words, according to the prevailing usage of correct writers and speakers, with additional ‘notations’ of words differently pronounced by different orthoëpists; and including the participles, adverbs, substantives, and other derivatives, not generally found in dictionaries, and also a large number of classical and foreign words and terms of modern art and science},
+   publisher = {W. and R. Chambers},
+   address = {London & Edinburgh},
+   year = {1861},
+   type = {Book}
+}
+
+@book{RN672,
+   author = {Cooper, Christopher},
+   title = {Grammatica linguæ Anglicanæ},
+   publisher = {J. Richardson},
+   address = {London},
+   year = {1685},
+   type = {Book}
+}
+
+@book{RN671,
+   author = {Cooper, Christopher},
+   title = {The English teacher},
+   publisher = {the author},
+   address = {London},
+   year = {1687},
+   type = {Book}
+}
+
+@inbook{RN560,
+   author = {Cooper, Paul},
+   title = {Russian dolls and dialect literature: The enregisterment of nineteenth century ‘Yorkshire’ dialects},
+   booktitle = {Dialect writing and the North of England},
+   editor = {Honeybone, Patrick and Maguire, Warren},
+   publisher = {Edinburgh University Press},
+   address = {Edinburgh},
+   pages = {126–146},
+   year = {2020},
+   type = {Book Section}
+}
+
+@article{RN576,
+   author = {Cooper, Paul},
+   title = {Yorkshire folk versus Yorkshire boors: Evidence for sociological fractionation in nineteenth-century Yorkshire dialect writing},
+   journal = {English Language & Linguistics},
+   volume = {27},
+   number = {3},
+   pages = {469–489},
+   year = {2023},
+   type = {Journal Article}
+}
+
+@book{RN410,
+   author = {Corrigan, Karen P.},
+   title = {Irish English, volume 1 – Northern Ireland},
+   publisher = {Edinburgh University Press},
+   address = {Edinburgh},
+   year = {2010},
+   type = {Book}
+}
+
+@book{RN334,
+   author = {Covell, L.T.},
+   title = {A digest of English grammar, synthetical and analytical, classified and methodically arranged; accompanied by a chart of sentences. And adapted to the use of schools},
+   publisher = {D. Appleton & Co; and Pittsburg [sic!]: A.H. English & Co.},
+   address = {New York},
+   edition = {7th},
+   year = {1855},
+   type = {Book}
+}
+
+@book{RN123,
+   author = {Covell, L. T.},
+   title = {A digest of English grammar, synthetical and analytical, classified and methodically arranged; accompanied by a chart of sentences, and adapted to the use of schools},
+   publisher = {D. Appleton & Co.; and Cincinnati: Rickey, Mallory & Company},
+   address = {New York},
+   year = {1861},
+   type = {Book}
+}
+
+@book{RN670,
+   author = {Cox, Felicity and Fletcher, Janet},
+   title = {Australian English: Pronunciation and transcription},
+   publisher = {Cambridge University Press},
+   address = {Cambridge},
+   edition = {2nd},
+   year = {2017},
+   type = {Book}
+}
+
+@book{RN48,
+   author = {Cramp, William},
+   title = {The philosophy of language, containing practical rules of acquiring a knowledge of English grammar, with remarks on the principles of syntax and composition},
+   publisher = {Relfe and Fletcher},
+   address = {London},
+   year = {1838},
+   type = {Book}
+}
+
+@book{RN238,
+   author = {Crane, George},
+   title = {The principles of language; exemplified in a practical English grammar. With copious exercises. Designed as an introduction to the study of languages generally, for the use of schools, and self-instruction},
+   publisher = {Whittaker and Co.},
+   address = {London},
+   year = {1843},
+   type = {Book}
+}
+
+@book{RN97,
+   author = {Crombie, Alexander},
+   title = {A treatise on the etymology and syntax of the English language},
+   publisher = {J. Johnson},
+   address = {London},
+   edition = {2nd},
+   year = {1809},
+   type = {Book}
+}
+
+@book{RN276,
+   author = {Cruttenden, David H.},
+   title = {A rhetorical grammar of the English language, in which an objective and synthetic first course, to be used by the student as reading lessons after oral instructions by the teacher, is combined with a subjective and analytic second course, designed to assist the student in mastering the science of language and its applications},
+   publisher = {J.M. Bradstreet & Son},
+   address = {New York},
+   edition = {revised},
+   year = {1870},
+   type = {Book}
+}
+
+@book{RN432,
+   author = {Crystal, David},
+   title = {We are not amused: Victorian views on pronunciation as told in the pages of punch},
+   publisher = {Bodleian Library},
+   address = {Oxford},
+   year = {2017},
+   type = {Book}
+}
+
+@inbook{RN486,
+   author = {Crystal, David},
+   title = {Punch as a satirical usage guide},
+   booktitle = {English usage guides},
+   editor = {Tieken-Boon van Ostade, Ingrid},
+   publisher = {Oxford University Press},
+   address = {Oxford},
+   pages = {83–106},
+   year = {2018},
+   type = {Book Section}
+}
+
+@book{RN591,
+   author = {Curzan, Anne},
+   title = {Fixing English: Prescriptivism and language history},
+   publisher = {Cambridge University Press},
+   address = {Cambridge},
+   year = {2014},
+   type = {Book}
+}
+
+@book{RN721,
+   author = {DARE},
+   title = {Dictionary of American regional English online},
+   publisher = {Belknap Press of Harvard University Press},
+   address = {Cambridge, Massachusetts},
+   type = {Book}
+}
+
+@book{RN167,
+   author = {Davidson, William and Alcock, Joseph Crosby},
+   title = {English grammar and analysis},
+   publisher = {T.J. Allman},
+   address = {London},
+   year = {1876},
+   type = {Book}
+}
+
+@book{RN168,
+   author = {Davies, Henry William},
+   title = {An English grammar for the use of junior classes},
+   publisher = {Adam Miller},
+   address = {Toronto},
+   year = {1869},
+   type = {Book}
+}
+
+@book{RN718,
+   author = {Davies, Mark},
+   title = {The corpus of contemporary American English},
+   publisher = {Available online at https://www.english-corpora.org/coca/},
+   year = {2008},
+   type = {Book}
+}
+
+@book{RN719,
+   author = {Davies, Mark},
+   title = {The Corpus of Historical American English},
+   publisher = {Available online at https://www.english-corpora.org/coha/},
+   year = {2010},
+   type = {Book}
+}
+
+@article{RN487,
+   author = {de Vos, Machteld},
+   title = {‘Deze verscheydenheyt der voornamen’: Codification of third-person pronouns in early modern dutch},
+   journal = {Taal & Tongval},
+   volume = {74},
+   number = {1},
+   pages = {107–146},
+   year = {2022},
+   type = {Journal Article}
+}
+
+@inbook{RN702,
+   author = {de Vos, Machteld and van der Meulen, Marten},
+   title = {Suppressed no more: Prescriptivism and the evaluation of optional variability},
+   booktitle = {New horizons in prescriptivism research},
+   editor = {Yáñez-Bouza, Nuria and Rodríguez-Gil, María Esther and Pérez-Guerra, Javier},
+   publisher = {Multilingual Matters},
+   address = {Bristol & Jackson},
+   pages = {296–318},
+   year = {2024},
+   type = {Book Section}
+}
+
+@book{RN552,
+   author = {Dobson, Eric John},
+   title = {English pronunciation: 1500–1700. Volume 2, phonology},
+   publisher = {Oxford University Press},
+   address = {London},
+   year = {1957},
+   type = {Book}
+}
+
+@book{RN51,
+   author = {Doherty, Hugh},
+   title = {An introduction to English grammar, on universal principles},
+   publisher = {Simpkin, Marshall and Co.},
+   address = {London},
+   year = {1841},
+   type = {Book}
+}
+
+@book{RN604,
+   author = {Downey, Charlotte},
+   title = {The institutes of English grammar (1823), with selected pages from his grammar of English grammars},
+   publisher = {Scholars’ Facsimiles & Reprints},
+   address = {Delmar, NY},
+   year = {1982},
+   type = {Edited Book}
+}
+
+@inbook{RN587,
+   author = {Downey, Charlotte},
+   title = {The constants and variables which guided the development of American grammar writing in the 18th and 19th centuries},
+   booktitle = {The English reference grammar: Language and linguistics, writers and readers},
+   editor = {Leitner, Gerhard},
+   publisher = {Niemeyer},
+   address = {Tübingen},
+   pages = {334–350},
+   year = {1986},
+   type = {Book Section}
+}
+
+@inbook{RN452,
+   author = {Downey, Charlotte},
+   title = {Trends that shaped the development of 19th century American grammar writing},
+   booktitle = {English traditional grammars},
+   editor = {Leitner, Gerhard},
+   publisher = {John Benjamins},
+   address = {Amsterdam & Philadelphia},
+   pages = {27–38},
+   year = {1991},
+   type = {Book Section}
+}
+
+@inbook{RN632,
+   author = {Dyck, Ian},
+   title = {Cobbett, William (1763–1835)},
+   booktitle = {Oxford dictionary of national biography, volume 12},
+   editor = {Matthew, H. C. G. and Harrison, Brian},
+   publisher = {Oxford University Press},
+   address = {Oxford},
+   pages = {273–277},
+   year = {2004},
+   type = {Book Section}
+}
+
+@book{RN717,
+   author = {ECEG},
+   title = {Eighteenth-century English grammars database},
+   publisher = {Compiled by María E. Rodríguez-Gil & Nuria Yáñez-Bouza. University of Las Palmas de Gran Canaria and the University of Manchester. https://eceg.iatext.ulpgc.es},
+   year = {2010},
+   type = {Book}
+}
+
+@book{RN716,
+   author = {ECEP},
+   title = {Eighteenth-century English phonology database},
+   publisher = {Compiled by Joan C. Beal, Nuria Yáñez-Bouza, Ranjan Sen & Christine Wallis. University of Sheffield and Universidade de Vigo. Published by the Digital Humanities Institute, University of Sheffield. www.dhi.ac.uk/projects/ecep/},
+   year = {2015},
+   type = {Book}
+}
+
+@book{RN172,
+   author = {Edwardes, Lionel},
+   title = {Easy lessons in English grammar, designed for use in primary schools, and for the junior classes in seminaries and colleges},
+   publisher = {Alexander Thom},
+   address = {Dublin},
+   edition = {3rd},
+   year = {1877},
+   type = {Book}
+}
+
+@book{RN346,
+   author = {Ellis, Alexander John},
+   title = {On early English pronunciation. Part I},
+   publisher = {Asher Co. & Trübner & Co.},
+   address = {London & Berlin},
+   year = {1869},
+   type = {Book}
+}
+
+@book{RN376,
+   author = {Ellis, Alexander John},
+   title = {On early English pronunciation. Part II},
+   publisher = {Asher Co. & Trübner & Co},
+   address = {London & Berlin},
+   year = {1869},
+   type = {Book}
+}
+
+@book{RN654,
+   author = {Ellis, Alexander John},
+   title = {On early English pronunciation. Part III},
+   publisher = {Asher Co. & Trübner & Co.},
+   address = {London},
+   year = {1871},
+   type = {Book}
+}
+
+@book{RN377,
+   author = {Ellis, Alexander John},
+   title = {On early English pronunciation. Part IV},
+   publisher = {Trübner & Co.},
+   address = {London},
+   year = {1874},
+   type = {Book}
+}
+
+@book{RN644,
+   author = {Ellis, Alexander John},
+   title = {On early English pronunciation. Part V},
+   publisher = {Trübner & Co.},
+   address = {London},
+   year = {1889},
+   type = {Book}
+}
+
+@book{RN403,
+   author = {Elphinston, James},
+   title = {The principles of the English language, digested for the use of schools. Volume I},
+   publisher = {W. Bowyer & J. Nichols},
+   address = {London},
+   year = {1765},
+   type = {Book}
+}
+
+@book{RN111,
+   author = {Emmons, Samuel B.},
+   title = {The grammatical instructer; containing an exposition of all the essential rules of English grammar, with their variations carefully arranged under their respective parts of speech. The whole interspersed with a variety of familiar and entertaining illustrations, well adapted to impart a thorough and critical knowledge of the science},
+   publisher = {Waitt & Dow},
+   address = {Boston},
+   year = {1832},
+   type = {Book}
+}
+
+@article{RN535,
+   author = {Evans Wagner, Suzanne},
+   title = {Real-time evidence for age grad(ing) in late adolescence},
+   journal = {Language Variation and Change},
+   volume = {24},
+   number = {2},
+   pages = {179–202},
+   year = {2012},
+   type = {Journal Article}
+}
+
+@book{RN279,
+   author = {Felton, Oliver C.},
+   title = {The analytic and practical grammar. A concise manual of English grammar, arranged on the principle of analysis: Containing the first principles and rules, fully illustrated by examples; directions for constructing, analyzing and transposing sentences; a system of parsing, in some respects new and attractive; alternate exercises in correct and false syntax, arranged under most of the rules of syntax; and a series of parsing lessons in regular gradation from the simplest to the most abstruse. Designed for the use of common schools},
+   publisher = {W. & S.B. Ives; and Boston: B.B. Muzzey},
+   address = {Salem},
+   year = {1843},
+   type = {Book}
+}
+
+@article{RN455,
+   author = {Fens-De Zeeuw, Lyda},
+   title = {The HUGE presence of Lindley Murray},
+   journal = {English Today},
+   volume = {34},
+   number = {4},
+   pages = {54–61},
+   year = {2018},
+   type = {Journal Article}
+}
+
+@book{RN602,
+   author = {Finegan, Edward},
+   title = {Attitudes toward English usage},
+   publisher = {Teachers College Press},
+   address = {New York & London },
+   year = {1980},
+   type = {Book}
+}
+
+@book{RN4,
+   author = {Fisk, Allen},
+   title = {Murray’s English grammar simplified; designed to facilitate the study of the English language; comprehending the principles and rules of English grammar, illustrated by appropriate exercises; to which is added a series of questions for examination. Abridged for the use of schools},
+   publisher = {Z. Clark},
+   address = {Troy, N.Y.},
+   year = {1822},
+   type = {Book}
+}
+
+@book{RN173,
+   author = {Fleay, Frederick Gard},
+   title = {The logical English grammar},
+   publisher = {W. Swan Sonnenschein & Co.},
+   address = {London},
+   year = {1884},
+   type = {Book}
+}
+
+@article{RN701,
+   author = {Forrest, Jon and Wolfram, Walt},
+   title = {The status of (ing) in African American language: A quantitative analysis of social factors and internal constraints},
+   journal = {American Speech},
+   volume = {94},
+   number = {1},
+   pages = {72–90},
+   year = {2019},
+   type = {Journal Article}
+}
+
+@book{RN54,
+   author = {Fowle, William Bentley},
+   title = {The common school grammar, part first: Being a practical introduction to English grammar, with illustrative engravings; designed for preparatory schools},
+   publisher = {William B. Fowle},
+   address = {Boston},
+   year = {1847},
+   type = {Book}
+}
+
+@book{RN53,
+   author = {Fowler, William C.},
+   title = {The English language in its elements and forms. With a history of its origin and development. Designed for use of colleges and schools},
+   publisher = {Harper & Brothers},
+   address = {New York},
+   edition = {revised and enlarged},
+   year = {1855},
+   type = {Book}
+}
+
+@inbook{RN806,
+   author = {Fox, Susan and Torgersen, Eivind},
+   title = {Language change and innovation in London: Multicultural London English},
+   booktitle = {Sociolinguistics in England},
+   editor = {Braber, Natalie and Jansen, Sandra},
+   publisher = {Palgrave Macmillan},
+   address = {London},
+   pages = {189–214},
+   year = {2018},
+   type = {Book Section}
+}
+
+@book{RN243,
+   author = {Frazee, Bradford},
+   title = {An improved grammar of the English language, on the inductive system; with which elementary and progressive lessons in composition are combined. For the use of schools and academies, and private learners},
+   publisher = {Sorin and Ball; and Boston: B.B. Mussey},
+   address = {Philadelphia},
+   edition = {stereotype},
+   year = {1845},
+   type = {Book}
+}
+
+@book{RN675,
+   author = {Fulk, Robert D.},
+   title = {An introductory grammar of Old English: With an anthology of readings},
+   publisher = {ACMRS},
+   address = {Tempe, Arizona},
+   year = {2020},
+   type = {Book}
+}
+
+@article{RN564,
+   author = {Gardner, Anne-Christine},
+   title = {Speech reflections in Late Modern English pauper letters from Dorset},
+   journal = {English Language & Linguistics},
+   volume = {27},
+   number = {3},
+   pages = {491–516},
+   year = {2023},
+   type = {Journal Article}
+}
+
+@inbook{RN723,
+   author = {Gargesh, Ravinder},
+   title = {Indian English: Phonology},
+   booktitle = {A handbook of varieties of English, volume I: Phonology},
+   editor = {Schneider, Edgar W. and Burridge, Kate and Kortmann, Bernd and Mesthrie, Rajend and Upton, Clive},
+   publisher = {De Gruyter},
+   address = {Berlin & New York},
+   pages = {992–1002},
+   year = {2004},
+   type = {Book Section}
+}
+
+@article{RN578,
+   author = {Gerwin, Johanna},
+   title = {Between nottin’ ill gite and bleckfriars – the enregisterment of Cockney in the 19th century},
+   journal = {Journal of Historical Sociolinguistics},
+   volume = {9},
+   number = {1},
+   pages = {31–67},
+   year = {2023},
+   type = {Journal Article}
+}
+
+@book{RN650,
+   author = {Gildon, Charles and Brightland, John},
+   title = {Grammar of the English tongue},
+   publisher = {J. Brightland},
+   address = {London},
+   year = {1711},
+   type = {Book}
+}
+
+@book{RN281,
+   author = {Goldsbury, John},
+   title = {A sequel to the common school grammar; containing, in addition to other materials and illustrations, notes and critical remarks on the philosophy of the English language; and explaining some of its most difficult idiomatic phrases. Designed for the use of the first class in common schools},
+   publisher = {James Munroe and Company; New York: Collins, Brother & Co.; Philadelphia: Thomas, Cowperthwait & Co.; and Baltimore: Cushing & Brothers},
+   address = {Boston},
+   year = {1842},
+   type = {Book}
+}
+
+@book{RN141,
+   author = {Goldthwait, William C.},
+   title = {A treatise upon some topics of English grammar; with selections for analysis, recitation, & reading; designed for schools},
+   publisher = {H. S. Taylor},
+   address = {Springfield, Mass.},
+   edition = {2nd},
+   year = {1850},
+   type = {Book}
+}
+
+@inbook{RN615,
+   author = {González-Díaz, Victorina},
+   title = {On normative grammarians and the double marking of degree},
+   booktitle = {Grammars, grammarians and grammar writing in eighteenth-century England},
+   editor = {Tieken-Boon van Ostade, Ingrid},
+   publisher = {Mouton de Gruyter},
+   address = {Berlin & New York},
+   pages = {289–310},
+   year = {2008},
+   type = {Book Section}
+}
+
+@book{RN282,
+   author = {Goodenow, Smith B.},
+   title = {A systematic text-book of English grammar, on a new plan; with copious questions and exercises},
+   publisher = {William Hyde},
+   address = {Portland},
+   year = {1839},
+   type = {Book}
+}
+
+@inbook{RN923,
+   author = {Gordon, Elizabeth},
+   title = {Describing and complaining: Written evidence of early New Zealand English pronunciation},
+   booktitle = {Varieties of English in writing: The written word as linguistic evidence},
+   editor = {Hickey, Raymond},
+   publisher = {John Benjamins},
+   address = {Amsterdam & Philadelphia},
+   pages = {349–364},
+   year = {2010},
+   type = {Book Section}
+}
+
+@inbook{RN940,
+   author = {Gordon, Matthew J.},
+   title = {New York, philadelphia, and other northern cities: Phonology},
+   booktitle = {A handbook of varieties of English, volume I: Phonology},
+   editor = {Schneider, Edgar W. and Burridge, Kate and Kortmann, Bernd and Mesthrie, Rajend and Upton, Clive},
+   publisher = {De Gruyter},
+   address = {Berlin & New York},
+   pages = {282–299},
+   year = {2004},
+   type = {Book Section}
+}
+
+@inbook{RN939,
+   author = {Gordon, Matthew J.},
+   title = {The West and Midwest: Phonology},
+   booktitle = {A handbook of varieties of English, volume I: Phonology},
+   editor = {Schneider, Edgar W. and Burridge, Kate and Kortmann, Bernd and Mesthrie, Rajend and Upton, Clive},
+   publisher = {De Gruyter},
+   address = {Berlin & New York},
+   pages = {338–350},
+   year = {2004},
+   type = {Book Section}
+}
+
+@book{RN347,
+   author = {Görlach, Manfred},
+   title = {An annotated bibliography of nineteenth-century grammars of English},
+   publisher = {John Benjamins},
+   address = {Amsterdam & Philadelphia},
+   year = {1998},
+   type = {Book}
+}
+
+@book{RN590,
+   author = {Görlach, Manfred},
+   title = {English in nineteenth-century England: An introduction},
+   publisher = {Cambridge University Press},
+   address = {Cambridge},
+   year = {1999},
+   type = {Book}
+}
+
+@book{RN175,
+   author = {Gostwick, Joseph},
+   title = {English grammar, historical and analytical},
+   publisher = {Longmans, Green & Co.},
+   address = {London},
+   year = {1878},
+   type = {Book}
+}
+
+@book{RN176,
+   author = {Gow, James},
+   title = {A method of English for secondary schools. Part I: Grammar chiefly},
+   publisher = {Macmillan and Co.},
+   address = {London & New York},
+   year = {1892},
+   type = {Book}
+}
+
+@book{RN414,
+   author = {Graff, Harvey J.},
+   title = {The legacies of literacy},
+   publisher = {Indiana University Press},
+   address = {Bloomington & Indianapolis},
+   year = {1987},
+   type = {Book}
+}
+
+@book{RN90,
+   author = {Greene, Roscoe G.},
+   title = {A practical grammar of the English language, in which the principles established by Lindley Murray, are inculcated, and his theory of the moods clearly illustrated by diagrams, representing the number of tenses in each mood—their signs—and the manner in which they are formed},
+   publisher = {Shirley and Hyde},
+   address = {Portland},
+   edition = {2nd},
+   year = {1830},
+   type = {Book}
+}
+
+@book{RN25,
+   author = {Greenleaf, Jeremiah},
+   title = {Grammar simplified; or, an ocular analysis of the English language},
+   publisher = {Charles Starr},
+   address = {New-York},
+   edition = {3rd},
+   year = {1821},
+   type = {Book}
+}
+
+@book{RN656,
+   author = {Guest, Edwin},
+   title = {A history of English rhythms. Volume I.},
+   publisher = {William Pickering},
+   address = {London},
+   year = {1838},
+   type = {Book}
+}
+
+@book{RN657,
+   author = {Guest, Edwin},
+   title = {A history of English rhythms. Volume II.},
+   publisher = {William Pickering},
+   address = {London},
+   year = {1838},
+   type = {Book}
+}
+
+@inbook{RN724,
+   author = {Gut, Ulrike B.},
+   title = {Nigerian English: Phonology},
+   booktitle = {A handbook of varieties of English, volume I: Phonology},
+   editor = {Schneider, Edgar W. and Burridge, Kate and Kortmann, Bernd and Mesthrie, Rajend and Upton, Clive},
+   publisher = {De Gruyter},
+   address = {Berlin & New York},
+   pages = {813–830},
+   year = {2004},
+   type = {Book Section}
+}
+
+@inbook{RN933,
+   author = {Hale, Mark},
+   title = {Neogrammarian sound change},
+   booktitle = {The handbook of historical linguistics},
+   editor = {Joseph, Brian D. and Janda, Richard D.},
+   publisher = {Blackwell Publishing},
+   address = {Malden, Oxford, Melbourne & Berlin},
+   pages = {343–368},
+   year = {2003},
+   type = {Book Section}
+}
+
+@book{RN178,
+   author = {Hall, Joseph and Sonnenschein, Edward A.},
+   title = {An English grammar for schools based on the principles and requirements of the grammatical society. Part I: Parts of speech},
+   publisher = {Swan Sonnenschein and Co.},
+   address = {London},
+   year = {1889},
+   type = {Book}
+}
+
+@book{RN140,
+   author = {Hallock, Edward J.},
+   title = {A grammar of the English language; for the use of common schools, academies and seminaries},
+   publisher = {Mark H. Newman & Co.},
+   address = {New York},
+   year = {1849},
+   type = {Book}
+}
+
+@book{RN555,
+   author = {Hart, John},
+   title = {An orthographie, conteyning the due order and reason, howe to write or paint thimage of mannes voice, most like to the life or nature},
+   publisher = {Composed by I. H. Chester Heralt},
+   year = {1569},
+   type = {Book}
+}
+
+@book{RN287,
+   author = {Hart, John S.},
+   title = {A grammar of the English language},
+   publisher = {E.H. Butler & Co.},
+   address = {Philadelphia},
+   year = {1864},
+   type = {Book}
+}
+
+@book{RN26,
+   author = {Harvey, Reuben},
+   title = {A common sense grammar of the English language},
+   publisher = {Printed for the Author},
+   address = {Dublin},
+   year = {1851},
+   type = {Book}
+}
+
+@book{RN122,
+   author = {Harvey, Thomas W.},
+   title = { A practical grammar of the English language, for the use of schools of every grade.},
+   publisher = {van Antwerp, Bragg & Co.},
+   address = {Cincinnati & New York},
+   year = {1868},
+   type = {Book}
+}
+
+@book{RN288,
+   author = {Harvey, Thomas W.},
+   title = { An elementary grammar of the English language, for the use of schools},
+   publisher = {Wilson, Hinkle & Co.},
+   address = {Cincinnati & New York},
+   year = {1900},
+   type = {Book}
+}
+
+@article{RN348,
+   author = {Hay, Jennifer and Sudbury, Andrea},
+   title = {How rhoticity became /r/-sandhi},
+   journal = {Language},
+   volume = {81},
+   number = {4},
+   pages = {799–823},
+   year = {2005},
+   type = {Journal Article}
+}
+
+@book{RN411,
+   author = {Hejná, Míša and Walkden, George},
+   title = {A history of English},
+   publisher = {Language Science Press},
+   address = {Berlin},
+   year = {2022},
+   type = {Book}
+}
+
+@book{RN843,
+   author = {Hickey, Raymond},
+   title = {Irish English: Its history and present-day forms},
+   publisher = {Cambridge University Press},
+   address = {Cambridge},
+   year = {2007},
+   type = {Book}
+}
+
+@inbook{RN489,
+   author = {Hickey, Raymond},
+   title = {Attitudes and concerns in eighteenth-century English},
+   booktitle = {Eighteenth-century English: Ideology and change},
+   editor = {Hickey, Raymond},
+   publisher = {Cambridge University Press},
+   address = {Cambridge},
+   pages = {1–20},
+   year = {2010},
+   type = {Book Section}
+}
+
+@inbook{RN539,
+   author = {Hickey, Raymond},
+   title = {Vowels before /r/ in the history of English},
+   booktitle = {Contact, variation, and change in the history of English},
+   editor = {Pfenninger, Simone E. and Timofeeva, Olga and Gardner, Anne-Christine and Honkapohja, Alpo and Hundt, Marianne and Schreier, Daniel},
+   publisher = {John Benjamins},
+   address = {Amsterdam & Philadelphia},
+   pages = {95–110},
+   year = {2014},
+   type = {Book Section}
+}
+
+@inbook{RN554,
+   author = {Hickey, Raymond},
+   title = {The development of recording technology},
+   booktitle = {Listening to the past: Audio records of accents of English},
+   editor = {Hickey, Raymond},
+   publisher = {Cambridge University Press},
+   address = {Cambridge},
+   pages = {562–568},
+   year = {2017},
+   type = {Book Section}
+}
+
+@book{RN378,
+   author = {Hickey, Raymond},
+   title = {Listening to the past: Audio records of accents of English},
+   publisher = {Cambridge University Press},
+   address = {Cambridge},
+   year = {2017},
+   type = {Edited Book}
+}
+
+@inbook{RN938,
+   author = {Hickey, Raymond},
+   title = {Twentieth-century RP: Stop articulation},
+   booktitle = {Listening to the past: Audio records of accents of English},
+   editor = {Hickey, Raymond},
+   publisher = {Cambridge University Press},
+   address = {Cambridge},
+   pages = {66–84},
+   year = {2017},
+   type = {Book Section}
+}
+
+@article{RN518,
+   author = {Hickey, Raymond},
+   title = {On the recent history of low vowels in English},
+   journal = {English Language & Linguistics},
+   volume = {24},
+   number = {3},
+   pages = {545–567},
+   year = {2020},
+   type = {Journal Article}
+}
+
+@book{RN920,
+   author = {Hickey, Raymond},
+   title = {Sounds of English worldwide},
+   publisher = {Wiley Blackwell},
+   address = {Hoboken, NJ},
+   year = {2023},
+   type = {Book}
+}
+
+@inbook{RN681,
+   author = {Hickey, Raymond},
+   title = {The history of R},
+   booktitle = {The new Cambridge history of the English language, volume III: Transmission, change and ideology},
+   editor = {Hickey, Raymond},
+   publisher = {Cambridge University Press},
+   address = {Cambridge},
+   pages = {271–300},
+   year = {2025},
+   type = {Book Section}
+}
+
+@book{RN130,
+   author = {Higginson, Edward},
+   title = {An English grammar specially intended for classical schools and private students},
+   publisher = {Longman, Green, Longman, Roberts, & Green},
+   address = {London},
+   year = {1864},
+   type = {Book}
+}
+
+@book{RN118,
+   author = {Hiley, Richard},
+   title = {English grammar, and style; to which is added advice to the student, on the attainment and application of knowledge},
+   publisher = {Longman, Brown, Green, Longmans, & Roberts},
+   address = {London},
+   edition = {8th},
+   year = {1857},
+   type = {Book}
+}
+
+@book{RN643,
+   author = {Hilpert, Martin},
+   title = {Constructional change in English: Developments in allomorphy, word formation, and syntax},
+   publisher = {Cambridge University Press},
+   address = {Cambridge},
+   year = {2013},
+   type = {Book}
+}
+
+@article{RN559,
+   author = {Hodson, Jane and Broadhead, Alex},
+   title = {Developments in literary dialect representation in British fiction 1800–1836},
+   journal = {Language and Literature},
+   volume = {22},
+   number = {4},
+   pages = {315–332},
+   year = {2013},
+   type = {Journal Article}
+}
+
+@book{RN58,
+   author = {Hodson, Thomas},
+   title = {The accomplished tutor; or, complete system of liberal education: Containing the most improved theory and practice of the following subjects: 1. English grammar, and elocution. 2. Penmanship, and short hand. 3. Arithmetic, vulgar and decimal. 4. Stock-holding, and merchants accompts. 5. Mensuration, and architecture. 6. Optics. 7. Algebra. 8. Doctrine of annuities. 9. Trigonometry. 10. Logarithms. 11. Geography. 12. Astronomy. 13. Mechanics. 14. Electricity. 15. Pneumatics. 16. Hydrostatics. 17. Hydraulics. 18. Drawing, engraving, and painting. And other useful matter. Embellished with twenty copper-plates and six maps, neatly engraved},
+   publisher = {H. D. Symons, and Vernor and Hood},
+   address = {London},
+   edition = {2nd},
+   year = {1806},
+   type = {Book}
+}
+
+@book{RN662,
+   author = {Hogg, Richard M.},
+   title = {A grammar of Old English. Volume 1: Phonology},
+   publisher = {Blackwell},
+   address = {Oxford, UK & Cambridge, USA},
+   year = {1992},
+   type = {Book}
+}
+
+@inbook{RN695,
+   author = {Hogg, Richard M.},
+   title = {Phonology and morphology},
+   booktitle = {The Cambridge history of the English language, volume I: The beginnings to 1066},
+   editor = {Hogg, Richard M.},
+   publisher = {Cambridge University Press},
+   address = {Cambridge},
+   pages = {67–167},
+   year = {1992},
+   type = {Book Section}
+}
+
+@book{RN128,
+   author = {Holbrook, Alfred},
+   title = {The normal: Or methods of teaching the common branches, orthoepy, orthography, grammar, geography, arithmetic and elocution; including the outlines, technicalities, explanations, demonstrations, definitions and methods, introductory and peculiar to each branch},
+   publisher = {A. S. Barnes & Company},
+   address = {New York & Chicago},
+   edition = {4th},
+   year = {1869},
+   type = {Book}
+}
+
+@book{RN685,
+   author = {Hornsey, John},
+   title = {The pronouncing expositor; or, new spelling book},
+   publisher = {Longman},
+   address = {London},
+   year = {1809},
+   type = {Book}
+}
+
+@book{RN59,
+   author = {Hort, William Jillard },
+   title = {An introduction to English grammar: Equally adapted to domestic and to school education},
+   publisher = {Longman, Hurst, Rees, Orme, and Brown},
+   address = {London},
+   year = {1822},
+   type = {Book}
+}
+
+@book{RN607,
+   author = {Huddleston, Rodney and Pullum, Geoffrey K.},
+   title = {The Cambridge grammar of the English language},
+   publisher = {Cambridge University Press},
+   address = {Cambridge},
+   year = {2002},
+   type = {Book}
+}
+
+@article{RN424,
+   author = {Huffines, Marion Lois},
+   title = {English in contact with Pennsylvania German},
+   journal = {The German Quarterly},
+   volume = {53},
+   number = {3},
+   pages = {352–366},
+   year = {1980},
+   type = {Journal Article}
+}
+
+@book{RN404,
+   author = {Hughes, Arthur and Trudgill, Peter and Watt, Dominic},
+   title = {English accents and dialects},
+   publisher = {Hodder},
+   address = {London},
+   year = {2012},
+   type = {Book}
+}
+
+@book{RN144,
+   author = {Hull, Joseph Hervey},
+   title = {English grammar by lectures; comprehending the principles and rules of syntactical parsing, on a new and highly improved system; intended as a text book for students; containing exercises in syntax, rules for parsing by transposition, critical notes, and a lecture on rhetoric},
+   publisher = {Printed by Lincoln & Edmands, for the author},
+   address = {Boston},
+   edition = {4th},
+   year = {1828},
+   type = {Book}
+}
+
+@book{RN182,
+   author = {Hyde, Mary F.},
+   title = {Practical lessons in the use of English for grammar schools, with supplement},
+   publisher = {D.C. Heath & Co.},
+   address = {Boston, U.S.A.},
+   year = {1895},
+   type = {Book}
+}
+
+@book{RN61,
+   author = {Ingersoll, Charles M.},
+   title = {Conversations on English grammar; explaining the principles and rules of the language. Illustrated by appropriate exercises; abridged and adapted to the use of schools},
+   publisher = {Charles Green},
+   address = {Portland},
+   edition = {4th},
+   year = {1824},
+   type = {Book}
+}
+
+@book{RN183,
+   author = {Irving, Christopher and Mann, Robert James},
+   title = {A catechism of English grammar and parsing. With numerous exercises},
+   publisher = {Edward Stanford},
+   address = {London},
+   edition = {12th},
+   year = {1876},
+   type = {Book}
+}
+
+@book{RN295,
+   author = {Jenkins, Amaziah},
+   title = {Systematick lectures on English grammar, on a new and highly approved plan: Containing a systematick order for parsing, a systematick ordo, extensive examples of false syntax for oral correction, and a key to the oral exercises. The whole arranged on the lycean mode of instruction, and rendered easy for the learner by teaching but one thing at a time. Designed for the use of schools and private learners.},
+   publisher = {Printed by William Alling & Co.},
+   address = {Rochester, N.Y.},
+   year = {1836},
+   type = {Book}
+}
+
+@book{RN399,
+   author = {Jespersen, Otto},
+   title = {A Modern English grammar on historical principles. Part I: Sounds and spellings},
+   publisher = {George Allen & Unwin Ltd. & Ejnar Munksgaard},
+   address = {London & Copenhagen},
+   year = {1909},
+   type = {Book}
+}
+
+@inbook{RN679,
+   author = {Johnson, Daniel Ezra and Durian, David},
+   title = {New England},
+   booktitle = {Listening to the past: Audio records of accents of English},
+   editor = {Hickey, Raymond},
+   publisher = {Cambridge University Press},
+   address = {Cambrige},
+   pages = {257–297},
+   year = {2017},
+   type = {Book Section}
+}
+
+@book{RN427,
+   author = {Johnston, Richard Malcom},
+   title = {Mr. Absalom Billingslea and other Georgia folk},
+   publisher = {Harper & Brothers, Franklin Square},
+   address = {New York},
+   year = {1888},
+   type = {Book}
+}
+
+@book{RN684,
+   author = {Johnston, William},
+   title = {Pronouncing and spelling dictionary},
+   publisher = {The author},
+   address = {London},
+   year = {1764},
+   type = {Book}
+}
+
+@book{RN573,
+   author = {Jones, Charles},
+   title = {A history of English phonology},
+   publisher = {Longman},
+   address = {London & New York},
+   year = {1989},
+   type = {Book}
+}
+
+@inbook{RN704,
+   author = {Jones, Charles},
+   title = {Phonology},
+   booktitle = {The Edinburgh history of the Scots language},
+   editor = {Jones, Charles},
+   publisher = {Edinburgh University Press},
+   address = {Edinburgh},
+   pages = {267–334},
+   year = {1997},
+   type = {Book Section}
+}
+
+@book{RN350,
+   author = {Jones, Charles},
+   title = {English pronunciation in the eighteenth and nineteenth centuries},
+   publisher = {Palgrave Macmillan},
+   address = {Houndmills},
+   year = {2006},
+   type = {Book}
+}
+
+@book{RN379,
+   author = {Jones, Daniel},
+   title = {An English pronouncing dictionary},
+   publisher = {J. M. Dent},
+   address = {London & Toronto},
+   year = {1928},
+   type = {Book}
+}
+
+@book{RN381,
+   author = {Jones, Daniel},
+   title = {An outline of English phonetics},
+   publisher = {W. Heffer & Sons Ltd.},
+   address = {Cambridge},
+   edition = {9th},
+   year = {1964 [1918]},
+   type = {Book}
+}
+
+@book{RN661,
+   author = {Kallen, Jeffrey L.},
+   title = {Irish English, volume 2: The Republic of Ireland},
+   publisher = {De Gruyter Mouton},
+   address = {Boston & Berlin},
+   year = {2013},
+   type = {Book}
+}
+
+@book{RN184,
+   author = {Kelke, William Henry Hastings},
+   title = {An epitome of English grammar for the use of students. Adapted to the London matriculation course and similar examinations},
+   publisher = {Kegan Paul, Trench & Co.},
+   address = {London},
+   year = {1885},
+   type = {Book}
+}
+
+@inbook{RN566,
+   author = {Kelly, John},
+   title = {The 1847 alphabet: An episode of phonotypy},
+   booktitle = {Towards a history of phonetics},
+   editor = {Asher, R.E. and Henderson, Eugénie J.A.},
+   publisher = {Edinburgh University Press},
+   address = {Edinburgh},
+   pages = {248–264},
+   year = {1981},
+   type = {Book Section}
+}
+
+@book{RN688,
+   author = {Kenrick, William},
+   title = {A new dictionary of the English language},
+   publisher = {printed for John and Francis Rivington, William Johnston, Thomas Longman, and Thomas Cadell},
+   address = {London},
+   year = {1773},
+   type = {Book}
+}
+
+@book{RN297,
+   author = {Kenyon, William Colgrove},
+   title = {Elements of English grammar, analytical and synthetical; arranged in progressive exercises},
+   publisher = {Erastus Darrow; New York: Baker & Scribner; Philadelphia: Hogan & Thompson; and Boston: Perkins & Co.},
+   address = {Rochester},
+   edition = {2nd},
+   year = {1849},
+   type = {Book}
+}
+
+@book{RN148,
+   author = {Kerl, Simon},
+   title = {A comprehensive grammar of the English language. For the use of schools},
+   publisher = {Ivison, Phinney, Blakeman & Co., and Chicago: S.C. Griggs & Co.},
+   address = {New York},
+   year = {1868},
+   type = {Book}
+}
+
+@book{RN64,
+   author = {King, George },
+   title = {A new and comprehensive grammar of the English language, arranged in a popular form, with numerous analytical and synthetical illustrations, for the use of schools and private individuals},
+   publisher = {G. R. and F. W. King; and London: Whittaker and Co.},
+   address = {Coventry},
+   edition = {3rd},
+   year = {1854},
+   type = {Book}
+}
+
+@book{RN65,
+   author = {Kirkham, Samuel },
+   title = {English grammar in familiar lectures, accompanied by a compendium; embracing a new systematic order of parsing, a new system of punctuation, exercises in false syntax, and a system of philosophical grammar in notes: To which are added an appendix, and a key to the exercises. Designed for the use of schools and private learners},
+   publisher = {Marshall & Dean},
+   address = {Rochester, N.Y.},
+   edition = {36th},
+   year = {1834},
+   type = {Book}
+}
+
+@book{RN66,
+   author = {Kirkus, William },
+   title = {English grammar: For the use of the junior classes in schools},
+   publisher = {Longman, Green, Longman, Roberts, and Green},
+   address = {London},
+   year = {1863},
+   type = {Book}
+}
+
+@article{RN622,
+   author = {Klein, Wolf Peter},
+   title = {Deskriptive statt präskriptiver Sprachwissenschaft!? [descriptive instead of prescriptive linguistics!?] },
+   journal = {Zeitschrift Für Germanistische Linguistik},
+   volume = {32},
+   number = {2},
+   pages = {376–405},
+   year = {2005},
+   type = {Journal Article}
+}
+
+@book{RN921,
+   author = {Kleiner, Stefan},
+   title = {Atlas zur Aussprache des deutschen Gebrauchsstandards (AADG). Unter Mitarbeit von Ralf Knöbl. Http://prowiki.Ids-mannheim.De/bin/view/aadg/},
+   year = {2011–},
+   type = {Book}
+}
+
+@book{RN594,
+   author = {Knowles, James},
+   title = {A pronouncing and explanatory dictionary of the English language. Founded on a correct development of the nature, the number, and the various properties of all its simple and compound sounds, as combined into syllables and words; to which is added a vocabulary of Greek, Latin, and scripture proper names, with their correct pronunciations},
+   publisher = {F. de Porquet and Cooper, Oliver and Boyd & Webb},
+   address = {London, Edinburgh & Dublin},
+   year = {1835},
+   type = {Book}
+}
+
+@book{RN382,
+   author = {Krapp, George Philip},
+   title = {The pronunciation of standard English in America},
+   publisher = {Oxford University Press},
+   address = {New York},
+   year = {1919},
+   type = {Book}
+}
+
+@book{RN351,
+   author = {Krapp, George Philip},
+   title = {The English language in America},
+   publisher = {Century Co.},
+   address = {New York},
+   year = {1925},
+   type = {Book}
+}
+
+@book{RN698,
+   author = {Labov, William},
+   title = {The social stratification of English in New York city},
+   publisher = {Center for Applied Linguistics},
+   address = {Washington D.C.},
+   year = {1966},
+   type = {Book}
+}
+
+@book{RN633,
+   author = {Labov, William},
+   title = {Sociolinguistic patterns},
+   publisher = {University of Pennsylvania Press},
+   address = {Philadelphia},
+   year = {1972},
+   type = {Book}
+}
+
+@book{RN352,
+   author = {Labov, William and Ash, Sharon and Boberg, Charles},
+   title = {The atlas of North American English. Phonetics, phonology and sound change.},
+   publisher = {De Gruyter},
+   address = {Berlin & New York},
+   year = {2006},
+   type = {Book}
+}
+
+@article{RN533,
+   author = {Labov, William and Ash, Sharon and Ravindranath, Maya and Weldon, Tracey and Baranowski, Maciej and Nagy, Naomi},
+   title = {Properties of the sociolinguistic monitor},
+   journal = {Journal of Sociolinguistics},
+   volume = {15},
+   number = {4},
+   pages = {431–463},
+   year = {2011},
+   type = {Journal Article}
+}
+
+@inbook{RN400,
+   author = {Laing, Margaret and Lass, Roger},
+   title = {Old and Middle English spellings for OE hw-, with special reference to the ‘qu-’ type: In celebration of LAEME, (e)LALME, LAOS and CoNE: In memoriam Angus McIntosh},
+   booktitle = {Historical dialectology in the digital age},
+   editor = {Alcorn, Rhona and Kopaczyk, Joanna and Los, Bettelou and Molineaux, Benjamin},
+   publisher = {Edinburgh University Press},
+   address = {Edinburgh},
+   pages = {91–112},
+   year = {2019},
+   type = {Book Section}
+}
+
+@inbook{RN725,
+   author = {Landau, Sidney I.},
+   title = {Major American dictionaries},
+   booktitle = {The Oxford history of English lexicography: General-purpose dictionaries, volume I},
+   editor = {Cowie, A. P.},
+   publisher = {Oxford University Press},
+   address = {Oxford},
+   pages = {182–229},
+   year = {2009},
+   type = {Book Section}
+}
+
+@inbook{RN406,
+   author = {Lass, Roger},
+   title = {Phonology and morphology},
+   booktitle = {The Cambridge history of the English language, volume II: 1066–1476},
+   editor = {Blake, Norman},
+   publisher = {Cambridge University Press},
+   address = {Cambridge},
+   pages = {23–155},
+   year = {1992},
+   type = {Book Section}
+}
+
+@inbook{RN353,
+   author = {Lass, Roger},
+   title = {Phonology and morphology},
+   booktitle = {The Cambridge history of the English language, volume III: 1476–1776},
+   editor = {Lass, Roger},
+   publisher = {Cambridge University Press},
+   address = {Cambridge},
+   pages = {56–186},
+   year = {1999},
+   type = {Book Section}
+}
+
+@book{RN298,
+   author = {Latham, Robert Gordon},
+   title = {An English grammar for classical schools},
+   publisher = {Walton and Maberly, and Longman, Green, Longman, and Roberts},
+   address = {London},
+   edition = {3rd},
+   year = {1861},
+   type = {Book}
+}
+
+@book{RN299,
+   author = {Leigh, Percival},
+   title = {The comic English grammar; a new and facetious introduction to the English tongue, by the author of the comic Latin grammar. Embellished with upwards of fifty characteristic illustrations by J. Leech},
+   publisher = {Richard Bentley},
+   address = {London},
+   year = {1840},
+   type = {Book}
+}
+
+@inbook{RN589,
+   author = {Leitner, Gerhard},
+   title = {English grammars – past, present and future},
+   booktitle = {The English reference grammar: Language and linguistics, writers and readers},
+   editor = {Leitner, Gerhard},
+   publisher = {Niemeyer},
+   address = {Tübingen},
+   pages = {409–431},
+   year = {1986},
+   type = {Book Section}
+}
+
+@book{RN68,
+   author = {Lennie, William },
+   title = {The principles of English grammar, comprising the substance of all the most approved English grammars extant, briefly defined, and neatly arranged; with copious exercises in parsing and syntax},
+   publisher = {T. J. Allman},
+   address = {London},
+   edition = {new},
+   year = {1863},
+   type = {Book}
+}
+
+@article{RN699,
+   author = {Levon, Erez and Fox, Susan},
+   title = {Social salience and the sociolinguistic monitor: A case study of ing and TH-fronting in Britain},
+   journal = {Journal of English Linguistics},
+   volume = {42},
+   number = {3},
+   pages = {185–217},
+   year = {2014},
+   type = {Journal Article}
+}
+
+@book{RN300,
+   author = {Lewis, Henry},
+   title = {The English language, its grammar and history: Together with a treatise on English composition, and sets of exercises for the assistance of teachers and students},
+   publisher = {Edward Stanford},
+   address = {London},
+   year = {1869},
+   type = {Book}
+}
+
+@book{RN103,
+   author = {Lewis, John},
+   title = {Analytical outlines of the English language, or a cursory examination of its materials and structure},
+   publisher = {Shepherd & Pollard},
+   address = {Richmond},
+   year = {1825},
+   type = {Book}
+}
+
+@book{RN645,
+   author = {Lindsey, Geoff},
+   title = {English after RP: Standard British pronunciation today},
+   publisher = {Palgrace Macmillan},
+   address = {London},
+   year = {2019},
+   type = {Book}
+}
+
+@book{RN70,
+   author = {Lowres, Jacob },
+   title = {Grammar of English grammars; or advanced manual of English grammar and language, critically and historically considered. With numerous exercises. Specially adapted to the tuition of pupil-teachers, queen scholars, and all persons preparing for government examinations},
+   publisher = {Longman, Green, Longman, Roberts, & Green},
+   address = {London},
+   year = {1863},
+   type = {Book}
+}
+
+@book{RN354,
+   author = {Lowth, Robert},
+   title = {A short introduction to English grammar with critical notes},
+   publisher = {R. Dodsley},
+   address = {London},
+   year = {1762},
+   type = {Book}
+}
+
+@inbook{RN620,
+   author = {Lukač, Morana},
+   title = {From usage guides to language blogs},
+   booktitle = {English usage guides: History, advice, attitudes},
+   editor = {Tieken-Boon van Ostade, Ingrid},
+   publisher = {Oxford University Press},
+   address = {Oxford},
+   pages = {107–126},
+   year = {2018},
+   type = {Book Section}
+}
+
+@phdthesis{RN629,
+   author = {Lukač, Morana},
+   title = {Grassroots prescriptivism},
+   university = {LOT, Netherlands Graduate School of Linguistics},
+   type = {PhD},
+   year = {2018},
+   type = {Thesis}
+}
+
+@inbook{RN619,
+   author = {Lukač, Morana and Heyd, Theresa},
+   title = {Grassroots prescriptivism},
+   booktitle = {The Routledge handbook of prescriptivism},
+   editor = {Beal, Joan C. and Lukač, Morana and Straaijer, Robin},
+   publisher = {Routledge},
+   address = {Abingdon & New York},
+   pages = {227–245},
+   year = {2023},
+   type = {Book Section}
+}
+
+@book{RN71,
+   author = {Lynde, John },
+   title = {A key to English grammar, in which the most difficult examples of syntax are illustrated, to abridge the labour of the instructor, and facilitate the progress of the learner},
+   publisher = {Printed by D. Watson},
+   address = {Woodstock},
+   year = {1821},
+   type = {Book}
+}
+
+@book{RN29,
+   author = {Macintosh, Daniel},
+   title = {Elements of English grammar},
+   publisher = {Sutherland and Knox; Aberdeen: Lewis Smith; and London: Simpkin, Marshall, & Co.},
+   address = {Edinburgh},
+   year = {1852},
+   type = {Book}
+}
+
+@inbook{RN570,
+   author = {MacMahon, Michael K. C.},
+   title = {Phonetic notation},
+   booktitle = {The world’s writing systems},
+   editor = {Daniels, Peter T. and Bright, William},
+   publisher = {Oxford University Press},
+   address = {New York & Oxford},
+   pages = {821–846},
+   year = {1996},
+   type = {Book Section}
+}
+
+@inbook{RN355,
+   author = {MacMahon, Michael K. C.},
+   title = {Phonology},
+   booktitle = {The Cambridge history of the English language, vol 4: 1776–1997},
+   editor = {Romaine, Suzanne},
+   publisher = {Cambridge University Press},
+   address = {Cambridge},
+   pages = {373–535},
+   year = {1998},
+   type = {Book Section}
+}
+
+@article{RN707,
+   author = {Madan, Gregory},
+   title = {The evolving low vowel system of New Hampshire English},
+   journal = {Paper presented at the 55th Annual Conference of the International Linguistic Association/American Dialect Society Northeast Region},
+   pages = {State University of New York, New Paltz, April 16},
+   year = {2010},
+   type = {Journal Article}
+}
+
+@article{RN519,
+   author = {Maguire, Warren},
+   title = {The origins of owld in Scots},
+   journal = {English Language & Linguistics},
+   volume = {24},
+   number = {3},
+   pages = {569–589},
+   year = {2020},
+   type = {Journal Article}
+}
+
+@inbook{RN562,
+   author = {Maguire, Warren},
+   title = {Phonological analysis of early-nineteenth-century Tyneside dialect literature: Thomas Wilson’s The Pitman’s Pay},
+   booktitle = {Dialect writing and the North of England},
+   editor = {Honeybone, Patrick and Maguire, Warren},
+   publisher = {Edinburgh University Press},
+   address = {Edinburgh},
+   pages = {243–265},
+   year = {2020},
+   type = {Book Section}
+}
+
+@inbook{RN384,
+   author = {Mair, Christian},
+   title = {Audio recordings},
+   booktitle = {The Cambridge handbook of English historical linguistics},
+   editor = {Kytö, Merja and Pahta, Päivi},
+   publisher = {Cambridge University Press},
+   address = {Cambridge},
+   pages = {146–163},
+   year = {2016},
+   type = {Book Section}
+}
+
+@book{RN7,
+   author = {Mason, Charles Peter},
+   title = {English grammar; including the principles of grammatical analysis},
+   publisher = {Walton and Maberly},
+   address = {London},
+   year = {1858},
+   type = {Book}
+}
+
+@book{RN257,
+   author = {McArthur, Alexander},
+   title = {An outline of English grammar for the use of schools},
+   publisher = {Commissioners of National Education},
+   address = {Dublin},
+   year = {1836},
+   type = {Book}
+}
+
+@book{RN114,
+   author = {McChesney, John I.},
+   title = {An English grammar, compendiously compiled for the use of schools},
+   publisher = {Published by the author},
+   address = {Philadelphia},
+   year = {1822},
+   type = {Book}
+}
+
+@book{RN402,
+   author = {McColl Millar, Robert},
+   title = {Northern and Insular Scots},
+   publisher = {Edinburgh University Press},
+   address = {Edinburgh},
+   year = {2007},
+   type = {Book}
+}
+
+@book{RN72,
+   author = {McCulloch, John Murray},
+   title = {A manual of English grammar, philosophical and practical; with exercises; adapted to the analytical mode of tuition. For the use of schools, or of private students},
+   publisher = {Oliver & Boyd; and London: Simpkin & Marshall},
+   address = {Edinburgh},
+   year = {1834},
+   type = {Book}
+}
+
+@inbook{RN579,
+   author = {McIntosh, Carey},
+   title = {British English in the Long Eighteenth Century (1660–1830)},
+   booktitle = {A companion to the history of the English language},
+   editor = {Momma, Haruko and Matto, Michael},
+   publisher = {Wiley-Blackwell},
+   address = {Malden, Oxford & Chichester},
+   pages = {228–234},
+   year = {2008},
+   type = {Book Section}
+}
+
+@inbook{RN429,
+   author = {McLelland, Nicola},
+   title = {Grammars, dictionaries and other metalinguistic texts in the context of language standardization},
+   booktitle = {The Cambridge handbook of language standardization},
+   editor = {Ayres-Bennett, Wendy and Bellamy, John},
+   publisher = {Cambridge University Press},
+   address = {Cambridge},
+   pages = {263–293},
+   year = {2021},
+   type = {Book Section}
+}
+
+@book{RN634,
+   author = {McMahon, April M.S.},
+   title = {Understanding language change},
+   publisher = {Cambridge University Press},
+   address = {Cambridge},
+   year = {1994},
+   type = {Book}
+}
+
+@book{RN32,
+   author = {McMullen, James Alexander},
+   title = {A manual of English grammar; with copious exercises and an appendix on derivations.},
+   publisher = {Mair and Son; Dublin: M’Glashan and Co.; Belfast: Simms and M’Intyre; Glasgow: Robertson and Sons; and Edinburgh: J. Menzies},
+   address = {London},
+   year = {1860},
+   type = {Book}
+}
+
+@book{RN188,
+   author = {Metcalf, Robert Comfort and Metcalf, Thomas},
+   title = {English grammar for common schools},
+   publisher = {American Book Company},
+   address = {New York, Cincinnati, Chicago},
+   year = {1894},
+   type = {Book}
+}
+
+@book{RN412,
+   author = {Meyerhoff, Miriam},
+   title = {Introducing sociolinguistics},
+   publisher = {Routledge},
+   address = {London},
+   year = {2019},
+   type = {Book}
+}
+
+@book{RN189,
+   author = {Meyrick, Frederick},
+   title = {An English grammar for the use of learners},
+   publisher = {Cassell, Petter, & Galpin},
+   address = {London, Paris &  New York},
+   year = {1873},
+   type = {Book}
+}
+
+@inbook{RN456,
+   author = {Michael, Ian},
+   title = {More than enough English grammars},
+   booktitle = {English traditional grammars},
+   editor = {Leitner, Gerhard},
+   publisher = {John Benjamins},
+   address = {Amsterdam & Philadelphia},
+   pages = {11–26},
+   year = {1991},
+   type = {Book Section}
+}
+
+@article{RN356,
+   author = {Michael, Ian},
+   title = {The hyperactive production of English grammars in the nineteenth century: A speculative bibliography},
+   journal = {Publishing History},
+   volume = {41},
+   pages = {23–61},
+   year = {1997},
+   type = {Journal Article}
+}
+
+@book{RN190,
+   author = {Milne, James M.},
+   title = {An English grammar for the use of schools},
+   publisher = {Silver, Burdett and Company},
+   address = {New York, Boston, Chicago},
+   year = {1900},
+   type = {Book}
+}
+
+@book{RN922,
+   author = {Milroy, James},
+   title = {Linguistic variation and change},
+   publisher = {Blackwell},
+   address = {Oxford, UK & Cambridge, USA},
+   year = {1992},
+   type = {Book}
+}
+
+@book{RN415,
+   author = {Milroy, James and Milroy, Lesley},
+   title = {Authority in language: Investigating standard English},
+   publisher = {Routledge},
+   address = {Abingdon & New York},
+   year = {2012},
+   type = {Book}
+}
+
+@book{RN505,
+   author = {Minkova, Donka},
+   title = {A historical phonology of English},
+   publisher = {Edinburgh University Press},
+   address = {Edinburgh},
+   year = {2014},
+   type = {Book}
+}
+
+@book{RN690,
+   author = {Montgomery, Marshall},
+   title = {Types of standard spoken English and its chief local variants. Twenty-four phonetic transcripts from British classical authors of the xixth century},
+   publisher = {K. J. Trübner},
+   address = {Strassburg},
+   year = {1910},
+   type = {Book}
+}
+
+@book{RN95,
+   author = {Morgan, Jonathan},
+   title = {Elements of English grammar, with a postscript, analysis and an appendix},
+   publisher = {Printed by Goodale & Burton},
+   address = {Hallowell},
+   year = {1814},
+   type = {Book}
+}
+
+@book{RN305,
+   author = {Morris, Isaiah J.},
+   title = {A philosophical and practical grammar of the English language, dialogically and progressively arranged; in which every word is parsed according to its use},
+   publisher = {Thomas Holman},
+   address = {New York},
+   edition = {stereotyped},
+   year = {1858},
+   type = {Book}
+}
+
+@inbook{RN811,
+   author = {Mugglestone, Lynda},
+   title = {‘A subject so curious and useful’: Lindley Murray and pronunciation},
+   booktitle = {Two hundred years of Lindley Murray},
+   editor = {Tieken-Boon van Ostade, Ingrid},
+   publisher = {Nodus},
+   address = {Münster},
+   pages = {145–161},
+   year = {1996},
+   type = {Book Section}
+}
+
+@book{RN357,
+   author = {Mugglestone, Lynda},
+   title = {‘Talking proper’: The rise of accent as social symbol},
+   publisher = {Oxford University Press},
+   address = {Oxford},
+   edition = {2nd},
+   year = {2007},
+   type = {Book}
+}
+
+@inbook{RN491,
+   author = {Mugglestone, Lynda},
+   title = {English in the nineteenth century},
+   booktitle = {The Oxford history of English},
+   editor = {Mugglestone, Lynda},
+   publisher = {Oxford University Press},
+   address = {Oxford},
+   pages = {340–378},
+   year = {2012},
+   type = {Book Section}
+}
+
+@book{RN194,
+   author = {Mulligan, John},
+   title = {Exposition of the grammatical structure of the English language; being an attempt to furnish an improved method of teaching grammar. For the use of schools and colleges},
+   publisher = {D. Appleton and Company},
+   address = {New York},
+   year = {1868},
+   type = {Book}
+}
+
+@book{RN75,
+   author = {Munsell Jr., Hezekiah },
+   title = {A manual of practical English grammar, on a new and easy plan; for schools, families and self-instructors},
+   publisher = {J. Munsell},
+   address = {Albany},
+   year = {1851},
+   type = {Book}
+}
+
+@book{RN693,
+   author = {Murdoch, James E. and Russell, William},
+   title = {Orthophony: Or vocal culture in elocution; a manual of elementary exercises, adapted to Dr. Rush’s ‘philosophy of the human voice,’ and designed as an introduction to russell’s ‘American elocutionist.’ },
+   publisher = {William D. Ticknor and Co.},
+   address = {Boston},
+   year = {1845},
+   type = {Book}
+}
+
+@book{RN306,
+   author = {Murray, Gerald},
+   title = {The reformed grammar or philosophical test of English composition; written for the assistance of teachers and satisfaction of learners},
+   publisher = {Published for the Author},
+   address = {London},
+   year = {1847},
+   type = {Book}
+}
+
+@book{RN358,
+   author = {Murray, Lindley},
+   title = {English grammar. Adapted to the different classes of learners. With an appendix containing rules and observations for promoting perspicuity in speaking and writing},
+   publisher = {Wilson, Spence and Mawman},
+   address = {York},
+   year = {1795},
+   type = {Book}
+}
+
+@book{RN326,
+   author = {Murray, Lindley},
+   title = {English grammar, adapted to the different classes of learners. With an appendix, containing rules and observations, for assisting the more advanced students to write with perspicuity and accuracy},
+   publisher = {Wilson, Spence, and Mawman},
+   address = {London},
+   edition = {3rd},
+   year = {1797},
+   type = {Book}
+}
+
+@book{RN812,
+   author = {Murray, Lindley},
+   title = {English grammar, adapted to the different classes or learners. With an appendix, containing rules and observations for assisting the more advanced students to write with perspicuity and accuracy},
+   publisher = {Wilson, Spence, and Mawman},
+   address = {York},
+   year = {1798},
+   type = {Book}
+}
+
+@book{RN674,
+   author = {Nares, Robert},
+   title = {Elements of orthoepy: Containing a distinct view of the whole analogy of the English language so far as it relates to pronunciation, accent, and quantity},
+   publisher = {T. Payne and Son.},
+   address = {London},
+   year = {1784},
+   type = {Book}
+}
+
+@book{RN196,
+   author = {Nesfield, John Collinson},
+   title = {English grammar past and present. In three parts. Part I.—Modern English grammar. II.—idiom and construction. III.—historical English: Word-building and derivation. With appendices on prosody, synonyms, and other outlying subjects},
+   publisher = {Macmillan and Co.},
+   address = {London & New York},
+   year = {1900},
+   type = {Book}
+}
+
+@article{RN689,
+   author = {Newman, Francis William},
+   title = {The English language as spoken and written},
+   journal = {Contemporary Review},
+   volume = {31},
+   pages = {689–706},
+   year = {1878},
+   type = {Journal Article}
+}
+
+@book{RN677,
+   author = {Newman, Michael},
+   title = {New York city English},
+   publisher = {De Gruyter},
+   address = {Boston & Berlin},
+   year = {2014},
+   type = {Book}
+}
+
+@book{RN131,
+   author = {Nicholson, William},
+   title = {The grammar of the English language made easy: With numerous practical exercises in orthography, etymology, syntax, and prosody: Also, derivation; comprising Anglo-Saxon, or English, Latin, and Greek affixes, and prefixes, and very comprehensive lists of English words derived from the Anglo-Saxon, Latin, Greek, and French languages, amounting to nearly 10,000 words},
+   publisher = {W. Nicholson & Sons; London: Simpkin & Marshall, & William Tegg; Manchester: J. Heywood; and Edinburgh: J. Menzies},
+   address = {Halifax},
+   year = {1864},
+   type = {Book}
+}
+
+@inbook{RN659,
+   author = {Nieves-Fernández, Mar},
+   title = {‘Rules to be observed’: A look into Thomas Sheridan’s and John Walker’s attitudes in the late eighteenth century},
+   booktitle = {Moving beyond the pandemic: English and American studies in Spain},
+   editor = {Gallardo-del-Puerto, Francisco and Camus-Camus, María del Carmen and González-López, Jesús Ángel},
+   publisher = {Editorial Universidad de Cantabria},
+   address = {Santandar, Cantabria},
+   pages = {85–91},
+   year = {2022},
+   type = {Book Section}
+}
+
+@inbook{RN658,
+   author = {Nieves-Fernández, Mar},
+   title = {‘These adventitious accents’: Accentuation and prosody in William kenrick’s a new dictionary of the English language (1773)},
+   booktitle = {Bridging cultures: English and American studies in Spain},
+   editor = {Conejero Magro, Luis Javier and García, Christina Blanco and Méndez Márquez, Laura and Ruiz-Morgan, Jennifer},
+   publisher = {Universidad de Extremadura},
+   address = {Cáceres},
+   pages = {95–101},
+   year = {2023},
+   type = {Book Section}
+}
+
+@book{RN307,
+   author = {Norman, Francis Martin},
+   title = {The teacher’s English grammar assistant: A progressive elementary grammar for schools and private tuition; in which parsing, syntax, and analysis are simultaneously taught on a plain and progressive plan; with hints on ‘letter writing.’ in four parts},
+   publisher = {Bemrose and Sons},
+   address = {London & Derby},
+   year = {1875},
+   type = {Book}
+}
+
+@book{RN96,
+   author = {Nutting, Rufus },
+   title = {A practical grammar of the English language; accompanied with notes, critical and explanatory},
+   publisher = {E. P. Walton},
+   address = {Montpelier, Vt.},
+   year = {1823},
+   type = {Book}
+}
+
+@book{RN563,
+   author = {OED},
+   title = {Oxford English dictionary online},
+   publisher = {Oxford University Press},
+   address = {Oxford},
+   type = {Book}
+}
+
+@book{RN614,
+   author = {Oldireva Gustafsson, Larisa},
+   title = {Preterite and past participle forms in English 1680–1790: Standardisation processes in public and private writing},
+   publisher = {Acta Universitatis Upsaliensis},
+   address = {Uppsala},
+   year = {2002},
+   type = {Book}
+}
+
+@book{RN107,
+   author = {Oliver, Samuel},
+   title = {A general, critical grammar of the Inglish language; on a system novel, and extensive: Exhibiting investigations of the analogies of language, written, and spoken, discussions on the authorities of grammarians, and a general grammatical criticism of the learned and the modern languages in comparative illustration of the Inglish tongue: To which is prefixt a discourse on the study of languages in polite education},
+   publisher = {Published, for the Author, by Baldwin, Cradock, and Joy},
+   address = {London},
+   year = {1825},
+   type = {Book}
+}
+
+@book{RN359,
+   author = {Orton, Harold and Sanderson, Stewart and Widdowson, John},
+   title = {The linguistic atlas of England},
+   publisher = {Croom Helm},
+   address = {London},
+   year = {1978},
+   type = {Edited Book}
+}
+
+@book{RN33,
+   author = {Parker, Richard G. and Fox, Charles},
+   title = {Progressive exercises in English grammar. Part II. Containing the principles of the synthesis or construction of the English language.},
+   publisher = {Crocker & Brewster; and New York: Leavitt, Lord & Co.},
+   address = {Boston},
+   year = {1835},
+   type = {Book}
+}
+
+@article{RN571,
+   author = {Passy, Paul},
+   title = {Our revised alphabet},
+   journal = {The Phonetic Teacher},
+   number = {August–September},
+   pages = {57–60},
+   year = {1888},
+   type = {Journal Article}
+}
+
+@book{RN655,
+   author = {Paulasto, Heli and Penhallurick, Robert and Jones, Benjamin A.},
+   title = {Welsh English},
+   publisher = {De Gruyter Mouton},
+   address = {Boston & Berlin},
+   year = {2021},
+   type = {Book}
+}
+
+@book{RN360,
+   author = {Paulsen, Ingrid},
+   title = {The emergence of American English as a discursive variety: Tracing enregisterment processes in nineteenth-century U.S. Newspapers},
+   publisher = {Language Science Press},
+   address = {Berlin},
+   year = {2022},
+   type = {Book}
+}
+
+@book{RN691,
+   author = {Perry, William},
+   title = {The royal standard English dictionary},
+   publisher = {printed for the author, by David Willison; and sold by J. Wilkie, T. Evans, and J. Murray London; J. Bell, W. Creech, J. Dickson, C. Elliot, R. Jamieson, Edinburgh; Charnley, Newcastle; Etherington, York; Norton, Bristol; Frederick, Bath; and by the author},
+   address = {Edinburgh},
+   year = {1775},
+   type = {Book}
+}
+
+@inbook{RN667,
+   author = {Phillips, Betty S.},
+   title = {Lexical diffusion in historical phonology},
+   booktitle = {The Oxford handbook of historical phonology},
+   editor = {Honeybone, Patrick and Salmons, Joseph},
+   publisher = {Oxford University Press},
+   address = {Oxford},
+   pages = {359–373},
+   year = {2015},
+   type = {Book Section}
+}
+
+@book{RN244,
+   author = {Picket, Albert},
+   title = {The juvenile instructor, containing a new method of analytical and synthetical parsing of the English language, by means of a vinculum or chain; with miscellaneous exemplifications, in prose and poetry; adapted to the capacities of learners, who have made some progress in spelling and reading; designed to succeed the juvenile and other spelling-books, and, as an introduction to the juvenile mentor and expositor},
+   publisher = {Smith & Forman},
+   address = {New York},
+   year = {1815},
+   type = {Book}
+}
+
+@book{RN309,
+   author = {Pinneo, Timothy Stone},
+   title = {Pinneo’s primary grammar of the English language, for beginners},
+   publisher = {Winthrop B. Smith; and New York: Clark, Austin, Maynard & Co.},
+   address = {Cincinnati},
+   edition = {revised and enlarged},
+   year = {1854},
+   type = {Book}
+}
+
+@book{RN98,
+   author = {Pinnock, William},
+   title = {A comprehensive grammar of the English language: With exercises; written in a familiar style; accompanied with questions for examination, and notes critical and explanatory. Intended for the use of schools, and for private tuition},
+   publisher = {Poole & Edwards},
+   address = {London},
+   year = {1830},
+   type = {Book}
+}
+
+@inbook{RN553,
+   author = {Pouillon, Véronique},
+   title = {Eighteenth-century pronouncing dictionaries: Reflecting usage or setting their own standard?},
+   booktitle = {Standardising English: Norms and margins in the history of the English language},
+   editor = {Pillière, Linda and Andrieu, Wilfrid and Kerfelec, Valérie and Lewis, Diana},
+   publisher = {Cambridge University Press},
+   address = {Cambridge},
+   pages = {106–126},
+   year = {2018},
+   type = {Book Section}
+}
+
+@book{RN197,
+   author = {Powell, William Bramwell and Connolly, Louise},
+   title = {A rational grammar of the English language},
+   publisher = {American Book Company},
+   address = {New York, Cincinnati, Chicago},
+   year = {1899},
+   type = {Book}
+}
+
+@article{RN386,
+   author = {Przedlacka, Joanna and Ashby, Michael},
+   title = {Comparing the received pronunciation of J. R. Firth and Daniel Jones: A sociophonetic perspective},
+   journal = {Journal of the International Phonetic Association},
+   volume = {19},
+   number = {3},
+   pages = {381–400},
+   year = {2019},
+   type = {Journal Article}
+}
+
+@book{RN310,
+   author = {Pue, Hugh A.},
+   title = {A grammar of the English language, in a series of letters, addressed to every American youth},
+   publisher = {Published by the Author},
+   address = {Philadelphia},
+   year = {1841},
+   type = {Book}
+}
+
+@inbook{RN387,
+   author = {Purnell, Thomas and Raimy, Eric and Salmons, Joseph},
+   title = {Upper midwestern English},
+   booktitle = {Listening to the past: Audio records of accents of English},
+   editor = {Hickey, Raymond},
+   publisher = {Cambridge University Press},
+   address = {Cambridge},
+   pages = {298–324},
+   year = {2017},
+   type = {Book Section}
+}
+
+@book{RN8,
+   author = {Putnam, John M.},
+   title = {English grammar, with an improved syntax. Part I: Comprehending at one view what is necessary to be committed to memory. Part II: Containing a recapitulation, with various illustrations and critical remarks. Designed for the use of schools},
+   publisher = {Jacob B. Moore},
+   address = {Concord},
+   edition = {2nd},
+   year = {1828},
+   type = {Book}
+}
+
+@book{RN556,
+   author = {Puttenham, George},
+   title = {The arte of English poesie},
+   publisher = { Field},
+   address = {London},
+   year = {1589},
+   type = {Book}
+}
+
+@book{RN625,
+   author = {Quirk, Randolph and Greenbaum, Sidney and Leech, Geoffrey N. and Svartvik, Jan},
+   title = {A comprehensive grammar of the English language},
+   publisher = {Longman},
+   address = {New York},
+   year = {1985},
+   type = {Book}
+}
+
+@article{RN423,
+   author = {Raith, Joachim},
+   title = {Phonologische Interferenzen im amerikanischen Englisch der anabaptistischen Gruppen deutscher Herkunft in Lancaster County (Pennsylvania). Unter Berücksichtigung von Sprachgemeinschaftstyp und Erwerbskontext},
+   journal = {Zeitschrift für Dialektologie und Linguistik},
+   volume = {48},
+   number = {1},
+   pages = {35–52},
+   year = {1981},
+   type = {Journal Article}
+}
+
+@article{RN361,
+   author = {Ramisch, Heinrich},
+   title = {Analysing linguistic atlas data: The (socio-)linguistic context of H-dropping},
+   journal = {Dialectologia},
+   number = {Special Issue, I},
+   pages = {175–184},
+   year = {2010},
+   type = {Journal Article}
+}
+
+@book{RN198,
+   author = {Ramsey, Samuel},
+   title = {The English language and English grammar. An historical study of the sources, development, and analogies of the language and of the principles governing its usages. Illustrated by copious examples from writers of all periods},
+   publisher = {G.P. Putnam’s Sons},
+   address = {New York & London},
+   year = {1892},
+   type = {Book}
+}
+
+@article{RN439,
+   author = {Ranson, Rita},
+   title = {Some aspects of Walker’s methodology: A decisive step towards standardization?},
+   journal = {Language & History},
+   volume = {55},
+   number = {1},
+   pages = {18–33},
+   year = {2012},
+   type = {Journal Article}
+}
+
+@book{RN199,
+   author = {Raub, Albert N.},
+   title = {A practical English grammar: For the use of schools and private students},
+   publisher = {The Werner Company},
+   address = {Chicago & New York},
+   year = {1880},
+   type = {Book}
+}
+
+@inbook{RN627,
+   author = {Rawlins, Jacob D. and Chapman, Don},
+   title = {Introduction: Values and binaries in language evaluation},
+   booktitle = {Language prescription: Values, ideologies and identity},
+   editor = {Chapman, Don and Rawlins, Jacob D.},
+   publisher = {Multilingual Matters},
+   address = {Bristol & Blue Ridge Summit},
+   pages = {1–11},
+   year = {2020},
+   type = {Book Section}
+}
+
+@book{RN203,
+   author = {Ridpath, John Clark},
+   title = {An inductive grammar of the English language; for the use of common and graded schools},
+   publisher = {Jones Brother and Co.},
+   address = {Cincinnati, Philadelphia &  Chicago},
+   year = {1881},
+   type = {Book}
+}
+
+@book{RN204,
+   author = {Rigdon, Jonathan},
+   title = {English grammar for the common school},
+   publisher = {Indiana Publishing Company},
+   address = {Danville, Indiana},
+   year = {1903},
+   type = {Book}
+}
+
+@book{RN388,
+   author = {Rush, James},
+   title = {The philosophy of the human voice},
+   publisher = {J. Maxwell},
+   address = {Philadelphia},
+   year = {1827},
+   type = {Book}
+}
+
+@inbook{RN815,
+   author = {Russo, Giuliana},
+   title = {A stylistic analysis of lindley Murray’s and William cobbett’s English grammars: Prescriptive grammars as text types},
+   booktitle = {English diachronic pragmatics},
+   editor = {Di Martino, Gabriela},
+   publisher = {CUEN},
+   address = {Napoli},
+   pages = {283–298},
+   year = {2000},
+   type = {Book Section}
+}
+
+@inbook{RN683,
+   author = {Salmon, Vivian},
+   title = {Orthography and punctuation},
+   booktitle = {The Cambridge history of the English language, volume III: 1476–1776},
+   editor = {Lass, Roger},
+   publisher = {Cambridge University Press},
+   address = {Cambridge},
+   pages = {13–55},
+   year = {1999},
+   type = {Book Section}
+}
+
+@book{RN311,
+   author = {Sanborn, Dyer H.},
+   title = {Analytical grammar of the English language, embracing the inductive and productive methods of teaching, with familiar explanations in the lecture style; appropriate parsing examples, both in etymology and syntax; questions subjoined for recitation; exercises in false syntax; orthography, punctuation, enunciation, figures, and an appendix. In five parts. Being a complete system of grammar, containing much new matter not found in other grammars. Designed for the use of all who wish to obtain a thorough and practical knowledge of the English language},
+   publisher = {Marsh, Capen, Lyon, and Webb},
+   address = {Concord, N.H.},
+   edition = {2nd},
+   year = {1840},
+   type = {Book}
+}
+
+@book{RN413,
+   author = {Sanderson, Michael},
+   title = {Education, economic change and society in England 1780–1870},
+   publisher = {Cambridge University Press},
+   address = {Cambridge},
+   year = {1995},
+   type = {Book}
+}
+
+@article{RN700,
+   author = {Schleef, Erik and Meyerhoff, Miriam and Clark, Lynn},
+   title = {Teenagers’ acquisition of variation: A comparison of locally-born and migrant teens’ realisation of English (ing) in Edinburgh and London},
+   journal = {English World-Wide},
+   volume = {32},
+   number = {2},
+   pages = {206–236},
+   year = {2011},
+   type = {Journal Article}
+}
+
+@book{RN639,
+   author = {Schmid, Hans-Jörg},
+   title = {The dynamics of the linguistic system: Usage, conventionalization, and entrenchment},
+   publisher = {Oxford University Press},
+   address = {Oxford},
+   year = {2020},
+   type = {Book}
+}
+
+@book{RN640,
+   author = {Schneider, Edgar W.},
+   title = {Postcolonial English: Varieties around the world},
+   publisher = {Cambridge University Press},
+   address = {Cambridge},
+   year = {2007},
+   type = {Book}
+}
+
+@book{RN207,
+   author = {Scotson, James},
+   title = {An English grammar and analysis; with copious exercises, for elementary schools. Expressly arranged to assist pupil teachers in giving lessons},
+   publisher = {J.B.Ledsham; and London: Simpkin, Marshall & Co.},
+   address = {Manchester},
+   year = {1876},
+   type = {Book}
+}
+
+@inbook{RN557,
+   author = {Sen, Ranjan},
+   title = {Resurrecting rhymes, reasons and (no) rhotics: Reconstructing Keats’s pronunciation},
+   booktitle = {Historical linguistics 2022: Selected papers from the 25th International Conference on Historical Linguistics, Oxford, 1–5 august 2022},
+   editor = {Kennard, Holly and Lindsay-Smith, Emily and Lahiri, Aditi and Maiden, Martin},
+   publisher = {John Benjamins},
+   address = {Amsterdam & Philadelphia},
+   pages = {5–19},
+   year = {2025},
+   type = {Book Section}
+}
+
+@article{RN714,
+   author = {Sen, Ranjan and Zair, Nicholas},
+   title = {Liquid polarity, positional contrast, and diachronic change: Clear and dark /r/ in Latin},
+   journal = {Diachronica},
+   volume = {39},
+   number = {3},
+   pages = {409–448},
+   year = {2022},
+   type = {Journal Article}
+}
+
+@inbook{RN722,
+   author = {Sharma, Devyani},
+   title = {Second-language varieties: English in India},
+   booktitle = {English historical linguistics: An international handbook, volume II},
+   editor = {Bergs, Alexander and Brinton, Laurel J.},
+   publisher = {De Gruyter Mouton},
+   address = {Berlin & Boston},
+   pages = {2077–2091},
+   year = {2012},
+   type = {Book Section}
+}
+
+@book{RN600,
+   author = {Sheridan, Thomas},
+   title = {A course of lectures on elocution: Together with two dissertations on language; and some other tracts relative to those subjects.},
+   publisher = {Printed by W. Strahan, for A. Millar, R. and J. Dodsley, T. Davies, C. Henderson, J. Wilkie, and E. Dilly.},
+   address = {London},
+   year = {1762},
+   type = {Book}
+}
+
+@book{RN390,
+   author = {Sheridan, Thomas},
+   title = {A general dictionary of the English language},
+   publisher = {J. Dodsley, Pall-Mall, C. Dilly & J. Wilkie},
+   address = {London},
+   year = {1780},
+   type = {Book}
+}
+
+@book{RN925,
+   author = {Siebs, Theodor},
+   title = {Deutsche bühnenaussprache: Ergebnisse der beratungen zur sugleichenden regelung der deutschen bühnenaussprache, die vom 14. Bis 16. April 1898 im apollosaale des königlichen schauspielhauses zu berlin stattgefunden haben.},
+   publisher = {Verlag von Albert Ahn},
+   address = {Berlin, Köln & Leipzig},
+   year = {1898},
+   type = {Edited Book}
+}
+
+@book{RN129,
+   author = {Sill, John Mahelon Berry},
+   title = {Synthesis of the English sentence, or an elementary grammar on the synthetic method. Enlarged and improved.},
+   publisher = {Ivison, Phinney & Co.; and Chicago: S.C. Griggs & Co.},
+   address = {New York},
+   year = {1863},
+   type = {Book}
+}
+
+@article{RN712,
+   author = {Silverstein, Michael},
+   title = {Indexical order and the dialectics of sociolinguistic life},
+   journal = {Language & Communication},
+   volume = {23},
+   pages = {139–229},
+   year = {2003},
+   type = {Journal Article}
+}
+
+@book{RN673,
+   author = {Smart, Benjamin},
+   title = {The accidence and principles of English grammar},
+   publisher = {Longman, Orme, Brown, Green & Longmans.},
+   address = {London},
+   year = {1841},
+   type = {Book}
+}
+
+@book{RN595,
+   author = {Smart, Benjamin Humphrey},
+   title = {A practical grammar of English pronunciation, on plain and recognised principles, calculated to assist in removing every objectionable peculiarity of utterance, arising either from foreign, provincial, or vulgar habits; or from a defective use of the organs of speech; and furnishing, to pupils of all ages, the means of systematically acquiring that nervous and graceful articulation, which is the basis of a superior delivery: Together with directions to persons who stammer in their speech, comprehending some new ideas relative to English prosody},
+   publisher = {Printed for John Richardson, Royal Exchange; and J. Johnson and co., St. Paul’s Churchyard},
+   address = {London},
+   year = {1810},
+   type = {Book}
+}
+
+@book{RN362,
+   author = {Smart, Benjamin Humphrey},
+   title = {Walker remodelled: A new critical pronouncing dictionary of the English language},
+   publisher = {T. Cadell},
+   address = {London},
+   year = {1836},
+   type = {Book}
+}
+
+@book{RN245,
+   author = {Smith, Charles J.},
+   title = {A manual of English grammar, adapted to the use of classical, and the upper classes in parochial schools},
+   publisher = {W. J. Cleaver},
+   address = {London},
+   year = {1846},
+   type = {Book}
+}
+
+@book{RN209,
+   author = {Smith, Henry Dunn},
+   title = {English grammar simplified. With numerous exercises},
+   publisher = {T. Nelson and Sons},
+   address = {London, Edinburgh & New York},
+   year = {1872},
+   type = {Book}
+}
+
+@book{RN79,
+   author = {Smith, Roswell Chamberlain},
+   title = {English grammar on the productive system: A method of instruction recently adopted in Germany and Switzerland. Designed for schools and academies},
+   publisher = {John Paine},
+   address = {Hartford},
+   edition = {stereotype},
+   year = {1841},
+   type = {Book}
+}
+
+@book{RN391,
+   author = {Smith, William},
+   title = {An attempt to render the pronunciation of the English language more easy to foreigners},
+   publisher = {T. Gillet},
+   address = {London},
+   year = {1795},
+   type = {Book}
+}
+
+@book{RN80,
+   author = {Spear, Matthew P.},
+   title = {The teacher’s manual of English grammar: Consisting of three parts in one volume. Part I: Contains the principles of analysis, or parsing. Part II. Contains observations upon orthography, etymology, and syntax. Part III. Contains the principles of the synthesis, or the idiom of the English language},
+   publisher = {William D. Ticknor & Co.; and New Bedford: Wm. C. Taber},
+   address = {Boston},
+   year = {1845},
+   type = {Book}
+}
+
+@book{RN212,
+   author = {Speers, Adam},
+   title = {An introduction to English grammar. Including the analysis of sentences: With exercises. For the use of schools},
+   publisher = {Sullivan, Brothers; London: Longmans & Co.; Simpkin, Marshall, & Co.; Melbourne, Sydney & Adelaide: G. Robertson},
+   address = {Dublin},
+   edition = {2nd},
+   year = {1880},
+   type = {Book}
+}
+
+@book{RN599,
+   author = {Spence, Thomas},
+   title = {The grand repository of the English language},
+   publisher = {T. Saint},
+   address = {Newcastle},
+   year = {1775},
+   type = {Book}
+}
+
+@book{RN81,
+   author = {Spencer, George },
+   title = {An English grammar, on synthetical principles, illustrated by exercises for grammatical analysis; with numerous examples of false syntax: Adapted to all classes of learners},
+   publisher = {Mark H. Newman & Co.; Auburn: J.C. Ivison & Co.; Chicago: S.C. Griggs & Co.; Detroit: A. M’Farren; and Cincinnati: Wm. H. Moore & Co.},
+   address = {New York},
+   year = {1851},
+   type = {Book}
+}
+
+@book{RN592,
+   author = {Spurrel, William},
+   title = {Geiriadur cynaniaethol Saesonaeg a Chymraeg},
+   publisher = {Spurrell & Hughes},
+   address = {Carmarthen & London},
+   year = {1850},
+   type = {Book}
+}
+
+@book{RN392,
+   author = {Stanford, James N.},
+   title = {New England English: Large-scale acoustic sociophonetics and dialectology},
+   publisher = {Oxford University Press},
+   address = {Oxford},
+   year = {2020},
+   type = {Book}
+}
+
+@book{RN313,
+   author = {Steel, G. },
+   title = {An English grammar and analysis for students and young teachers},
+   publisher = {Longmans, Green, and Co.},
+   address = {London & New York},
+   year = {1894},
+   type = {Book}
+}
+
+@inbook{RN497,
+   author = {Straaijer, Robin},
+   title = {The usage guide: Evolution of a genre},
+   booktitle = {English usage guides},
+   editor = {Tieken-Boon van Ostade, Ingrid},
+   publisher = {Oxford University Press},
+   address = {Oxford},
+   pages = {11–29},
+   year = {2018},
+   type = {Book Section}
+}
+
+@inbook{RN676,
+   author = {Stuart-Smith, Jane},
+   title = {Scottish English: Phonology},
+   booktitle = {A handbook of varieties of English, volume I: Phonology},
+   editor = {Schneider, Edgar W. and Burridge, Kate and Kortmann, Bernd and Mesthrie, Rajend and Upton, Clive},
+   publisher = {De Gruyter},
+   address = {Berlin & New York},
+   pages = {47–67},
+   year = {2004},
+   type = {Book Section}
+}
+
+@article{RN409,
+   author = {Stuart-Smith, Jane and Timmins, Claire and Tweedie, Fiona},
+   title = {‘Talkin’ Jockney'? Variation and change in Glaswegian accent},
+   journal = {Journal of Sociolinguistics},
+   volume = {11},
+   number = {2},
+   pages = {221–260},
+   year = {2007},
+   type = {Journal Article}
+}
+
+@article{RN363,
+   author = {Sturiale, Massimo},
+   title = {‘[Sir,] who is the English authority on pronunciation?’: Accent and normative attitude in The Times (1785-1922)},
+   journal = {Language & History},
+   volume = {59},
+   number = {1},
+   pages = {37–47},
+   year = {2016},
+   type = {Journal Article}
+}
+
+@book{RN336,
+   author = {Sullivan, Robert},
+   title = {An attempt to simplify English grammar: With observations on the method of teaching it},
+   publisher = {Marcus and John Sullivan; London: Longman, Green, Longmans, and Roberts; and Edinburgh: John Menzies},
+   address = {Dublin},
+   edition = {25th},
+   year = {1855},
+   type = {Book}
+}
+
+@book{RN816,
+   author = {Sundby, Bertil and Bjørge, Anne Kari and Haugland, Kari E.},
+   title = {A dictionary of English normative grammar 1700-1800},
+   publisher = {John Benjamins},
+   address = {Amsterdam},
+   year = {1991},
+   type = {Book}
+}
+
+@book{RN364,
+   author = {Sweet, Henry},
+   title = {A handbook of phonetics including a popular exposition of the principles of spelling reform},
+   publisher = {Clarendon Press},
+   address = {Oxford},
+   year = {1877},
+   type = {Book}
+}
+
+@book{RN686,
+   author = {Sweet, Henry},
+   title = {A history of English sounds from the earliest period with full word-lists},
+   publisher = {Clarendon Press},
+   address = {Oxford},
+   year = {1888},
+   type = {Book}
+}
+
+@book{RN314,
+   author = {Swett, Josiah},
+   title = {An English grammar, comprehending the principles and rules of the language, illustrated by appropriate exercises: On the basis of Murray},
+   publisher = {Claremont Manufacturing Company},
+   address = {Claremont, N.H.},
+   edition = {improved},
+   year = {1844},
+   type = {Book}
+}
+
+@book{RN213,
+   author = {Swinton, William},
+   title = {A grammar containing the etymology and syntax of the English language. For advanced grammar grades, and for high schools, academies, etc.},
+   publisher = {Harper & Brothers},
+   address = {New York},
+   year = {1884},
+   type = {Book}
+}
+
+@book{RN214,
+   author = {Tancock, Osborne William},
+   title = {An English grammar and reading book. For lower forms in classical schools},
+   publisher = {Clarendon Press},
+   address = {Oxford},
+   edition = {3rd},
+   year = {1878},
+   type = {Book}
+}
+
+@inbook{RN941,
+   author = {Thomas, Erik R.},
+   title = {Rural Southern white accents},
+   booktitle = {A handbook of varieties of English, volume I: Phonology},
+   editor = {Schneider, Edgar W. and Burridge, Kate and Kortmann, Bernd and Mesthrie, Rajend and Upton, Clive},
+   publisher = {De Gruyter},
+   address = {Berlin & New York},
+   pages = {300–324},
+   year = {2004},
+   type = {Book Section}
+}
+
+@book{RN216,
+   author = {Tidmarsh, William},
+   title = {A practical English grammar for schools and colleges and for students preparing for examinations. With exercises},
+   publisher = {Rivingtons},
+   address = {London},
+   year = {1882},
+   type = {Book}
+}
+
+@inbook{RN810,
+   author = {Tieken-Boon van Ostade, Ingrid},
+   title = {Lindley Murray and the concept of plagiarism},
+   booktitle = {Two hundred years of Lindley Murray},
+   publisher = {Nodus},
+   address = {Münster},
+   pages = {81–96},
+   year = {1996},
+   type = {Book Section}
+}
+
+@book{RN813,
+   author = {Tieken-Boon van Ostade, Ingrid},
+   title = {Two hundred years of Lindley Murray},
+   publisher = {Nodus},
+   address = {Münster},
+   year = {1996},
+   type = {Edited Book}
+}
+
+@inbook{RN480,
+   author = {Tieken-Boon van Ostade, Ingrid},
+   title = {The 1760s: Grammars, grammarians and the booksellers},
+   booktitle = {Grammars, grammarians and grammar-writing in eighteenth-century England},
+   editor = {Tieken-Boon van Ostade, Ingrid},
+   publisher = {Mouton de Gruyter},
+   address = {Berlin & New York},
+   pages = {101–124},
+   year = {2008},
+   type = {Book Section}
+}
+
+@inbook{RN616,
+   author = {Tieken-Boon van Ostade, Ingrid},
+   title = {The codifiers and the history of multiple negation in English, or why were 18th-century grammarians so obsessed with double negation?},
+   booktitle = {Perspectives on prescriptivism},
+   editor = {Beal, Joan C. and Nocera, Carmela and Sturiale, Massimo},
+   publisher = {Peter Lang},
+   address = {Bern},
+   pages = {197–214},
+   year = {2008},
+   type = {Book Section}
+}
+
+@book{RN710,
+   author = {Tieken-Boon van Ostade, Ingrid},
+   title = {Grammars, grammarians and grammar-writing in eighteenth-century England},
+   publisher = {Mouton de Gruyter},
+   address = {Berlin & New York},
+   year = {2008},
+   type = {Edited Book}
+}
+
+@book{RN621,
+   author = {Tieken-Boon van Ostade, Ingrid},
+   title = {English usage guides: History, advice, attitudes},
+   publisher = {Oxford University Press},
+   address = {Oxford},
+   year = {2018},
+   type = {Edited Book}
+}
+
+@book{RN125,
+   author = {Tower, David B. and Tweed, Benjamin F.},
+   title = {First lessons in language; or, elements of English grammar.},
+   publisher = {Crosby & Ainsworth; and New York: Oliver S. Felt},
+   address = {Boston},
+   year = {1867},
+   type = {Book}
+}
+
+@article{RN365,
+   author = {Trapateau, Nicolas},
+   title = {‘Pedantick’, ‘polite’, or ‘vulgar’? A systematic analysis of eighteenth-century normative discourse on pronunciation in John Walker’s dictionary},
+   journal = {Language & History},
+   volume = {59},
+   number = {1},
+   pages = {25–36},
+   year = {2016},
+   type = {Journal Article}
+}
+
+@article{RN522,
+   author = {Trapateau, Nicolas},
+   title = {Lexical diffusion in the making: The lengthening of Middle English /a/ during the eighteenth century and across the diasystem of English},
+   journal = {English Language and Linguistics},
+   volume = {24},
+   number = {3},
+   pages = {527–543},
+   year = {2020},
+   type = {Journal Article}
+}
+
+@article{RN924,
+   author = {Trautmann, Moritz},
+   title = {Besprechung einiger schulbücher nebst bemerkungen über die r-laute},
+   journal = {Anglia},
+   volume = {3},
+   pages = {204–222},
+   year = {1880},
+   type = {Journal Article}
+}
+
+@book{RN366,
+   author = {Trudgill, Peter},
+   title = {New-dialect formation: The inevitability of colonial Englishes},
+   publisher = {Edinburgh University Press},
+   address = {Edinburgh},
+   year = {2004},
+   type = {Book}
+}
+
+@book{RN408,
+   author = {Trudgill, Peter},
+   title = {East Anglian English },
+   publisher = {De Gruyter Mouton},
+   address = {Berlin & Boston},
+   year = {2021},
+   type = {Book}
+}
+
+@article{RN367,
+   author = {Trudgill, Peter and Gordon, Elizabeth},
+   title = {Predicting the past: Dialect archaeology and Australian English rhoticity.},
+   journal = {English World-Wide},
+   volume = {27},
+   number = {3},
+   pages = {235–246},
+   year = {2006},
+   type = {Journal Article}
+}
+
+@article{RN945,
+   author = {Trudgill, Peter and Schreier, Daniel and Long, Daniel and Williams, Jeffrey P. },
+   title = {On the reversibility of mergers: /w/, /v/ and evidence from lesser known Englishes},
+   journal = {Folia Linguistica Historica},
+   volume = {24},
+   number = {1–2},
+   pages = {23–25},
+   year = {2003},
+   type = {Journal Article}
+}
+
+@book{RN247,
+   author = {Turner, Brandon},
+   title = {A new English grammar; in which the principles of that science are fully explained, and adapted to the comprehension of young persons; containing a series of exercises for parsing, for oral correction, and for writing, with questions for examination},
+   publisher = {Scott, Webster, and Geary},
+   address = {London},
+   year = {1840},
+   type = {Book}
+}
+
+@book{RN9,
+   author = {Turner, John},
+   title = {The intellectual English grammar, on a new and comprehensive plan},
+   publisher = {Printed for the Author; and London: R. Groombridge},
+   address = {Brighton},
+   year = {1843},
+   type = {Book}
+}
+
+@book{RN668,
+   author = {Upton, Clive and Kretzschmar, William A.},
+   title = {The Routledge dictionary of pronunciation for current English},
+   publisher = {Routledge},
+   address = {London & New York},
+   edition = {2nd},
+   year = {2017},
+   type = {Book}
+}
+
+@article{RN692,
+   author = {van Eyndhoven, Sarah and Clark, Lynn},
+   title = {The <quh->–<wh-> switch: An empirical account of the anglicisation of a Scots variant in Scotland during the sixteenth and seventeenth centuries},
+   journal = {English Language and Linguistics},
+   volume = {24},
+   number = {1},
+   pages = {211–236},
+   year = {2019},
+   type = {Journal Article}
+}
+
+@book{RN687,
+   author = {Viëtor, Wilhelm},
+   title = {Elemente der Phonetik des Deutschen, Englischen und Französischen. 5te Auflage},
+   publisher = {O. R. Reisland},
+   address = {Leipzig},
+   year = {1904},
+   type = {Book}
+}
+
+@article{RN713,
+   author = {Villarreal, Dan and Clark, Lynn and Hay, Jennifer and Watson, Kevin},
+   title = {Gender separation and the speech community: Rhoticity in early 20th century Southland New Zealand English},
+   journal = {Language Variation and Change},
+   volume = {33},
+   number = {2},
+   pages = {245–266},
+   year = {2021},
+   type = {Journal Article}
+}
+
+@inbook{RN433,
+   author = {Vosberg, Uwe},
+   title = {The role of extractions and horror aequi in the evolution of -ing complements in Modern English},
+   booktitle = {Determinants of grammatical variation in English},
+   editor = {Rohdenburg, Günter and Mondorf, Britta},
+   publisher = {De Gruyter Mouton},
+   address = {Berlin & New York},
+   pages = {305–328},
+   year = {2003},
+   type = {Book Section}
+}
+
+@inbook{RN588,
+   author = {Wächtler, Kurt},
+   title = {Goold Brown – the American grammarian of grammarians in the nineteenth century},
+   booktitle = {The English reference grammar: Language and linguistics, writers and readers},
+   editor = {Leitner, Gerhard},
+   publisher = {Niemeyer},
+   address = {Tübingen},
+   pages = {351–362},
+   year = {1986},
+   type = {Book Section}
+}
+
+@book{RN369,
+   author = {Walker, John},
+   title = {A critical pronouncing dictionary and expositor of the English language},
+   publisher = {G. G. J. and J. Robinson, and T. Cadell},
+   address = {London},
+   year = {1791},
+   type = {Book}
+}
+
+@book{RN434,
+   author = {Walker, John},
+   title = {A critical pronouncing dictionary and expositor of the English language},
+   publisher = {G. G. J. and J. Robinson, T. Cadell, and W. Davies},
+   address = {London},
+   edition = {2nd},
+   year = {1797},
+   type = {Book}
+}
+
+@book{RN417,
+   author = {Walker, John},
+   title = {A critical pronouncing dictionary and expositor of the English language},
+   publisher = {P. Wogan, Old-Bridge},
+   address = {Dublin},
+   edition = {3rd},
+   year = {1798},
+   type = {Book}
+}
+
+@book{RN428,
+   author = {Walker, John},
+   title = {A critical pronouncing dictionary and expositor of the English language},
+   publisher = {J. Johnson, G. Wilkie, J. Robinson, T. Cadell, and W. Davies},
+   address = {London},
+   edition = {4th},
+   year = {1806},
+   type = {Book}
+}
+
+@book{RN648,
+   author = {Wallis, John},
+   title = {Grammatica linguæ Anglicanæ: Cui praefigitur de loquela (sive de sonorum omnium loquelarium formatione), tractatus grammatico physicus},
+   publisher = {Lichfield},
+   address = {Oxford},
+   year = {1653},
+   type = {Book}
+}
+
+@inbook{RN678,
+   author = {Watt, Dominic and Foulkes, Paul},
+   title = {Tyneside English},
+   booktitle = {Listening to the past: Audio records of accents of English},
+   editor = {Hickey, Raymond},
+   publisher = {Cambridge University Press},
+   address = {Cambridge},
+   pages = {142–170},
+   year = {2017},
+   type = {Book Section}
+}
+
+@inbook{RN483,
+   author = {Watts, Richard J.},
+   title = {Grammar writers in eighteenth-century Britain: A community of practice or a discourse community?},
+   booktitle = {Grammars, grammarians and grammar-writing in eighteenth-century England},
+   editor = {Tieken-Boon van Ostade, Ingrid},
+   publisher = {Mouton de Gruyter},
+   address = {Berlin & New York},
+   pages = {37–56},
+   year = {2008},
+   type = {Book Section}
+}
+
+@book{RN121,
+   author = {Webber, Samuel},
+   title = {An introduction to English grammar, on an analytical plan, adapted to the use of students in colleges and the higher classes in schools and academies},
+   publisher = {Hilliard and Brown & Carter and Hendee},
+   address = {Cambridge & Boston},
+   year = {1832},
+   type = {Book}
+}
+
+@book{RN605,
+   author = {Webster, Noah},
+   title = {A grammatical institute of the English language. Part I},
+   publisher = {Printed by Barlow & Babcock, for the author},
+   address = {Hartford},
+   year = {1783},
+   type = {Book}
+}
+
+@book{RN425,
+   author = {Webster, Noah},
+   title = {Dissertations on the English language: With notes, historical and critical, to which is added, by way of appendix, an essay on a reformed mode of spelling, with Dr. Franklin’s arguments on that subject.},
+   publisher = {Isaiah Thomas and Company},
+   address = {Boston},
+   year = {1789},
+   type = {Book}
+}
+
+@book{RN393,
+   author = {Webster, Noah},
+   title = {The American spelling book. Being the first part of a grammatical institute of the English language},
+   publisher = {Hudson & Goodwin},
+   address = {Hartford},
+   year = {1790},
+   type = {Book}
+}
+
+@book{RN327,
+   author = {Webster, Noah},
+   title = {A philosophical and practical grammar},
+   publisher = {O. Steele & Co.},
+   address = {Newhaven},
+   year = {1807},
+   type = {Book}
+}
+
+@book{RN635,
+   author = {Webster, Noah},
+   title = {An American dictionary of the English language: Intended to exhibit, I. The origin, affinities and primary signification of English words, as far as they have been ascertained. II. The genuine orthography and pronunciation of words, according to general usage, or to just principles of analogy. III accurate and discriminating definition, with numerous authorities and ilustrations. To which are prefixed, an introductory dissertation on the origin, history and connection of the languages of western Asia and of Europe, and a concise grammar of the English language.},
+   publisher = {S. Converse},
+   address = {New York},
+   year = {1828},
+   type = {Book}
+}
+
+@book{RN248,
+   author = {Weedon, Thomas},
+   title = {A practical English grammar of the English language},
+   publisher = {H. G. Collins},
+   address = {London},
+   year = {1848},
+   type = {Book}
+}
+
+@book{RN39,
+   author = {Weld, Allen H.},
+   title = {Weld’s English grammar, illustrated by exercises in composition, analyzing and parsing},
+   publisher = {Sanborn & Carter},
+   address = {Portland},
+   edition = {20th},
+   year = {1848},
+   type = {Book}
+}
+
+@book{RN394,
+   author = {Wells, John C.},
+   title = {Accents of English},
+   publisher = {Cambridge University Press},
+   address = {Cambridge},
+   year = {1982},
+   type = {Book}
+}
+
+@book{RN664,
+   author = {Wells, John C.},
+   title = {Longman pronunciation dictionary},
+   publisher = {Pearson},
+   address = {Harlow},
+   edition = {3rd},
+   year = {2008},
+   type = {Book}
+}
+
+@book{RN442,
+   author = {Wells, Ronald A.},
+   title = {Dictionaries and the authoritarian tradition: Study in English usage and lexicography},
+   publisher = {Mouton},
+   address = {The Hague & Paris},
+   year = {1973},
+   type = {Book}
+}
+
+@book{RN41,
+   author = {Wells, William H.},
+   title = {A grammar of the English language; for the use of schools},
+   publisher = {Allen, Morrill, and Wardwell; and Boston: John P. Jewett & Co},
+   address = {Andover},
+   year = {1847},
+   type = {Book}
+}
+
+@book{RN219,
+   author = {Welsh, Judson Perry},
+   title = {A practical English grammar, with lessons in composition and letter-writing},
+   publisher = {Christopher Sower Company},
+   address = {Philadelphia},
+   year = {1889},
+   type = {Book}
+}
+
+@book{RN220,
+   author = {West, Alfred S.},
+   title = {The elements of English grammar},
+   publisher = {University Press},
+   address = {Cambridge},
+   year = {1898},
+   type = {Book}
+}
+
+@book{RN221,
+   author = {White, Frederick Averne},
+   title = {English grammar},
+   publisher = {Kegan Paul, Trench & Co.},
+   address = {London},
+   year = {1882},
+   type = {Book}
+}
+
+@book{RN653,
+   author = {Whitney, William Dwight},
+   title = {Oriental and linguistic studies. Second series. The east and west; religion and mythology; orthography and phonology; Hindu astronomy},
+   publisher = {Scribner},
+   address = {New York},
+   year = {1874},
+   type = {Book}
+}
+
+@book{RN222,
+   author = {Whitney, William Dwight and Lockwood, Sara E.H.},
+   title = {An English grammar for the higher grades in grammar schools. Adapted from ‘essentials of English grammar’ by Wm. D. Whitney, professor of Sanskrit and comparative philology and instructor in modern languages in Yale university; author of ‘the life and growth of language,’ of Sanskrit, German, and French grammars, etc., etc.; editor-in-chief of the ‘century dictionary’ with new arrangement and additional exercises suitable for younger pupils},
+   publisher = {Ginn & Company},
+   address = {Boston, U.S.A.},
+   year = {1901},
+   type = {Book}
+}
+
+@article{RN520,
+   author = {Wiemann, Marco},
+   title = {Representations of phonological changes in GOAT and /r/ in the Collection of Nineteenth-century Grammars (CNG)},
+   journal = {English Language & Linguistics},
+   volume = {27},
+   number = {3},
+   pages = {591–616},
+   year = {2023},
+   type = {Journal Article}
+}
+
+@inbook{RN521,
+   author = {Wiemann, Marco},
+   title = {‘One of the commonest faults of even well-bred people’? Attitudes towards post-vocalic /r/-absence, /h/-dropping, and /h/-insertion in nineteenth-century English grammars},
+   booktitle = {New horizons in prescriptivism research},
+   editor = {Yáñez-Bouza, Nuria and Rodríguez-Gil, María Esther and Pérez-Guerra, Javier},
+   publisher = {Multilingual Matters},
+   address = {Bristol & Jackson},
+   pages = {23–45},
+   year = {2024},
+   type = {Book Section}
+}
+
+@book{RN610,
+   author = {Wolf, Göran},
+   title = {Englische Grammatikschreibung 1600-1900 – der Wandel einer Diskurstradition},
+   publisher = {Peter Lang},
+   address = {Frankfurt am Main},
+   year = {2011},
+   type = {Book}
+}
+
+@book{RN319,
+   author = {Wood, James},
+   title = {Outlines of English and Anglo-Saxon grammar, for the use of schools},
+   publisher = {Sutherland & Knox; and London: William Allan},
+   address = {Edinburgh},
+   year = {1857},
+   type = {Book}
+}
+
+@book{RN636,
+   author = {Worcester, Joseph E.},
+   title = {Johnson’s English dictionary, as improved by Todd, and abridged by Chalmers; with Walker’s pronouncing dictionary, combined},
+   publisher = {Charles Ewer & T. Harrington Carter},
+   address = {Boston},
+   year = {1828},
+   type = {Edited Book}
+}
+
+@book{RN637,
+   author = {Worcester, Joseph E.},
+   title = {Comprehensive pronouncing and explanatory dictionary of the English language with pronouncing vocabularies of classical and scripture proper names},
+   publisher = {Collins & Hannay},
+   address = {New York},
+   year = {1830},
+   type = {Book}
+}
+
+@book{RN395,
+   author = {Worcester, Joseph E.},
+   title = {A comprehensive pronouncing and explanatory dictionary of the English language},
+   publisher = {Hickling, Swan and Brewer, and Cleveland: Ingham and Bragg},
+   address = {Boston},
+   year = {1859},
+   type = {Book}
+}
+
+@book{RN638,
+   author = {Worcester, Joseph E.},
+   title = {Dictionary of the English language},
+   publisher = {Hickling, Swan and Brewer},
+   address = {Boston},
+   year = {1860},
+   type = {Book}
+}
+
+@book{RN596,
+   author = {Wright, George},
+   title = {The principles of grammar; or, youth’s English directory},
+   publisher = {T. Reed},
+   address = {Sunderland},
+   year = {1794},
+   type = {Book}
+}
+
+@inbook{RN464,
+   author = {Yáñez-Bouza, Nuria},
+   title = {Early and Late Modern English grammars as evidence in English historical linguistics},
+   booktitle = {The Cambridge handbook of English historical linguistics},
+   editor = {Kytö, Merja and Pahta, Päivi},
+   publisher = {Cambridge University Press},
+   address = {Cambridge},
+   pages = {164–180},
+   year = {2016},
+   type = {Book Section}
+}
+
+@unpublished{RN795,
+   author = {Yáñez-Bouza, Nuria},
+   title = {Phonological variants in eighteenth-century English: Evidence from contemporary pronouncing dictionaries. Unpublished ms. Presentation delivered at the 40th AEDEAN annual conference, Huesca 9-11 November 2016},
+   year = {2016},
+   type = {Unpublished Work}
+}
+
+@inbook{RN462,
+   author = {Yáñez-Bouza, Nuria},
+   title = {Grammar writing in the eighteenth century},
+   booktitle = {Patterns of change in 18th-century English: A sociolinguistic approach},
+   editor = {Nevalainen, Terttu and Palander-Collin, Minna and Säily, Tanja},
+   publisher = {John Benjamins},
+   address = {Amsterdam & Philadelphia},
+   pages = {27–43},
+   year = {2018},
+   type = {Book Section}
+}
+
+@article{RN397,
+   author = {Yáñez-Bouza, Nuria},
+   title = {Historical corpora, historical phonology and historical pronouncing dictionaries},
+   journal = {English Language and Linguistics},
+   volume = {24},
+   number = {3},
+   pages = {1–18},
+   year = {2020},
+   type = {Journal Article}
+}
+
+@article{RN504,
+   author = {Yáñez-Bouza, Nuria},
+   title = {Methodological approaches to the study of codification, prescription, and prescriptivism},
+   journal = {Studia Neophilologica},
+   volume = {94},
+   number = {3},
+   pages = {334–364},
+   year = {2022},
+   type = {Journal Article}
+}
+
+@article{RN396,
+   author = {Yáñez-Bouza, Nuria and Beal, Joan C. and Sen, Ranjan and Wallis, Christine},
+   title = {‘Proper’ pro-nun-ſha- ſhun in eighteenth-century English: ECEP as a new tool for the study of historical phonology and dialectology},
+   journal = {Digital Scholarship in the Humanities},
+   volume = {33},
+   number = {1},
+   pages = {203–227},
+   year = {2018},
+   type = {Journal Article}
+}
+
+@article{RN623,
+   author = {Yáñez-Bouza, Nuria and Nieves-Fernández, Mar},
+   title = {The velar nasal in thing and think: Evidence from Thomas Spence’s (1775) pronouncing dictionary for the Eighteenth-Century English Phonology Database},
+   journal = {Journal of the Dictionary Society of North America},
+   volume = {44},
+   number = {1},
+   pages = {55–90},
+   year = {2023},
+   type = {Journal Article}
+}
+
+@book{RN225,
+   author = {Yates, W.V.},
+   title = {The civil service English grammar: Being notes on the history and grammar of the English language. For the use of civil service candidates, the higher classes in public schools, and students in training colleges},
+   publisher = {Lockwood & Co.},
+   address = {London},
+   year = {1884},
+   type = {Book}
+}
+
+@book{RN320,
+   author = {York, Brantley},
+   title = {An analytical, illustrative, and constructive grammar of the English language. Accompanied by several original diagrams, exhibiting an occular illustration of some of the most difficult principles of the science of language; also, an extensive glossary of the derivation of the principal scientific terms used in this work, in two parts, for the use of every one who may wish to adopt it},
+   publisher = {W.L. Pomercy},
+   address = {Raleigh},
+   edition = {3rd},
+   year = {1862},
+   type = {Book}
+}
+
+@book{RN649,
+   author = {Zettersten, Arne},
+   title = {A critical facsimile edition of Thomas Batchelor: An orthoepical analysis of the English language and an orthoëpical analysis of the dialect of Bedfordshire},
+   publisher = {C. W K. Gleerup},
+   address = {Lund},
+   year = {1974},
+   type = {Book}
+}
+
